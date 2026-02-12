@@ -1,1 +1,19 @@
-Team Communicator: Ahmet Erdem Bulut
+Team Communicator: Ahmet Erdem Bulut**Team Communicator:** [Name Surname]
+
+---
+
+## Individual Wiki Pages
+
+• **[Student Name 1]**: [Insert Link]  
+• **[Student Name 2]**: [Insert Link]  
+• **[Student Name 3]**: [Insert Link]  
+
+---
+
+**Weekly Meeting Date:** [Day], [Hour]  
+
+**Link to Requirements Wiki Page:** [Insert Link]
+
+---
+
+## Individual Contributions

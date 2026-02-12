@@ -26,7 +26,7 @@
 
 **Weekly Meeting Date:** [Day], [Hour]  
 
-**Link to Requirements Wiki Page:** [Insert Link]
+**Link to Requirements Wiki Page:** [Requirements](https://github.com/bounswe/bounswe2026group8/wiki/Requirements)
 
 ---
 

@@ -36,10 +36,10 @@
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
 
 ### Ahmet Cem Çalık
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+- Created an individual wikipage [#5](https://github.com/bounswe/bounswe2026group8/issues/5)
 
 ### Ahmet Erdem Bulut
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+- Created an individual wikipage [#7](https://github.com/bounswe/bounswe2026group8/issues/7)
 
 ### Mete Damar
 - Created an individual wikipage [#3](https://github.com/bounswe/bounswe2026group8/issues/3)

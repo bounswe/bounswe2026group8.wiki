@@ -1,7 +1,7 @@
 <details>
 <summary><b>Team Members</b></summary>
 
-- [Asya Betül Keskin](Asya-Betul-Keskin)
+* [[Asya Betül Keskin]]
 
 </details>
 

@@ -1,6 +1,7 @@
 Elicitation Questions – Neighborhood Emergency Preparedness Hub
 
 1- Stakeholder Identification
+
 Who are the primary user groups? (individual residents, families, elderly, volunteers, local authorities?)
 
 Are emergency services or municipal authorities stakeholders in this system?
@@ -26,6 +27,7 @@ What is the expected level of internet availability during disasters?
 What minimum functionality must remain available when there is no connectivity?
 
 3- Functional Requirements Elicitation Questions
+
 - User Profiles & Skills
 
 What personal information should users provide?
@@ -77,6 +79,7 @@ What level of location accuracy is necessary?
 Should users be able to hide their exact address for privacy reasons?
 
 4- Non-Functional Requirements Elicitation Questions
+
 - Performance
 
 What is the maximum number of concurrent users per neighborhood?

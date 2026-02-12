@@ -48,7 +48,7 @@
 - Created an individual wikipage [#2](https://github.com/bounswe/bounswe2026group8/issues/2)
 
 ### Ekin Menken
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+- Created an individual wikipage [#8](https://github.com/bounswe/bounswe2026group8/issues/8)
 
 ### Barış Öksüz
 - Created an individual wikipage [#6](https://github.com/bounswe/bounswe2026group8/issues/6)

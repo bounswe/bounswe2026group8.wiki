@@ -34,3 +34,21 @@
 
 ### Asya Betül Keskin
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Ahmet Cem Çalık
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Ahmet Erdem Bulut
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Mete Damar
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Asya Betül Keskin
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Ekin Menken
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+
+### Barış Öksüz
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)

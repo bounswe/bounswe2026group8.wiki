@@ -12,7 +12,7 @@
 </details>
 
 # Weekly Meetings
-
+* Weekly Meeting 1 (15.02.2026)
 
 
 # Lab Reports

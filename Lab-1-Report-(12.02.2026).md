@@ -64,3 +64,4 @@
 ### Barış Öksüz
 - Created an individual wikipage [#6](https://github.com/bounswe/bounswe2026group8/issues/6)
 - Created the lab report [#10](https://github.com/bounswe/bounswe2026group8/wiki/Lab-1-Report)
+- Reviewed issue: [#4](https://github.com/bounswe/bounswe2026group8/issues/4)

@@ -44,8 +44,8 @@
 ### Mete Damar
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
 
-### Asya Betül Keskin
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+### Ahmet Hamza Çakmak
+- Created an individual wikipage [#2](https://github.com/bounswe/bounswe2026group8/issues/2)
 
 ### Ekin Menken
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)

@@ -8,7 +8,7 @@
 * [Mete Damar](https://github.com/bounswe/bounswe2026group8/wiki/Personal-Wiki-Page:-Mete-DAMAR)
 * [[Ekin Menken]]
 * [[İrem Önen]]
-
+* [[Ahmet Cem Çalık]]
 </details>
 
 # Weekly Meetings

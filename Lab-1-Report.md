@@ -8,7 +8,7 @@
 
 • **Ahmet Hamza Çakmak**: [Ahmet Hamza wiki](https://github.com/bounswe/bounswe2026group8/wiki/Ahmet-Hamza-%C3%87akmak)
 
-• **Ahmet Cem Çalık**: [Ahmet Cem wiki]
+• **Ahmet Cem Çalık**: [Ahmet Cem wiki](https://github.com/bounswe/bounswe2026group8/wiki/Ahmet-Cem-%C3%87al%C4%B1k)
 
 • **Mete Damar**: [Mete wiki](https://github.com/bounswe/bounswe2026group8/wiki/Personal-Wiki-Page:-Mete-DAMAR)  
 

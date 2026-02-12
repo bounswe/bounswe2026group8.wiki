@@ -16,4 +16,4 @@
 
 
 # Lab Reports
-* [[Lab 1 Report (12 02 2026)]]
+* [[Lab 1 Report (12.02.2026)]]

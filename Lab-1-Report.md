@@ -24,7 +24,7 @@
 
 ---
 
-**Weekly Meeting Date:** [15.02.2026], [19.00]  
+**Weekly Meeting Date:** 15.02.2026, 19.00  
 
 **Link to Requirements Wiki Page:** [Requirements](https://github.com/bounswe/bounswe2026group8/wiki/Requirements)
 

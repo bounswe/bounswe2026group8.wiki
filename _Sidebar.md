@@ -13,4 +13,6 @@
 
 # Weekly Meetings
 
+* [[Lab 1 Report]]
+
 # Lab Reports

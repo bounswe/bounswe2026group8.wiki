@@ -1,4 +1,4 @@
-# Requirements – YourProjectName
+# Requirements
 
 ## Functional Requirements
 

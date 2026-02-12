@@ -1,4 +1,4 @@
-Team Communicator: Ahmet Erdem Bulut**Team Communicator:** [Name Surname]
+**Team Communicator:** Ahmet Erdem Bulut
 
 ---
 

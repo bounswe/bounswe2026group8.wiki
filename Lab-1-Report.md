@@ -31,3 +31,6 @@
 ---
 
 ## Individual Contributions
+
+### Asya Betül Keskin
+- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)

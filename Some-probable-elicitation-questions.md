@@ -2,9 +2,13 @@ Elicitation Questions – Neighborhood Emergency Preparedness Hub
 
 1️⃣ Stakeholder Identification
 Who are the primary user groups? (individual residents, families, elderly, volunteers, local authorities?)
+
 Are emergency services or municipal authorities stakeholders in this system?
+
 How is a “neighborhood” defined (geographical radius, administrative boundary, user-defined area)?
+
 Who will maintain or moderate neighborhood data?
+
 Are there vulnerable groups (elderly, disabled individuals) that require special consideration?
 
 2️⃣ Problem & Context Understanding

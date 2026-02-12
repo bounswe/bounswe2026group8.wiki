@@ -21,3 +21,6 @@
 * The system shall support at least 500 concurrent users.
 
 * The system shall provide a user-friendly interface.
+
+## Notes
+* This overall page and fine details are subject to change as the project progresses and more information is gathered.

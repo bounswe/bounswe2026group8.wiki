@@ -16,10 +16,8 @@ FR4: The system shall store user data securely.
 
 NFR1: The system shall respond within 2 seconds under normal load.
 
-NFR2: The system shall ensure data confidentiality using encryption.
+NFR2: The system shall be available 99% of the time.
 
-NFR3: The system shall be available 99% of the time.
+NFR3: The system shall support at least 500 concurrent users.
 
-NFR4: The system shall support at least 500 concurrent users.
-
-NFR5: The system shall provide a user-friendly interface.
+NFR4: The system shall provide a user-friendly interface.

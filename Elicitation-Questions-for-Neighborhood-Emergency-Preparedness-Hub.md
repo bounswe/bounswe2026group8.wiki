@@ -1,4 +1,4 @@
-Blank for now...Elicitation Questions – Neighborhood Emergency Preparedness Hub
+Elicitation Questions – Neighborhood Emergency Preparedness Hub
 
 1- Stakeholder Identification
 Who are the primary user groups? (individual residents, families, elderly, volunteers, local authorities?)

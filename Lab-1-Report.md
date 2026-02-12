@@ -4,9 +4,16 @@
 
 ## Individual Wiki Pages
 
-• **[Student Name 1]**: [Insert Link]  
-• **[Student Name 2]**: [Insert Link]  
-• **[Student Name 3]**: [Insert Link]  
+• **Ahmet Erdem Bulut**: [Insert Link]  
+• **Ahmet Hamza Çakmak**: [Insert Link]  
+• **Ahmet Cem Çalık**: [Insert Link]
+• **Mete Damar**: [Insert Link]  
+• **Asya Betül Keskin**: [Insert Link]  
+• **Ekin Menken**: [Insert Link]
+• **Barış Öksüz**: [Insert Link]  
+• **İrem Önen**: [Insert Link]  
+  
+
 
 ---
 

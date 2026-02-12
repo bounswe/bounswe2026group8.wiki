@@ -42,7 +42,7 @@
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
 
 ### Mete Damar
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+- Created an individual wikipage [#3](https://github.com/bounswe/bounswe2026group8/issues/3)
 
 ### Ahmet Hamza Çakmak
 - Created an individual wikipage [#2](https://github.com/bounswe/bounswe2026group8/issues/2)

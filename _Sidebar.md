@@ -4,6 +4,7 @@
 * [[Asya Betül Keskin]]
 * [[Ahmet Hamza Çakmak]]
 * [[Ahmet Erdem Bulut]]
+* [[Barış Öksüz]]
 
 </details>
 

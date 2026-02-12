@@ -4,21 +4,21 @@
 
 ## Individual Wiki Pages
 
-• **Ahmet Erdem Bulut**: [Insert Link]  
+• **Ahmet Erdem Bulut**: [Ahmet Erdem wiki](https://github.com/bounswe/bounswe2026group8/wiki/Ahmet-Erdem-Bulut)  
 
-• **Ahmet Hamza Çakmak**: [Insert Link]  
+• **Ahmet Hamza Çakmak**: [Ahmet Hamza wiki](https://github.com/bounswe/bounswe2026group8/wiki/Ahmet-Hamza-%C3%87akmak)
 
-• **Ahmet Cem Çalık**: [Insert Link]
+• **Ahmet Cem Çalık**: [Ahmet Cem wiki]
 
-• **Mete Damar**: [Insert Link]  
+• **Mete Damar**: [Mete wiki](https://github.com/bounswe/bounswe2026group8/wiki/Personal-Wiki-Page:-Mete-DAMAR)  
 
-• **Asya Betül Keskin**: [Insert Link]  
+• **Asya Betül Keskin**: [Asya wiki](https://github.com/bounswe/bounswe2026group8/wiki/Asya-Bet%C3%BCl-Keskin)
 
-• **Ekin Menken**: [Insert Link]
+• **Ekin Menken**: [Ekin wiki](https://github.com/bounswe/bounswe2026group8/wiki/Ekin-Menken)
 
-• **Barış Öksüz**: [Insert Link]  
+• **Barış Öksüz**: [Barış wiki](https://github.com/bounswe/bounswe2026group8/wiki/Bar%C4%B1%C5%9F-%C3%96ks%C3%BCz) 
 
-• **İrem Önen**: [Insert Link]  
+• **İrem Önen**: [İrem wiki](https://github.com/bounswe/bounswe2026group8/wiki/%C4%B0rem-%C3%96nen)
   
 
 

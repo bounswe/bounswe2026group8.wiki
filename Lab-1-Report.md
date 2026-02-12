@@ -51,4 +51,4 @@
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
 
 ### Barış Öksüz
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
+- Created an individual wikipage [#6](https://github.com/bounswe/bounswe2026group8/issues/6)

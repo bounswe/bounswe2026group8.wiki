@@ -49,6 +49,10 @@
 
 ### Ekin Menken
 - Created an individual wikipage [#8](https://github.com/bounswe/bounswe2026group8/issues/8)
+- Set up  the sidebar [#11](https://github.com/bounswe/bounswe2026group8/issues/11)
+
+### İrem Önen
+- Created my wikipage [#12](https://github.com/bounswe/bounswe2026group8/issues/12)
 
 ### Barış Öksüz
 - Created an individual wikipage [#6](https://github.com/bounswe/bounswe2026group8/issues/6)

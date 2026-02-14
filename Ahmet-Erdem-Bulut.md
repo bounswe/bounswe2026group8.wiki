@@ -7,7 +7,7 @@
 Hi, I'm **Ahmet Erdem Bulut**.  
 I am a junior Computer Engineering student at Boğaziçi University. I am mostly interested in deep learning and neuromorphic computing, with a specific focus on Spiking Neural Networks (SNNs) which are biologically inspired neural networks. 
 
-Beyond my technical studies, I love reading and cinema. I have also been learning to play the bass guitar for a year, trying to keep the rhythm steady and improving my musical knowledge.
+Other than my technical studies, I love reading and cinema. I have also been learning to play the bass guitar for a year, trying to keep the rhythm steady and improving my musical knowledge.
 
 ---
 

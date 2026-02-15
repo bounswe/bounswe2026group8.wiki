@@ -9,8 +9,6 @@ Hi, I'm Irem Önen. I am a senior Computer Engineering student at Boğaziçi Uni
 ***
 ### Contact
 Feel free to reach out to me via:
-**Email:** irem.onen@std.bogazici.edu.tr
-
-**LinkedIn:** [İrem Önen](https://www.linkedin.com/in/irem-%C3%B6nen/)
-
-**GitHub:** [iremonen](https://github.com/iremonen)
+* **Email:** irem.onen@std.bogazici.edu.tr
+* **LinkedIn:** [İrem Önen](https://www.linkedin.com/in/irem-%C3%B6nen/)
+* **GitHub:** [iremonen](https://github.com/iremonen)

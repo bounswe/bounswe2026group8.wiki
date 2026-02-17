@@ -13,7 +13,7 @@
 
 ## Participants
 
-- [] Asya Betül Keskin  
+- [X] Asya Betül Keskin  
 - [ ] Ahmet Hamza Çakmak  
 - [ ] Ahmet Erdem Bulut
 - [ ] Barış Öksüz

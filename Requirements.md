@@ -18,9 +18,9 @@
 
 * The system shall allow a user to create a help request, specifying category, urgency level, description.
 
-* The system shall allow a user to create an offer of help specifying category, skill/resource, description, and availability.
+* The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
 
-* The system shall provide a messaging or contact mechanism between matched users(the requester and the helper).
+* The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
 
 * The system shall allow users to report inappropriate or harmful content or users.
 

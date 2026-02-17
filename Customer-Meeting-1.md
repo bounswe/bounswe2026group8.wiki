@@ -51,7 +51,7 @@ To discuss and validate our elicitation questions with the customer and clarify 
 
 ## Action Items
 
-- [ ] Action item 1 – Responsible: Name  
-- [ ] Action item 2 – Responsible: Name  
+- Action item 1 – Responsible: Name  
+- Action item 2 – Responsible: Name  
 
 

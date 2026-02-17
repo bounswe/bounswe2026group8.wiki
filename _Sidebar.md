@@ -17,3 +17,10 @@
 
 # Lab Reports
 * [[Lab 1 Report (12.02.2026)]]
+
+<details>
+<summary>Customer Meetings</summary>
+
+- [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-1)
+
+</details>

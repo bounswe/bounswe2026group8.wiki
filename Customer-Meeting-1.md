@@ -13,14 +13,14 @@
 
 ## Participants
 
-- ☐ Asya Betül Keskin  
-- ☐ Ahmet Hamza Çakmak  
-- ☐ Ahmet Erdem Bulut
-- ☐ Barış Öksüz
-- ☐ Mete Damar
-- ☐ Ekin Menken
-- ☐ İrem Önen
-- ☐ Ahmet Cem Çalık 
+- [ ] Asya Betül Keskin  
+- [ ] Ahmet Hamza Çakmak  
+- [ ] Ahmet Erdem Bulut
+- [ ] Barış Öksüz
+- [ ] Mete Damar
+- [ ] Ekin Menken
+- [ ] İrem Önen
+- [ ] Ahmet Cem Çalık 
 
 ---
 

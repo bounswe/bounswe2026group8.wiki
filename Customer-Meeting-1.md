@@ -5,7 +5,7 @@
 ## Details
 
 - **Date:** 18/02/2026
-- **Location:** Google Meet / Meeting link  
+- **Location:** Google Meet / [https://meet.google.com/yvd-gvmc-sbr](https://meet.google.com/yvd-gvmc-sbr)
 - **Duration:** 19:30 – 20:00
 - **Customer:** Kutay Eroğlu
 

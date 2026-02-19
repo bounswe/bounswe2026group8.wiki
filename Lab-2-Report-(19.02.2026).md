@@ -1,7 +1,3 @@
-**Team Communicator:** Ahmet Erdem Bulut
-
----
-
 ## Wiki Pages for Scenarios & Mock-ups
 
 

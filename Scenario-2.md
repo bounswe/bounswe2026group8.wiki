@@ -2,32 +2,52 @@
 
 ## User Profile
 
-Describe the user here, provide basic information to solidify some character traits.
+Ali Yılmaz
+12 years old
+Middle school student
+Male
+Afraid of earthquake
+Thinks his family is not fully prepared for an earthquake
 
 ## Goals
 
-Explain the reasons why user is about to interact with the system, what is the motivation.
+- Wants to learn the appropriate actions to take before, during and after an earthquake 
+- The don't have an earthquake emergency kit at home, so he wants to learn how to prepare one
+- Wants to learn about other disasters
+- Wants to take advices from professionals
 
 
 ## Pre-conditions
 
-Briefly state the assumptions of this scenario, e.g. "User is already registered to the system".
+- Some people are already using the website.
+- There is enough verificated instructional content given by professionals in website forum.
+- There are posts about people taking advices from others.
 
 
 ## Main Flow
 
 Provide a step-by-step flow of actions taken by the user or operated by the system, e.g.
 
-- User does this.
-- User does that.
-- System redirects to there.
+- Opens the website and clicks sign up.
+- Signs up using his mail address, chooses a username and password and verifies his account.
+- Click the forum section and sees all forum posts. 
+- Types earthquake to the search bar and website shows eartquake-related posts.
+- Scrolls until he finds a emergency kit post by an expert.
+- He couldn't find a post by an expert by scrolling so he selects "professionals" in "poster" filter.
+- He finds an "Emergency Kit Preparation" post by an expert and opens it.
+- He reads the instructions there and finds it useful, so he upvotes the post.
+- He reads comments made on the post to learn further information.
+
 
 
 ## Criteria
 
-Provide a list of references to the requirements addressed through the scenario. e.g.
-
-- 1.1.2 User shall be able to ...
+- Users shall be able to create accounts using their unique mail adresses and unique user names.
+- Users shall be able to post in forum and read what has been posted.
+- Users shall be able to search what they want to learn about in a search bar in forum.
+- Users shall be to filter posts from experts and general users in the forum.
+- Users shall be able to upvote or downvote posts in the forum.
+- Users shall be able comment on forum posts.
 
 ## Mock-up
 

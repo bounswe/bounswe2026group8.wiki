@@ -2,12 +2,12 @@
 
 ## User Profile
 
-Ali Yılmaz
-12 years old
-Middle school student
-Male
-Afraid of earthquake
-Thinks his family is not fully prepared for an earthquake
+- **Name:** Ali Yılmaz
+- **Age:** 12 years old
+- **Occupation:** Middle school student
+- **Gender:** Male
+- **Character Traits:** Afraid of earthquake
+, Thinks his family is not fully prepared for an earthquake
 
 ## Goals
 

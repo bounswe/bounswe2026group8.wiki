@@ -4,12 +4,13 @@
 ![Sheila Davis Profile](https://www.shutterstock.com/image-photo/professional-cheerful-black-doctor-smiling-600nw-2394167785.jpg)
 
 
-Sheila Davis is a family doctor.
-Her bussiness hours 
-***
+Sheila Davis
+
+Local Resident
+
+Family Doctor
 
 
-Describe the user here, provide basic information to solidify some character traits.
 
 ## Goals
 
@@ -39,5 +40,6 @@ Describe the user here, provide basic information to solidify some character tra
 
 ## Mock-up
 
-List of images illustrating the crucial components of the system and the interaction of the user. 
-
+![alt](https://github.com/user-attachments/assets/a6895499-dc67-4931-9233-0340d699e4d1)
+![alt](https://github.com/user-attachments/assets/f8d8dc23-64a1-41e0-873d-ef5e2c549dd7)
+![alt](https://github.com/user-attachments/assets/b97d761a-78aa-4930-b8af-4ef766a99c14)

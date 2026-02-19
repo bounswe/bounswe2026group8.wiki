@@ -64,8 +64,9 @@ His motivation is to provide rapid medical assistance and reduce response time.
 
 ## Mock-up  
 Push notification arrived:
+<img width="299" height="521" alt="Screenshot 2026-02-19 at 14 35 34" src="https://github.com/user-attachments/assets/c4869bcd-337b-4cab-9323-c0e92d3ce3d8" />
 
-<img width="382" height="579" alt="Screenshot 2026-02-19 at 14 20 28" src="https://github.com/user-attachments/assets/93df78c0-b659-4d9a-a81e-02b4c964b0ca" />
+
 <br>
 
 Our user sees the emergency report:

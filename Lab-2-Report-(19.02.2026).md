@@ -35,9 +35,10 @@
 - Created requirements page [#14](https://github.com/bounswe/bounswe2026group8/issues/14)
 
 ### Mete Damar
-- Created an [individual wikipage](https://github.com/bounswe/bounswe2026group8/wiki/Personal-Wiki-Page:-Mete-DAMAR) [#3](https://github.com/bounswe/bounswe2026group8/issues/3)
-- Opened issues:[#3](https://github.com/bounswe/bounswe2026group8/issues/3)
-- Reviewed issues: [#1](https://github.com/bounswe/bounswe2026group8/issues/1),[#13](https://github.com/bounswe/bounswe2026group8/issues/13)
+- Cowrote [[Scenario 3]] [#24](https://github.com/bounswe/bounswe2026group8/issues/24)
+- Created [[Lab 2 Report (19.02.2026)]] [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
+- Opened issues:[#24](https://github.com/bounswe/bounswe2026group8/issues/24)\ [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
+- Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Asya Betül Keskin
 - Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)

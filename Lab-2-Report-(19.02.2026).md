@@ -22,10 +22,10 @@
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ahmet Hamza Çakmak
-- Wrote the wiki page scenerio 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
+- Wrote the wiki page scenario 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Ahmet Cem Çalık
-- Wrote the wiki page scenerio 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
+- Wrote the wiki page scenario 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Mete Damar
 - Cowrote [[Scenario 3]] [#24](https://github.com/bounswe/bounswe2026group8/issues/24)
@@ -38,13 +38,14 @@
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ekin Menken
-- Created an individual wikipage [#8](https://github.com/bounswe/bounswe2026group8/issues/8)
-- Set up the sidebar [#11](https://github.com/bounswe/bounswe2026group8/issues/11)
+- Draw mock-ups for expert user account creation [Scenario 1](https://github.com/bounswe/bounswe2026group8/issues/28)
+- Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 
 ### Barış Öksüz
 - Prepared the mock-up for [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
 - Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### İrem Önen
-- Created my wikipage [#12](https://github.com/bounswe/bounswe2026group8/issues/12)
+- Wrote an expert user account creation scenario [Scenario 1](https://github.com/bounswe/bounswe2026group8/issues/28)
+- Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 

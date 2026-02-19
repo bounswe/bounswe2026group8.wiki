@@ -1,58 +1,35 @@
 # Scenario 1
 
 ## User Profile
-[Describe the user briefly. Include background, role, and context.]
 
----
+Describe the user here, provide basic information to solidify some character traits.
 
-## User Goals
-- [Goal 1]
-- [Goal 2]
-- [Goal 3]
+## Goals
 
----
+Explain the reasons why user is about to interact with the system, what is the motivation.
 
-## Pre-condition
-- [State what must already exist in the system before the scenario starts.]
-- [Example: There are already registered users in the system.]
-- [Example: The system database contains available help requests.]
 
----
+## Pre-conditions
 
-## Main Flow (Steps)
+Briefly state the assumptions of this scenario, e.g. "User is already registered to the system".
 
-- User opens the application.
-- User performs [action].
-- System displays [result].
-- User selects [option].
-- System requests [input].
-- User provides [input].
-- System confirms [action].
-- User completes [final action].
 
----
+## Main Flow
+
+Provide a step-by-step flow of actions taken by the user or operated by the system, e.g.
+
+- User does this.
+- User does that.
+- System redirects to there.
+
 
 ## Criteria
 
-X.1 User shall [functional requirement].
+Provide a list of references to the requirements addressed through the scenario. e.g.
 
-X.1.1 The system shall [detailed behavior].
+- 1.1.2 User shall be able to ...
 
-X.1.1.1 The system shall [more specific condition].
+## Mock-up
 
-X.2 The system shall [another requirement].
+List of images illustrating the crucial components of the system and the interaction of the user. 
 
----
-
-## Alternative Flow (Optional)
-
-- If [condition occurs],
-- The system shall [different behavior].
-
----
-
-## Risk
-
-- [Risk 1]
-- [Risk 2]
-- [Risk 3]

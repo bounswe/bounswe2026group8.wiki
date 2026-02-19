@@ -42,12 +42,12 @@ Provide a step-by-step flow of actions taken by the user or operated by the syst
 
 ## Criteria
 
-- Users shall be able to create accounts using their unique mail adresses and unique user names.
-- Users shall be able to post in forum and read what has been posted.
-- Users shall be able to search what they want to learn about in a search bar in forum.
-- Users shall be to filter posts from experts and general users in the forum.
-- Users shall be able to upvote or downvote posts in the forum.
-- Users shall be able comment on forum posts.
+- 1.1 Users shall be able to create accounts using their unique mail adresses and unique user names.
+- 1.2 Users shall be able to post in forum and read what has been posted.
+- 1.3 Users shall be able to search what they want to learn about in a search bar in forum.
+- 1.4 Users shall be to filter posts from experts and general users in the forum.
+- 1.5 Users shall be able to upvote or downvote posts in the forum.
+- 1.6 Users shall be able comment on forum posts.
 
 ## Mock-up
 

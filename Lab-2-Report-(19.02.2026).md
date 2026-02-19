@@ -18,10 +18,8 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- Created an issue template [#1](https://github.com/bounswe/bounswe2026group8/issues/1)
-- Created a wiki structure for team members [#4](https://github.com/bounswe/bounswe2026group8/issues/4)
-- Created an individual wikipage [#7](https://github.com/bounswe/bounswe2026group8/issues/7)
-- Created elicitation questions page [#13](https://github.com/bounswe/bounswe2026group8/issues/13)
+- Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)
+- Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ahmet Hamza Çakmak
 - Created an individual wikipage [#2](https://github.com/bounswe/bounswe2026group8/issues/2)
@@ -37,8 +35,8 @@
 - Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Asya Betül Keskin
-- Created an individual wikipage [#9](https://github.com/bounswe/bounswe2026group8/issues/9)
-- Created requirements page [#14](https://github.com/bounswe/bounswe2026group8/issues/14)
+- Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)
+- Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ekin Menken
 - Created an individual wikipage [#8](https://github.com/bounswe/bounswe2026group8/issues/8)

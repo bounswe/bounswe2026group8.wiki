@@ -52,8 +52,10 @@ To discuss and validate our elicitation questions with the customer and clarify 
 - A map feature would be beneficial, especially for showing gathering points and emergency facilities.
 - Offline storage and battery usage should focus on efficiency and prioritizing critical data.
 - Having a forum and preparedness-related reminders was viewed positively, as it encourages continuous engagement rather than limiting the app to disaster moments only.
- 
-  
+- For vulnerable groups, more concrete accessibility mechanisms such as voice-based messaging for visually impaired users should be considered.
+- Offline mode should also allow access to expert-provided critical guidance and previously stored emergency information.
+- A prioritization mechanism may be required so that verified professionals or highly qualified individuals are not obstructed by unqualified responders in urgent situations.
+- Data storage should follow minimization principles to reduce unnecessary storage and optimize performance.
 
 ---
 

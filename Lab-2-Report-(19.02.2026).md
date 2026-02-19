@@ -37,7 +37,7 @@
 ### Mete Damar
 - Cowrote [[Scenario 3]] [#24](https://github.com/bounswe/bounswe2026group8/issues/24)
 - Created [[Lab 2 Report (19.02.2026)]] [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
-- Opened issues:[#24](https://github.com/bounswe/bounswe2026group8/issues/24)\ [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
+- Opened issues:[#24](https://github.com/bounswe/bounswe2026group8/issues/24), [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
 - Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Asya Betül Keskin

@@ -33,6 +33,16 @@
 * User shall comment on help requests.
 
 * User shall see the comments on help requests.
+
+* Users shall be able to post in forum and read what has been posted.
+
+* Users shall be able to search what they want to learn about in a search bar in forum.
+
+* Users shall be to filter posts from experts and general users in the forum.
+
+* Users shall be able to upvote or downvote posts in the forum.
+
+* Users shall be able to comment on forum posts.
 ---
 
 # Non-Functional Requirements

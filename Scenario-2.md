@@ -53,3 +53,8 @@ Provide a step-by-step flow of actions taken by the user or operated by the syst
 
 List of images illustrating the crucial components of the system and the interaction of the user. 
 
+<img width="1080" height="1080" alt="1" src="https://github.com/user-attachments/assets/83a2d277-d23d-44f8-a953-d9024b6950fb" />
+<img width="1080" height="1080" alt="2" src="https://github.com/user-attachments/assets/b37c8276-07b4-4211-9cc6-9d7475692d49" />
+<img width="1080" height="1080" alt="3" src="https://github.com/user-attachments/assets/f25fd1b8-7014-4d83-90f8-6f5c8f35e653" />
+<img width="1080" height="1080" alt="4" src="https://github.com/user-attachments/assets/b59c4345-fc13-4b7d-b2de-61c40ae2055f" />
+

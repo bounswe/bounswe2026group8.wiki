@@ -48,7 +48,7 @@ His motivation is to provide rapid medical assistance and reduce response time.
    > “I am on my way to help.”  
 9. He submits the comment.  
 10. The system confirms that the comment has been successfully posted.  
-11. Dr. Emre sees his comment on the request.
+11. Dr. Emre sees a visible status tag on the request:  **“Medical Expert Responding”**
 ---
 
 ## Criteria  

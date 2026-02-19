@@ -42,9 +42,8 @@
 - Set up the sidebar [#11](https://github.com/bounswe/bounswe2026group8/issues/11)
 
 ### Barış Öksüz
-- Created an individual wikipage [#6](https://github.com/bounswe/bounswe2026group8/issues/6)
-- Created the lab report [#10](https://github.com/bounswe/bounswe2026group8/wiki/Lab-1-Report)
-- Reviewed issue: [#4](https://github.com/bounswe/bounswe2026group8/issues/4)
+- Prepared the mock-up for [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
+- Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### İrem Önen
 - Created my wikipage [#12](https://github.com/bounswe/bounswe2026group8/issues/12)

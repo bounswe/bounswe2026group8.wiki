@@ -63,8 +63,8 @@
 -   The system shall scale to at least **1,000 registered users per
     neighborhood hub** (final value TBD).
 -   The system shall support at least:
-    -   **500 concurrent users per hub**
-    -   **5,000 concurrent users across all hubs**
+    -   **500? concurrent users per hub**
+    -   **5,000? concurrent users across all hubs**
 -   The system shall support burst traffic (e.g., disaster events)
     reaching **5× normal load** without outage.
 -   The system shall degrade gracefully under extreme load while
@@ -87,11 +87,9 @@
 
 -   The system shall minimize background network usage and avoid
     unnecessary polling.
--   The system shall rely on push notifications or event-driven
-    synchronization where possible.
 -   The system shall provide a **Low Power Mode** that reduces GPS
     usage, background processing, animations, and sync frequency.
--   The system shall not exceed **100MB of local storage** and shall
+-   The system shall not exceed **100MB?? of local storage** and shall
     provide controls to purge non-critical cached data.
 
 ## Usability & Accessibility

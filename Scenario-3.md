@@ -39,7 +39,7 @@ His motivation is to provide rapid medical assistance and reduce response time.
 
 1. Dr. Emre receives a **priority notification** indicating a nearby medical emergency.  
 2. He taps the notification.  
-3. The application opens the **Help Request Detail** page.  
+3. The application opens the **Emergency Report Page** page.  
 4. Dr. Emre reads the emergency description.  
 5. He checks the urgency level displayed.  
 6. He views the request location on the integrated map.  

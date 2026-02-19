@@ -48,25 +48,19 @@ His motivation is to provide rapid medical assistance and reduce response time.
    > “I am on my way to help.”  
 9. He submits the comment.  
 10. The system confirms that the comment has been successfully posted.  
-11. Dr. Emre sees a visible status tag on the request:  
-    **“Medical Expert Responding”**.  
-
+11. Dr. Emre sees his comment on the request.
 ---
 
 ## Criteria  
 
-- FR-1.3 User shall have role-based labels (Medical Expert).  
-- FR-2.2 User shall receive notifications based on role and proximity.  
-- FR-2.3 User shall view help request details including description and urgency.  
-- FR-2.4 User shall view request location on a map.  
-- FR-2.5 User shall comment on help requests.  
-- FR-2.6 System shall display an “Expert Responding” status when applicable.  
+- User shall have role-based labels (Medical Expert).  
+- User shall receive notifications based on role and proximity.  
+- User shall view help request details including description and urgency.  
+- User shall view request location on a map.  
+- User shall comment on help requests.  
+- User shall see the comments on help requests.  
 
 ---
 
 ## Mock-up  
 
-- Priority Emergency Notification screen  
-- Help Request Detail page with map  
-- Comment section  
-- “Medical Expert Responding” status tag

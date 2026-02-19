@@ -12,7 +12,7 @@
 ## Goals
 
 - Wants to learn the appropriate actions to take before, during and after an earthquake 
-- The don't have an earthquake emergency kit at home, so he wants to learn how to prepare one
+- They don't have an earthquake emergency kit at home, so he wants to learn how to prepare one
 - Wants to learn about other disasters
 - Wants to take advices from professionals
 

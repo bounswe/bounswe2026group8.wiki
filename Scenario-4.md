@@ -2,34 +2,46 @@
 
 ## User Profile
 
-Describe the user here, provide basic information to solidify some character traits.
+Name: Muhsin Çekoslovakyalı
+Location: Fatih
+System Role Label: Non-expert and not in vulnerable group user 
 
 ## Goals
 
-Explain the reasons why user is about to interact with the system, what is the motivation.
+To access information about location of predefined meeting point
 
 
 ## Pre-conditions
 
-Briefly state the assumptions of this scenario, e.g. "User is already registered to the system".
+- User already registerred to application.
+- Internet connection is not available.
+- Location services must be made available to the application while the application is not being used by the user.
+
 
 
 ## Main Flow
 
-Provide a step-by-step flow of actions taken by the user or operated by the system, e.g.
-
-- User does this.
-- User does that.
-- System redirects to there.
+- User enters to mobile application
+- Application observes there is no internet connection
+- System automatically enters into offline mode
+- User selects offline information access menu
+- User selects the gathering point information icon
+- Application shows the gathering points around the last online location of the user on a map
 
 
 ## Criteria
-
-Provide a list of references to the requirements addressed through the scenario. e.g.
-
-- 1.1.2 User shall be able to ...
+* Application shall be usable in offline mode while internet connection isnt available
+    * Application shall be able to diffarentiate between offline and online modes
+    * Application shall be able to show the offline features 
+        * Application shall be able to show the gathering points around the last online location of the user on a map
+* Information to be used in offline mode should be updated and saved into the device periodically when the device is in online mode.
+    * Map and gathering point information should be periodically updated and saved.
+    * Last location should be saved into the device periodically.
 
 ## Mock-up
 
-List of images illustrating the crucial components of the system and the interaction of the user. 
+<img width="531" height="748" alt="Ekran görüntüsü 2026-02-19 143042" src="https://github.com/user-attachments/assets/01e777b3-25a7-46b1-90b2-cae95725f06b" />
+<img width="489" height="721" alt="Ekran görüntüsü 2026-02-19 143334" src="https://github.com/user-attachments/assets/3689a41d-0add-48d1-90de-aa874ba5a397" />
+<img width="714" height="411" alt="Ekran görüntüsü 2026-02-19 143952" src="https://github.com/user-attachments/assets/71b675c2-c298-472c-9ef6-6056f1101489" />
+
 

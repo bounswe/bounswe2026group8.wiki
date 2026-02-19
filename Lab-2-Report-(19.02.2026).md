@@ -22,11 +22,10 @@
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ahmet Hamza Çakmak
-- Created an individual wikipage [#2](https://github.com/bounswe/bounswe2026group8/issues/2)
+- Wrote the wiki page scenerio 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Ahmet Cem Çalık
-- Created an individual wikipage [#5](https://github.com/bounswe/bounswe2026group8/issues/5)
-- Created requirements page [#14](https://github.com/bounswe/bounswe2026group8/issues/14)
+- Wrote the wiki page scenerio 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Mete Damar
 - Cowrote [[Scenario 3]] [#24](https://github.com/bounswe/bounswe2026group8/issues/24)

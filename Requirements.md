@@ -24,6 +24,15 @@
 
 * The system shall allow users to report inappropriate or harmful content/users.
 
+* User shall receive notifications based on role and proximity.
+
+* User shall view help request details including description and urgency.
+
+* User shall view request location on a map.
+
+* User shall comment on help requests.
+
+* User shall see the comments on help requests.
 ---
 
 # Non-Functional Requirements

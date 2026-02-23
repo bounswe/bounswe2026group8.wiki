@@ -13,6 +13,7 @@
 
 # Weekly Meetings
 * [Weekly Meeting 1 (15.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-1)
+* [Weekly Meeting 2 (23.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-2-(23.02.2026))
 
 
 # Lab Reports

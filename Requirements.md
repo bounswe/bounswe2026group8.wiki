@@ -1,8 +1,19 @@
 # Requirements
 
-## Functional Requirements
+## 1. Functional Requirements
 
-* The system shall allow users to create an account.
+- 1.1 User Types
+  - There should be 2 types of users: standard users, experts.
+
+  - 1.1.1 Standard Users
+
+    - 1.1.1.1 User shall comment on help requests.
+    - 1.1.1.2 User shall see the comments on help requests.
+  - 1.1.2 Experts
+    - 1.1.2.1 Guests shall be able to view the nodes and their references.
+
+- 1.2 Sign up & Login
+  - 1.1.1 The system shall allow users to create an account.
 
 * The system shall allow users to log in and log out.
 
@@ -30,9 +41,6 @@
 
 * User shall view request location on a map.
 
-* User shall comment on help requests.
-
-* User shall see the comments on help requests.
 
 * Users shall be able to post in forum and read what has been posted.
 

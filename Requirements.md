@@ -2,144 +2,121 @@
 
 ## 1. Functional Requirements
 
-- 1.1 User Types
+### 1.1 User Requirements
+
+- 1.1.1 User Types
   - There should be 2 types of users: standard users, experts.
 
   - 1.1.1 Standard Users
+    - 1.1.1.1 The system shall allow a user to list resources they can offer.
+    - 1.1.1.2 The system shall allow users to report inappropriate or harmful content/users.
+    - 1.1.1.3 User shall receive notifications based on role and proximity.
 
-    - 1.1.1.1 User shall comment on help requests.
-    - 1.1.1.2 User shall see the comments on help requests.
   - 1.1.2 Experts
-    - 1.1.2.1 Guests shall be able to view the nodes and their references.
+    - 1.1.2.1 The system shall allow a user to list expertise fields they possess.
 
 - 1.2 Sign up & Login
-  - 1.1.1 The system shall allow users to create an account.
+    - 1.2.1 The system shall allow users to create an account.
 
-* The system shall allow users to log in and log out.
+- 1.3 Forum
+    - 1.3.1 Users shall be able to comment on forum posts.
+    - 1.3.2 Users shall be able to upvote or downvote posts in the forum.
+    - 1.3.3 Users shall be to filter posts from experts and general users in the forum.
+    - 1.3.4 Users shall be able to post in forum and read what has been posted.
+    - 1.3.5 Users shall be able to search what they want to learn about in a search bar in forum.
 
-* The system shall allow users to submit requests.
+- 1.4 Help Requests
+    - 1.4.1 User shall comment on help requests.
+    - 1.4.2 User shall see the comments on help requests.
+    - 1.4.3 User shall view request location on a map.
+    - 1.4.4 User shall view help request details including description and urgency.
+    - 1.4.5 The system shall allow users to submit requests.
+    - 1.4.6 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
+    - 1.4.7 The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
 
-* The system shall store user data securely.
+- 1.5 Profile Preferences
+    - 1.5.1 The system shall allow users to log in and log out.
+    - 1.5.2 The system shall allow a user to set availability status.
 
-* The system shall allow a user to list skills they can offer.
+- 1.6 User Interactions
+    - 1.6.1 The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
 
-* The system shall allow a user to list resources they can offer.
+### 1.2 System Requirements
+- 1.2.1 The system shall store user data securely.
+- 1.2.2 The system shall support offline access to **critical hub data**.
 
-* The system shall allow a user to set availability status.
-
-* The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
-
-* The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
-
-* The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
-
-* The system shall allow users to report inappropriate or harmful content/users.
-
-* User shall receive notifications based on role and proximity.
-
-* User shall view help request details including description and urgency.
-
-* User shall view request location on a map.
-
-
-* Users shall be able to post in forum and read what has been posted.
-
-* Users shall be able to search what they want to learn about in a search bar in forum.
-
-* Users shall be to filter posts from experts and general users in the forum.
-
-* Users shall be able to upvote or downvote posts in the forum.
-
-* Users shall be able to comment on forum posts.
 ---
 
-# Non-Functional Requirements
+## 2. Non-Functional Requirements
 
-## Performance & Responsiveness
+### 2.1 Performance & Responsiveness
 
--   The system shall render the first interactive screen within **3
-    seconds** on mid-range mobile devices over a 3G connection.
--   The system shall keep background synchronization CPU usage below
-    **20% average** on typical mobile devices during sync operations.
--   The system shall remain responsive during background operations
-    without blocking core user interactions.
+**2.1.1** The system shall render the first interactive screen within **3 seconds** on mid-range mobile devices over a 3G connection.  
+**2.1.2** The system shall keep background synchronization CPU usage below **20% average** on typical mobile devices during sync operations.  
+**2.1.3** The system shall remain responsive during background operations without blocking core user interactions.  
 
-## Availability & Resilience
+---
 
--   The system shall operate in a **degraded mode** when connectivity is
-    unavailable, preserving access to cached critical data.
--   The system shall tolerate intermittent connectivity without data
-    loss, retrying synchronization using **exponential backoff**.
--   The system shall recover gracefully from crashes, restoring the last
-    consistent state upon next launch.
--   The system shall prevent permanent data loss caused by temporary
-    network failures.
+### 2.2 Availability & Resilience
 
-## Offline-First & Data Integrity
+**2.2.1** The system shall operate in a **degraded mode** when connectivity is unavailable, preserving access to cached critical data.  
+**2.2.2** The system shall tolerate intermittent connectivity without data loss, retrying synchronization using **exponential backoff**.  
+**2.2.3** The system shall recover gracefully from crashes, restoring the last consistent state upon next launch.  
+**2.2.4** The system shall prevent permanent data loss caused by temporary network failures.  
 
--   The system shall support offline access to **critical hub data**.
--   The system shall store offline changes locally and synchronize them
-    automatically when connectivity returns.
--   The system shall implement deterministic conflict resolution (e.g.,
-    versioning, timestamps, or merge strategies).
--   The system shall maintain data consistency between device storage
-    and backend systems.
+---
 
-## Scalability & Capacity
+### 2.3 Offline-First & Data Integrity
 
--   The system shall scale to at least **1,000 registered users per
-    neighborhood hub** (final value TBD).
--   The system shall support at least:
-    -   **500? concurrent users per hub**
-    -   **5,000? concurrent users across all hubs**
--   The system shall support burst traffic (e.g., disaster events)
-    reaching **5× normal load** without outage.
--   The system shall degrade gracefully under extreme load while
-    preserving critical functionality.
+**2.3.1** The system shall store offline changes locally and synchronize them automatically when connectivity returns.  
+**2.3.2** The system shall implement deterministic conflict resolution (e.g., versioning, timestamps, or merge strategies).  
+**2.3.3** The system shall maintain data consistency between device storage and backend systems.  
 
-## Security & Privacy
+---
 
--   The system shall use **TLS encryption** for all network
-    communications.
--   The system shall encrypt sensitive data at rest on supported devices
-    and in backend storage.
--   The system shall enforce **role-based access control (RBAC)** (e.g.,
-    coordinator vs. resident).
--   The system shall minimize personal data collection and support
-    pseudonymous participation where feasible.
--   The system shall provide a **Privacy in Crisis mode** that limits
-    publicly visible data.
+### 2.4 Scalability & Capacity
 
-## Battery & Device Resource Efficiency
+**2.4.1** The system shall scale to at least **1,000 registered users per neighborhood hub** (final value TBD).  
+**2.4.2** The system shall support at least **500 concurrent users per hub**.  
+**2.4.3** The system shall support at least **5,000 concurrent users across all hubs**.  
+**2.4.4** The system shall support burst traffic (e.g., disaster events) reaching **5× normal load** without outage.  
+**2.4.5** The system shall degrade gracefully under extreme load while preserving critical functionality.  
 
--   The system shall minimize background network usage and avoid
-    unnecessary polling.
--   The system shall provide a **Low Power Mode** that reduces GPS
-    usage, background processing, animations, and sync frequency.
--   The system shall not exceed **100MB?? of local storage** and shall
-    provide controls to purge non-critical cached data.
+---
 
-## Usability & Accessibility
+### 2.5 Security & Privacy
 
--   The system shall support multi-language UI and localized content for
-    target regions.
--   The system shall provide clear offline indicators and visible
-    synchronization status.
+**2.5.1** The system shall use **TLS encryption** for all network communications.  
+**2.5.2** The system shall encrypt sensitive data at rest on supported devices and in backend storage.  
+**2.5.3** The system shall enforce **role-based access control (RBAC)** (e.g., coordinator vs. resident).  
+**2.5.4** The system shall minimize personal data collection and support pseudonymous participation where feasible.  
+**2.5.5** The system shall provide a **Privacy in Crisis mode** that limits publicly visible data.  
 
-## Reliability of Critical Features
+---
 
--   The system shall ensure that emergency-critical flows remain usable
-    even under degraded conditions.
--   The system shall timestamp all emergency events using a consistent
-    time source and handle clock drift when offline.
+### 2.6 Battery & Device Resource Efficiency
 
-## Compatibility & Portability
+**2.6.1** The system shall minimize background network usage and avoid unnecessary polling.  
+**2.6.2** The system shall provide a **Low Power Mode** that reduces GPS usage, background processing, animations, and sync frequency.  
+**2.6.3** The system shall not exceed **100MB of local storage** and shall provide controls to purge non-critical cached data.  
 
--   The system shall support low-end devices (e.g., 2GB RAM) without
-    functional loss for core features.
--   The system shall operate under constrained network conditions (high
-    latency, packet loss) without breaking core flows.
+---
 
+### 2.7 Usability & Accessibility
 
-## Notes
-* This overall page and fine details are subject to change as the project progresses and more information is gathered.
+**2.7.1** The system shall support multi-language UI and localized content for target regions.  
+**2.7.2** The system shall provide clear offline indicators and visible synchronization status.  
+
+---
+
+### 2.8 Reliability of Critical Features
+
+**2.8.1** The system shall ensure that emergency-critical flows remain usable even under degraded conditions.  
+**2.8.2** The system shall timestamp all emergency events using a consistent time source and handle clock drift when offline.  
+
+---
+
+### 2.9 Compatibility & Portability
+
+**2.9.1** The system shall support low-end devices (e.g., 2GB RAM) without functional loss for core features.  
+**2.9.2** The system shall operate under constrained network conditions (high latency, packet loss) without breaking core flows.

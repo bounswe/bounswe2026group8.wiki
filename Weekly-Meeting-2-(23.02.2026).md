@@ -34,8 +34,8 @@ To review the previous weeks, identify project deficiencies, and divide the work
 
 - Review meeting results of the customer meeting 1
 - Discuss usage of "Projects" page in Github
-- Arrenge the Requirements as independent as possible and enumerate them
-- Arrenge the Wiki Home Page
+- Arrange the Requirements as independent as possible and enumerate them
+- Arrange the Wiki Home Page
 
 ---
 
@@ -55,7 +55,7 @@ To review the previous weeks, identify project deficiencies, and divide the work
 - @iremonen and @asyabetulkeskin will arragne requirements and enumerate them (issue link)
 - @barisoksuz and @MeteDamar and @Ahmet-Hamza-Cakmak will research offline messaging. (issue link)
 - @AhmetCemCalik and @MeteDamar will create a Glossary Page. (issue link)
-- @ahmeterdmbulut will arrange the Wiki Home page. (issue link)
+- @ahmeterdmbulut will arrange the Wiki Home page. [#30](https://github.com/bounswe/bounswe2026group8/issues/30)
 - @ekinmenken will research mobile, frontend, and backend frameworks. (issue link)
   
 

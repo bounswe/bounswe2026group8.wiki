@@ -68,7 +68,7 @@ This gives clear user expectations and avoids confusion.
 
 # 5. Delivery Rules
 
-(The following is makes sense to me because a panicked user may post to online feed instead of offline and that message should not vanish)
+(The followin makes sense to me because a panicked user may post to online feed instead of offline and that message should not vanish)
 
 ### If Internet Available:
 

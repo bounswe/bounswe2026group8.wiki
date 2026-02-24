@@ -17,7 +17,7 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 
 ## Objectives
 
-- Provide a reliable platform that functions under real disaster conditions
+- Provide a reliable platform that functions under real disasters
 - Enable community members to register resources, skills, and needs
 - Support coordination between neighbors during and after emergencies
 - Ensure battery efficient design for low-power situations

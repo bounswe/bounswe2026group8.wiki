@@ -7,39 +7,39 @@
 - 1.1.1 User Types
   - There should be 2 types of users: standard users, experts.
 
-  - 1.1.1 Standard Users
-    - 1.1.1.1 The system shall allow a user to list resources they can offer.
-    - 1.1.1.2 The system shall allow users to report inappropriate or harmful content/users.
-    - 1.1.1.3 User shall receive notifications based on role and proximity.
+  - 1.1.1.1 Standard Users
+    - 1.1.1.1.1 The system shall allow a user to list resources they can offer.
+    - 1.1.1.1.2 The system shall allow users to report inappropriate or harmful content/users.
+    - 1.1.1.1.3 User shall receive notifications based on role and proximity.
 
-  - 1.1.2 Experts
-    - 1.1.2.1 The system shall allow a user to list expertise fields they possess.
+  - 1.1.1.2 Experts
+    - 1.1.1.2.1 The system shall allow a user to list expertise fields they possess.
 
-- 1.2 Sign up & Login
-    - 1.2.1 The system shall allow users to create an account.
+- 1.1.2 Sign up & Login
+    - 1.1.2.1 The system shall allow users to create an account.
 
-- 1.3 Forum
-    - 1.3.1 Users shall be able to comment on forum posts.
-    - 1.3.2 Users shall be able to upvote or downvote posts in the forum.
-    - 1.3.3 Users shall be to filter posts from experts and general users in the forum.
-    - 1.3.4 Users shall be able to post in forum and read what has been posted.
-    - 1.3.5 Users shall be able to search what they want to learn about in a search bar in forum.
+- 1.1.3 Forum
+    - 1.1.3.1 Users shall be able to comment on forum posts.
+    - 1.1.3.2 Users shall be able to upvote or downvote posts in the forum.
+    - 1.1.3.3 Users shall be to filter posts from experts and general users in the forum.
+    - 1.1.3.4 Users shall be able to post in forum and read what has been posted.
+    - 1.1.3.5 Users shall be able to search what they want to learn about in a search bar in forum.
 
-- 1.4 Help Requests
-    - 1.4.1 User shall comment on help requests.
-    - 1.4.2 User shall see the comments on help requests.
-    - 1.4.3 User shall view request location on a map.
-    - 1.4.4 User shall view help request details including description and urgency.
-    - 1.4.5 The system shall allow users to submit requests.
-    - 1.4.6 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
-    - 1.4.7 The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
+- 1.1.4 Help Requests
+    - 1.1.4.1 User shall comment on help requests.
+    - 1.1.4.2 User shall see the comments on help requests.
+    - 1.1.4.3 User shall view request location on a map.
+    - 1.1.4.4 User shall view help request details including description and urgency.
+    - 1.1.4.5 The system shall allow users to submit requests.
+    - 1.1.4.6 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
+    - 1.1.4.7 The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
 
-- 1.5 Profile Preferences
-    - 1.5.1 The system shall allow users to log in and log out.
-    - 1.5.2 The system shall allow a user to set availability status.
+- 1.1.5 Profile Preferences
+    - 1.1.5.1 The system shall allow users to log in and log out.
+    - 1.1.5.2 The system shall allow a user to set availability status.
 
-- 1.6 User Interactions
-    - 1.6.1 The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
+- 1.1.6 User Interactions
+    - 1.1.6.1 The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
 
 ### 1.2 System Requirements
 - 1.2.1 The system shall store user data securely.

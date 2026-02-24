@@ -56,7 +56,6 @@ Two sections per hub:
 ## Online Feed
 
 -   Server-first delivery
--   Persistent hub timeline
 -   Global reach
 
 ## Offline Feed

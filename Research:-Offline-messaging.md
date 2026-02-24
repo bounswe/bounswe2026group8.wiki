@@ -62,7 +62,7 @@ Two sections per hub:
 
 -   Mesh-first delivery (even if online) (an online user may want to send messages to the people that are offline, so he/she posts here and mesh communication starts)
 -   Intended for local emergency broadcast
--   Short TTL
+-   Short TTL (not sure about this)
 
 This gives clear user expectations and avoids confusion.
 

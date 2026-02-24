@@ -51,72 +51,64 @@
 
 ### 2.1 Performance & Responsiveness
 
-**2.1.1** The system shall render the first interactive screen within **3 seconds** on mid-range mobile devices over a 3G connection.  
-**2.1.2** The system shall keep background synchronization CPU usage below **20% average** on typical mobile devices during sync operations.  
-**2.1.3** The system shall remain responsive during background operations without blocking core user interactions.  
+- 2.1.1 The system shall render the first interactive screen within **3 seconds** on mid-range mobile devices over a 3G connection.  
+- 2.1.2 The system shall keep background synchronization CPU usage below **20% average** on typical mobile devices during sync operations.  
+- 2.1.3 The system shall remain responsive during background operations without blocking core user interactions.  
 
----
 
 ### 2.2 Availability & Resilience
 
-**2.2.1** The system shall operate in a **degraded mode** when connectivity is unavailable, preserving access to cached critical data.  
-**2.2.2** The system shall tolerate intermittent connectivity without data loss, retrying synchronization using **exponential backoff**.  
-**2.2.3** The system shall recover gracefully from crashes, restoring the last consistent state upon next launch.  
-**2.2.4** The system shall prevent permanent data loss caused by temporary network failures.  
+- 2.2.1 The system shall operate in a **degraded mode** when connectivity is unavailable, preserving access to cached critical data.  
+- 2.2.2 The system shall tolerate intermittent connectivity without data loss, retrying synchronization using **exponential backoff**.  
+- 2.2.3 The system shall recover gracefully from crashes, restoring the last consistent state upon next launch.  
+- 2.2.4 The system shall prevent permanent data loss caused by temporary network failures.  
 
----
 
 ### 2.3 Offline-First & Data Integrity
 
-**2.3.1** The system shall store offline changes locally and synchronize them automatically when connectivity returns.  
-**2.3.2** The system shall implement deterministic conflict resolution (e.g., versioning, timestamps, or merge strategies).  
-**2.3.3** The system shall maintain data consistency between device storage and backend systems.  
+- 2.3.1 The system shall store offline changes locally and synchronize them automatically when connectivity returns.  
+- 2.3.2 The system shall implement deterministic conflict resolution (e.g., versioning, timestamps, or merge strategies).  
+- 2.3.3 The system shall maintain data consistency between device storage and backend systems.  
 
----
 
 ### 2.4 Scalability & Capacity
 
-**2.4.1** The system shall scale to at least **1,000 registered users per neighborhood hub** (final value TBD).  
-**2.4.2** The system shall support at least **500 concurrent users per hub**.  
-**2.4.3** The system shall support at least **5,000 concurrent users across all hubs**.  
-**2.4.4** The system shall support burst traffic (e.g., disaster events) reaching **5× normal load** without outage.  
-**2.4.5** The system shall degrade gracefully under extreme load while preserving critical functionality.  
+- 2.4.1 The system shall scale to at least **1,000 registered users per neighborhood hub** (final value TBD).  
+- 2.4.2 The system shall support at least **500 concurrent users per hub**.  
+- 2.4.3 The system shall support at least **5,000 concurrent users across all hubs**.  
+- 2.4.4 The system shall support burst traffic (e.g., disaster events) reaching **5× normal load** without outage.  
+- 2.4.5 The system shall degrade gracefully under extreme load while preserving critical functionality.  
 
----
 
 ### 2.5 Security & Privacy
 
-**2.5.1** The system shall use **TLS encryption** for all network communications.  
-**2.5.2** The system shall encrypt sensitive data at rest on supported devices and in backend storage.  
-**2.5.3** The system shall enforce **role-based access control (RBAC)** (e.g., coordinator vs. resident).  
-**2.5.4** The system shall minimize personal data collection and support pseudonymous participation where feasible.  
-**2.5.5** The system shall provide a **Privacy in Crisis mode** that limits publicly visible data.  
+- 2.5.1 The system shall use **TLS encryption** for all network communications.  
+- 2.5.2 The system shall encrypt sensitive data at rest on supported devices and in backend storage.  
+- 2.5.3 The system shall enforce **role-based access control (RBAC)** (e.g., coordinator vs. resident).  
+- 2.5.4 The system shall minimize personal data collection and support pseudonymous participation where feasible.  
+- 2.5.5 The system shall provide a **Privacy in Crisis mode** that limits publicly visible data.  
 
----
 
 ### 2.6 Battery & Device Resource Efficiency
 
-**2.6.1** The system shall minimize background network usage and avoid unnecessary polling.  
-**2.6.2** The system shall provide a **Low Power Mode** that reduces GPS usage, background processing, animations, and sync frequency.  
-**2.6.3** The system shall not exceed **100MB of local storage** and shall provide controls to purge non-critical cached data.  
+- 2.6.1 The system shall minimize background network usage and avoid unnecessary polling.  
+- 2.6.2 The system shall provide a **Low Power Mode** that reduces GPS usage, background processing, animations, and sync frequency.  
+- 2.6.3 The system shall not exceed **100MB of local storage** and shall provide controls to purge non-critical cached data.  
 
----
 
 ### 2.7 Usability & Accessibility
 
-**2.7.1** The system shall support multi-language UI and localized content for target regions.  
-**2.7.2** The system shall provide clear offline indicators and visible synchronization status.  
+- 2.7.1 The system shall support multi-language UI and localized content for target regions.  
+- 2.7.2 The system shall provide clear offline indicators and visible synchronization status.  
 
----
 
 ### 2.8 Reliability of Critical Features
 
-**2.8.1** The system shall ensure that emergency-critical flows remain usable even under degraded conditions.  
-**2.8.2** The system shall timestamp all emergency events using a consistent time source and handle clock drift when offline.  
+- 2.8.1 The system shall ensure that emergency-critical flows remain usable even under degraded conditions.  
+- 2.8.2 The system shall timestamp all emergency events using a consistent time source and handle clock drift when offline.  
 
----
 
 ### 2.9 Compatibility & Portability
 
-**2.9.1** The system shall support low-end devices (e.g., 2GB RAM) without functional loss for core features.  
-**2.9.2** The system shall operate under constrained network conditions (high latency, packet loss) without breaking core flows.
+- 2.9.1 The system shall support low-end devices (e.g., 2GB RAM) without functional loss for core features.  
+- 2.9.2 The system shall operate under constrained network conditions (high latency, packet loss) without breaking core flows.

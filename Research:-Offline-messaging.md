@@ -10,7 +10,7 @@ The system will use a **hybrid transport model**:
 -   Django backend (We can discuss about it but I think django is ok)
 -   PostgreSQL database (we can decide what to use later)
 -   REST APIs: DRF (if we use django, django rest framework will be used)
--   FCM push notifications
+-   FCM push notifications (I plan to use it for some sort of offline sync)
 
 ### Transport B --- Offline (Mesh-Based)
 

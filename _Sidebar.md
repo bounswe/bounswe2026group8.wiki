@@ -26,3 +26,14 @@
 - [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-1)
 
 </details>
+
+<details>
+<summary>Requirements & Scenarios</summary>
+
+- [Requirements](https://github.com/bounswe/bounswe2026group8/wiki/Requirements)
+- [Scenario 1](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-2)
+- [Scenario 3](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-3)
+- [Scenario 4](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-4)
+
+</details>

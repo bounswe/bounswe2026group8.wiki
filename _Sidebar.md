@@ -38,3 +38,13 @@
 - [Scenario 4](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-4)
 
 </details>
+
+<details>
+<summary>User Diagrams</summary>
+
+- [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1)
+- [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)
+- [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3)
+- [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4)
+
+</details>

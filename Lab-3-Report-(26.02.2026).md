@@ -27,10 +27,10 @@
 - Wrote the wiki page scenario 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Mete Damar
-- Cowrote [[Scenario 3]] [#24](https://github.com/bounswe/bounswe2026group8/issues/24)
+- Prepared the diagram for [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 - Created [[Lab 2 Report (19.02.2026)]] [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
 - Opened issues:[#24](https://github.com/bounswe/bounswe2026group8/issues/24), [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
-- Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
+- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### Asya Betül Keskin
 - Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)
@@ -41,9 +41,9 @@
 - Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 
 ### Barış Öksüz
-- Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026))
-- Prepared the mock-up for [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
-- Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
+- Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026)) [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
+- Prepared the diagram for [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
+- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### İrem Önen
 - Wrote an expert user account creation scenario [Scenario 1](https://github.com/bounswe/bounswe2026group8/issues/28)

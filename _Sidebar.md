@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary>User Diagrams</summary>
+<summary>Use Case Diagrams</summary>
 
 - [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1)
 - [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)

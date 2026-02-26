@@ -27,10 +27,9 @@
 - Wrote the wiki page scenario 4 [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 
 ### Mete Damar
-- Prepared the diagram for [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
-- Created [[Lab 2 Report (19.02.2026)]] [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
-- Opened issues:[#24](https://github.com/bounswe/bounswe2026group8/issues/24), [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
-- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
+- Prepared the [use case diagram](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
+- Opened issues:[#34](https://github.com/bounswe/bounswe2026group8/issues/34), [#38](https://github.com/bounswe/bounswe2026group8/issues/38)
+- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35), [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
 
 ### Asya Betül Keskin
 - Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)

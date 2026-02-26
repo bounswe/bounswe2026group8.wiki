@@ -1,4 +1,4 @@
-## Wiki Pages for Scenarios & Mock-ups
+## Wiki Pages for Diagrams
 
 
 

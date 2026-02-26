@@ -33,10 +33,12 @@ Family Doctor
 
 ## Criteria
 
-* The system shall allow users to create an account.
-* The system shall store user data securely.
-* The system shall allow a user to list skills they can offer.
-* The system shall allow a user to list resources they can offer.
+* 1.1.1.1.1 The system shall allow a user to list resources they can offer.
+* 1.1.1.2.1 The system shall allow a user to list expertise fields they possess.
+* 1.1.2.1 The system shall allow users to create an account.
+* 1.1.5.1 The system shall allow users to log in and log out.
+* 1.2.1 The system shall store user data securely.
+
 
 ## Mock-up
 

@@ -24,10 +24,12 @@
 
 ### Ahmet Hamza Çakmak
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
+- - Created .puml file for Diagram of Scenario 3.
 - Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 
 ### Ahmet Cem Çalık
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
+- Wrote the wiki page of the diagram of Scenario 3.
 - Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 
 ### Mete Damar

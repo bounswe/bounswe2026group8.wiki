@@ -6,7 +6,7 @@
 
 • Diagram 2: [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902)
 
-• Diagram 3: [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-3)
+• Diagram 3: [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3)
 
 • Diagram 4: [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4)
 

@@ -41,8 +41,10 @@
 - Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 
 ### Ekin Menken
-- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Determined the relationships between users and use cases [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
+- Cowrote the Plant UML code [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+
 
 ### Barış Öksüz
 - Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026)) [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
@@ -50,6 +52,8 @@
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### İrem Önen
-- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Imagined all the possible use cases [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
+- Cowrote the Plant UML code [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+
 

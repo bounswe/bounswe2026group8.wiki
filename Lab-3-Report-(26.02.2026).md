@@ -17,7 +17,7 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)
+- Cowrote [[Diagram 1]] [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ahmet Hamza Çakmak
@@ -32,11 +32,11 @@
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35), [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
 
 ### Asya Betül Keskin
-- Cowrote [[Scenario 2]] [#26](https://github.com/bounswe/bounswe2026group8/issues/26)
+- Cowrote [[Diagram 1]] [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ekin Menken
-- Draw mock-ups for expert user account creation [Scenario 1](https://github.com/bounswe/bounswe2026group8/issues/28)
+- Cowrote [[Diagram 2]] [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 
 ### Barış Öksüz
@@ -45,6 +45,6 @@
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### İrem Önen
-- Wrote an expert user account creation scenario [Scenario 1](https://github.com/bounswe/bounswe2026group8/issues/28)
+- Cowrote [[Diagram 2]] [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 

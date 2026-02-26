@@ -4,7 +4,7 @@
 
 • Diagram 1 : [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1)
 
-• Diagram 2: [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902)
+• Diagram 2: [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)
 
 • Diagram 3: [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3)
 
@@ -18,7 +18,7 @@
 
 ### Ahmet Erdem Bulut
 - Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 
 ### Ahmet Hamza Çakmak
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
@@ -35,10 +35,10 @@
 
 ### Asya Betül Keskin
 - Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 
 ### Ekin Menken
-- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 
 ### Barış Öksüz
@@ -47,6 +47,6 @@
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### İrem Önen
-- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Cowrote [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 - Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 

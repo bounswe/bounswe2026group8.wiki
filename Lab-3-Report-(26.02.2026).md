@@ -8,7 +8,7 @@
 
 • Diagram 3: [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1]](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1))
 
-• Diagram 4: [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1]](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1))
+• Diagram 4: [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4)
 
 
 

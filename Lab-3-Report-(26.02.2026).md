@@ -17,7 +17,7 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- Cowrote [[Diagram 1]] [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
+- Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ahmet Hamza Çakmak
@@ -32,7 +32,7 @@
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35), [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
 
 ### Asya Betül Keskin
-- Cowrote [[Diagram 1]] [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
+- Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
 - Reviewed [[Scenario 1]] [#28](https://github.com/bounswe/bounswe2026group8/issues/28)
 
 ### Ekin Menken

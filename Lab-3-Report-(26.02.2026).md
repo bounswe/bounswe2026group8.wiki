@@ -41,6 +41,7 @@
 - Reviewed other scenarios [Scenario 2](https://github.com/bounswe/bounswe2026group8/issues/26)
 
 ### Barış Öksüz
+- Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026))
 - Prepared the mock-up for [#25](https://github.com/bounswe/bounswe2026group8/issues/25)
 - Reviewed issues: [#23](https://github.com/bounswe/bounswe2026group8/issues/23)
 

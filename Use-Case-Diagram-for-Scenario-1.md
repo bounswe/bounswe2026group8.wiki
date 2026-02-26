@@ -52,5 +52,3 @@
 ### Summary
 
 Any user can sign up, log in, log out, and list resources. During sign up, selecting a user type is mandatory and always included. If the user registers as an Expert, selecting their expertise field extends the user type selection step. Experts additionally have access to listing their skills, which Standard Users do not.
-
-Note: In the relationship Select Expertise Field <<extend>> Select User Type, the extension represents the conditional behavior that occurs only when the user selects the Expert role. If the selected user type is Expert, the system extends the base use case by prompting the user to select their expertise fields.

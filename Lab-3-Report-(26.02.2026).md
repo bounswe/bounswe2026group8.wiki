@@ -43,7 +43,7 @@
 
 ### Barış Öksüz
 - Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026)) [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
-- Prepared the diagram for [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
+- Prepared the [use case diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 - Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
 
 ### İrem Önen

@@ -1,1 +1,2 @@
-![WhatsApp Image 2026-02-26 at 13 24 20](https://github.com/user-attachments/assets/41fe411c-5eb0-4270-b05e-33123153f01f)
+<img width="1376" height="768" alt="Generated_image" src="https://github.com/user-attachments/assets/497cf204-c949-4733-a66b-e75fb06124e3" />
+

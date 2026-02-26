@@ -2,7 +2,7 @@
 
 
 
-• Diagram 1 : [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1]](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1)
+• Diagram 1 : [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1]](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1))
 
 • Diagram 2: [[https://github.com/bounswe/bounswe2026group8/wiki/Scenario-2]]
 

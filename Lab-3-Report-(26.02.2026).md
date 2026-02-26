@@ -22,11 +22,11 @@
 
 ### Ahmet Hamza Çakmak
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Scenario-1]](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1)) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
-- Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
+- Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 
 ### Ahmet Cem Çalık
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario-1) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
-- Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-for-Scenario%E2%80%902) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
+- Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 
 ### Mete Damar
 - Prepared the [use case diagram](https://github.com/bounswe/bounswe2026group8/wiki/User-Case-Diagram-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)

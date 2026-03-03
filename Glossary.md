@@ -1,6 +1,3 @@
-<details>
-<summary><strong>Glossary (Click to Expand)</strong></summary>
-
 <!-- WHILE EDITING, CHANGE THE "TERM" TO THE WORD YOU WANT TO DEFINE AND THE "DEFINITION" TO THE DEFINITION OF THE WORD -->
 
 ## Glossary Index

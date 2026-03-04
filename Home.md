@@ -44,6 +44,7 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 |---|---|
 | [Weekly Meeting 1](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-1) | 15.02.2026 |
 | [Weekly Meeting 2](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-2-(23.02.2026)) | 23.02.2026 |
+| [Weekly Meeting 3](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026)) | 03.03.2026|
 
 ---
 

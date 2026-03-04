@@ -82,4 +82,13 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 
 ---
 
-*Last updated: 24 February 2026*
+## Diagrams
+
+- [Use Case Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1)
+- [Use Case Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)
+- [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3)
+- [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4)
+- [Final Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))
+- [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)
+
+*Last updated: 4 March 2026*

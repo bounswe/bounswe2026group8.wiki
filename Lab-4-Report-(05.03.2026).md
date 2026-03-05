@@ -49,7 +49,7 @@
 ### Barış Öksüz
 
 - Prepared the [sequence diagram 6](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#46](https://github.com/bounswe/bounswe2026group8/issues/46)
-- Reviewed issues: [#45](https://github.com/bounswe/bounswe2026group8/issues/45)
+- Reviewed issues: [#45](https://github.com/bounswe/bounswe2026group8/issues/45) and [#48](https://github.com/bounswe/bounswe2026group8/issues/48)
 
 
 ### İrem Önen

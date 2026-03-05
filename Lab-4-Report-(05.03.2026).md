@@ -53,8 +53,6 @@
 
 
 ### İrem Önen
-- Imagined all the possible use cases [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
-- Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Cowrote the Plant UML code [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
-
-
+- Analyzed the current version of the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram). Contemplated improvement ideas. [#41] (https://github.com/bounswe/bounswe2026group8/issues/41)
+- Designed the [sequence diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#51](https://github.com/bounswe/bounswe2026group8/issues/51)
+- Reviewed the issue: [sequence diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#50](https://github.com/bounswe/bounswe2026group8/issues/50)

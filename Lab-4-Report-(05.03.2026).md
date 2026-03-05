@@ -41,9 +41,8 @@
 - Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
 
 ### Ekin Menken
-- Determined the relationships between users and use cases [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
-- Reviewed [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Cowrote the Plant UML code [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with my team.
+
 
 
 ### Barış Öksüz

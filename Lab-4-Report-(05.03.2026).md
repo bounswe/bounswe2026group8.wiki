@@ -14,10 +14,8 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Created .puml file for Diagram of Scenario 1.
-- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
-
+- Prepared the [sequence diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#47](https://github.com/bounswe/bounswe2026group8/issues/47)
+- Reviewed issue [#49](https://github.com/bounswe/bounswe2026group8/issues/49) 
 
 ### Ahmet Hamza Çakmak
 - Cowrote [Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3) [#35](https://github.com/bounswe/bounswe2026group8/issues/35)

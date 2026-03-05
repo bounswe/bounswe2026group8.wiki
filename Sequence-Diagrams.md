@@ -28,10 +28,10 @@ sequenceDiagram
 
     App ->> User: Display Emergency Report Page
 ```
-# Sequence Diagram 6
+# Sequence Diagram 6 - Respond to Emergency Request
 ```mermaid
 sequenceDiagram
-title Use Case 2: Respond to Emergency Request
+title Use Case 6: Respond to Emergency Request
 
 actor User as Medical Expert (Dr. Emre)
 participant App as Mobile App

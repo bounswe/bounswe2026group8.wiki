@@ -1,4 +1,61 @@
 # Sequence Diagram 1
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User as Expert User
+    participant Server as :Server
+    participant Service as :AccountService
+    participant API as :ExternalBadgeAPI
+    participant DB as :Database
+    participant Expert as newExpert :Expert
+
+    User->>Server: Request Sign-up (Expert)
+    activate Server
+
+    Server->>Service: verifyCredentials(email, password)
+    activate Service
+    Service->>DB: Check for existing email
+    activate DB
+    DB-->>Service: No duplicates
+    deactivate DB
+    Service-->>Server: Credentials OK
+    deactivate Service
+
+    Server->>Expert: Instantiate(details)
+    activate Expert
+    Expert-->>Server: expertInstance
+    deactivate Expert
+
+    Server->>Service: verifyExpertBadge(expertInstance)
+    activate Service
+    Note right of Service: Calls imaginary third-party<br/>verification service
+    Service->>API: validateProfessionalID(expertInstance.id)
+    activate API
+    API-->>Service: Status: VALID (Badge Token)
+    deactivate API
+
+    Service->>Expert: setBadgeVerified(true)
+    activate Expert
+    Expert-->>Service: Success
+    deactivate Expert
+
+    Service-->>Server: Badge Verified Successfully
+    deactivate Service
+
+    Server->>Service: verifyAccount(expertInstance)
+    activate Service
+    Note right of Service: Triggers activation email
+    Service-->>Server: Account Activated
+    deactivate Service
+
+    Server->>DB: Save Complete Expert Profile
+    activate DB
+    DB-->>Server: Commit Success
+    deactivate DB
+
+    Server-->>User: Display Dashboard (Verified Badge Active)
+    deactivate Server
+```
 # Sequence Diagram 2
 # Sequence Diagram 3
 ```mermaid

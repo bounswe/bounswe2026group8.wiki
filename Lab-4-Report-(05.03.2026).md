@@ -30,9 +30,10 @@
 - Reviewed [Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
 
 ### Mete Damar
-- Prepared the [use case diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
-- Opened issues:[#34](https://github.com/bounswe/bounswe2026group8/issues/34), [#38](https://github.com/bounswe/bounswe2026group8/issues/38)
-- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35), [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
+- Wrote the [lab report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-4-Report-(05.03.2026)) [#48](https://github.com/bounswe/bounswe2026group8/issues/48)
+- Prepared the [sequence diagram 5](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#43](https://github.com/bounswe/bounswe2026group8/issues/43) [#45](https://github.com/bounswe/bounswe2026group8/issues/45)
+- Opened issues:[#43](https://github.com/bounswe/bounswe2026group8/issues/43), [#45](https://github.com/bounswe/bounswe2026group8/issues/45), [#48](https://github.com/bounswe/bounswe2026group8/issues/48)
+- Reviewed issues: [#46](https://github.com/bounswe/bounswe2026group8/issues/46)
 
 ### Asya Betül Keskin
 - Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)

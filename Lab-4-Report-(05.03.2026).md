@@ -31,6 +31,7 @@
 - Prepared the [sequence diagram 5](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#43](https://github.com/bounswe/bounswe2026group8/issues/43) [#45](https://github.com/bounswe/bounswe2026group8/issues/45)
 - Opened issues:[#43](https://github.com/bounswe/bounswe2026group8/issues/43), [#45](https://github.com/bounswe/bounswe2026group8/issues/45), [#48](https://github.com/bounswe/bounswe2026group8/issues/48)
 - Reviewed issues: [#46](https://github.com/bounswe/bounswe2026group8/issues/46)
+- Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Asya Betül Keskin
 - Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)

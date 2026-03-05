@@ -36,7 +36,7 @@
 - Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Asya Betül Keskin
-- Prepared the [Sequence Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#49]
+- Prepared the [Sequence Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#49](https://github.com/bounswe/bounswe2026group8/issues/47)
 - Discussed the class diagram with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 - Reviewed issue [#47](https://github.com/bounswe/bounswe2026group8/issues/47) 
 

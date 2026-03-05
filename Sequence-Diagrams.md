@@ -35,7 +35,7 @@ sequenceDiagram
         FP-->>E: displayErrorMessage(errorMessage)
     end
 ```
-# Sequence Diagram 4
+# Sequence Diagram 4 — Search, Filter and Interaction with a Forum Post
 ```mermaid
 sequenceDiagram
     title SD4: User Searches, Filters and Interacts with a Forum Post

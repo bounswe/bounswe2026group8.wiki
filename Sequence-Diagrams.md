@@ -41,7 +41,6 @@ sequenceDiagram
     title SD4: User Searches, Filters and Interacts with a Forum Post
 
     actor U as User (Ali)
-    participant FP as Forum Page
     participant FSS as ForumSearchService
     participant Post as ForumPost
     participant V as Vote
@@ -49,58 +48,46 @@ sequenceDiagram
 
 
     Note over U, DB: Search in Forum
-    U->>FP: clickForumSection()
-    FP->>FSS: browseAll()
+    U->>FSS: browseAll()
     FSS->>DB: fetchAllPosts()
     DB-->>FSS: posts
-    FSS-->>FP: postList
-    FP-->>U: displayForumPosts(postList)
+    FSS-->>U: postList
 
-    U->>FP: typeSearchQuery("earthquake")
-    FP->>FSS: search("earthquake")
+    U->>FSS: search("earthquake")
     FSS->>DB: queryPostsByKeyword("earthquake")
     DB-->>FSS: filteredPosts
-    FSS-->>FP: searchResults
-    FP-->>U: displaySearchResults(searchResults)
+    FSS-->>U: searchResults
     
 
     Note over U, DB: Filter by Poster Type
-    U->>FP: selectFilter("professionals")
-    FP->>FSS: filterByPosterType(EXPERT)
+    U->>FSS: filterByPosterType(EXPERT)
     FSS->>DB: queryPostsByPosterType(EXPERT)
     DB-->>FSS: expertPosts
-    FSS-->>FP: filteredResults
-    FP-->>U: displayFilteredResults(filteredResults)
+    FSS-->>U: filteredResults
 
 
     Note over U, DB: Browse and Open Post
-    U->>FP: selectPost("Emergency Kit Preparation")
-    FP->>FSS: getPostDetails(postId)
+    U->>FSS: getPostDetails(postId)
     FSS->>DB: fetchPost(postId)
     DB-->>FSS: post
-    FSS-->>FP: postDetails
-    FP-->>U: displayPostDetails(title, content, author, voteCount)
+    FSS-->>U: postDetails(title, content, author, voteCount)
 
 
     Note over U, DB: Upvote Post
-    U->>FP: clickUpvote(postId)
-    FP->>Post: addVote(userId, UPVOTE)
+    U->>Post: addVote(userId, UPVOTE)
     Post->>V: new Vote(userId, postId, UPVOTE)
     V->>DB: save()
     DB-->>V: voteId
     V-->>Post: vote
     Post->>Post: updateVoteCount()
     Post->>DB: save()
-    Post-->>FP: updatedVoteCount
-    FP-->>U: displayUpdatedVoteCount(voteCount)
+    Post-->>U: updatedVoteCount
 
     Note over U, DB: Read Comments
-    U->>FP: scrollToComments()
-    FP->>Post: getComments(postId)
+    U->>Post: getComments(postId)
     Post->>DB: fetchComments(postId)
     DB-->>Post: comments
-    Post-->>FP: commentList
-    FP-->>U: displayComments(commentList)
+    Post-->>U: commentList
 ```
 
 # Sequence Diagram 5 — Priority Notification & View Emergency Report

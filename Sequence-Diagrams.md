@@ -1,6 +1,40 @@
 # Sequence Diagram 1
 # Sequence Diagram 2
 # Sequence Diagram 3
+```mermaid
+sequenceDiagram
+    title SD1: User Creates a Forum Post
+
+    actor E as User
+    participant FP as Forum Page
+    participant FS as ForumService
+    participant Post as ForumPost
+    participant DB as Database
+
+    E->>FP: clickCreatePost()
+    FP->>FP: displayPostForm()
+    FP-->>E: showPostForm(title, content, tags)
+
+    E->>FP: fillPostForm(title, content, tags)
+    E->>FP: submitPost()
+
+    FP->>FS: createPost(author, title, content, tags)
+    FS->>FS: validatePostContent()
+
+    alt content is valid
+        FS->>Post: new ForumPost(author, title, content, isExpertPost=false)
+        Post->>DB: save()
+        DB-->>Post: postId
+        Post-->>FS: post
+        FS-->>FP: postCreatedSuccess(post)
+        FP-->>E: displaySuccessMessage()
+        FP->>FP: navigateToPost(postId)
+        FP-->>E: showPost(post)
+    else content is invalid
+        FS-->>FP: validationError(errorMessage)
+        FP-->>E: displayErrorMessage(errorMessage)
+    end
+```
 # Sequence Diagram 4
 ```mermaid
 sequenceDiagram

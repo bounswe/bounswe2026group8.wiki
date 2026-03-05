@@ -47,9 +47,10 @@
 
 
 ### Barış Öksüz
-- Created [Lab 3 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-3-Report-(26.02.2026)) [#37](https://github.com/bounswe/bounswe2026group8/issues/37)
-- Prepared the [use case diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4) [#34](https://github.com/bounswe/bounswe2026group8/issues/34)
-- Reviewed issues: [#35](https://github.com/bounswe/bounswe2026group8/issues/35)
+
+- Prepared the [sequence diagram 6](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#46](https://github.com/bounswe/bounswe2026group8/issues/46)
+- Reviewed issues: [#45](https://github.com/bounswe/bounswe2026group8/issues/45)
+
 
 ### İrem Önen
 - Imagined all the possible use cases [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)

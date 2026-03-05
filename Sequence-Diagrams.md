@@ -4,35 +4,21 @@
 ```mermaid
 sequenceDiagram
     title SD3: User Creates a Forum Post
-
     actor E as User
-    participant FP as Forum Page
     participant FS as ForumService
     participant Post as ForumPost
     participant DB as Database
 
-    E->>FP: clickCreatePost()
-    FP->>FP: displayPostForm()
-    FP-->>E: showPostForm(title, content, tags)
-
-    E->>FP: fillPostForm(title, content, tags)
-    E->>FP: submitPost()
-
-    FP->>FS: createPost(author, title, content, tags)
+    E->>FS: createPost(title, content, tags)
     FS->>FS: validatePostContent()
-
     alt content is valid
         FS->>Post: new ForumPost(author, title, content, isExpertPost=false)
         Post->>DB: save()
         DB-->>Post: postId
         Post-->>FS: post
-        FS-->>FP: postCreatedSuccess(post)
-        FP-->>E: displaySuccessMessage()
-        FP->>FP: navigateToPost(postId)
-        FP-->>E: showPost(post)
+        FS-->>E: postCreatedSuccess(post)
     else content is invalid
-        FS-->>FP: validationError(errorMessage)
-        FP-->>E: displayErrorMessage(errorMessage)
+        FS-->>E: validationError(errorMessage)
     end
 ```
 # Sequence Diagram 4 — Search, Filter and Interaction with a Forum Post

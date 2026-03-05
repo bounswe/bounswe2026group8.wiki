@@ -29,5 +29,32 @@ sequenceDiagram
     App ->> User: Display Emergency Report Page
 ```
 # Sequence Diagram 6
+```mermaid
+sequenceDiagram
+title Use Case 2: Respond to Emergency Request
+
+actor "Medical Expert (Dr. Emre)" as User
+participant "Mobile App" as App
+participant "Backend Server" as Backend
+database "Database" as DB
+
+User -> App : View Emergency Report Page
+
+User -> App : Scroll to comment section
+User -> App : Write comment\n"I am on my way to help"
+User -> App : Submit comment
+
+App -> Backend : Send comment(requestID, text)
+
+Backend -> DB : Store comment
+DB --> Backend : Success
+
+Backend -> Backend : Update request status\n"Medical Expert Responding"
+
+Backend --> App : Confirmation
+
+App -> User : Display status tag\n"Medical Expert Responding"
+```
+
 # Sequence Diagram 7
 # Sequence Diagram 8

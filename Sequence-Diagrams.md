@@ -3,7 +3,7 @@
 # Sequence Diagram 3
 ```mermaid
 sequenceDiagram
-    title SD1: User Creates a Forum Post
+    title SD3: User Creates a Forum Post
 
     actor E as User
     participant FP as Forum Page

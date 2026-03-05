@@ -15,7 +15,7 @@
 
 ### Ahmet Erdem Bulut
 - Prepared the [Sequence Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#47](https://github.com/bounswe/bounswe2026group8/issues/47)
-- Prepared the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) [#41](https://github.com/bounswe/bounswe2026group8/issues/41) and discussed it with the team.
+- Prepared the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) and discussed it with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 - Reviewed issue [#49](https://github.com/bounswe/bounswe2026group8/issues/49) 
 
 ### Ahmet Hamza Çakmak

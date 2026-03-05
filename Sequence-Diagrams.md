@@ -57,6 +57,57 @@ sequenceDiagram
     deactivate Server
 ```
 # Sequence Diagram 2
+```mermaid
+sequenceDiagram
+    actor Expert as Expert (User)
+    participant AS as AccountService
+    participant US as UserService
+    participant DB as Database
+
+    Expert->>AS: logIn(email, password)
+    AS->>DB: Check for existing user by email
+    DB-->>AS: User found (userType=EXPERT)
+    AS-->>Expert: Login successful, return user session
+
+    Expert->>US: getExpertProfile(userId)
+    US->>DB: findExpertByUserId(userId)
+    DB-->>US: expert: Expert (existing profile)
+    US-->>Expert: expertProfile returned
+
+    loop For each expertise field
+        Expert->>US: selectExpertiseField(field: String)
+        US->>DB: appendExpertiseField(expertId, field)
+        DB-->>US: updated expertiseFields: List<String>
+        US-->>Expert: field added
+    end
+
+    loop For each skill
+        Expert->>US: addSkill(name, description)
+        US->>DB: findOrCreateSkill(name, description)
+        DB-->>US: skill: Skill (skillId assigned)
+        US->>DB: appendSkill(expertId, skill)
+        DB-->>US: updated skills: List<Skill>
+        US-->>Expert: skill added
+    end
+
+    Expert->>AS: verifyExpertBadge(expert)
+    AS->>DB: getExpert(expertId)
+    DB-->>AS: expert: Expert
+    
+    alt Verification passed
+        AS->>DB: setBadgeVerified(expertId, true), setBadgeLabel(expertId, label)
+        DB-->>AS: expert updated
+        AS-->>Expert: badgeVerified=true, Badge verified successfully
+    else Verification failed
+        AS-->>Expert: badgeVerified=false, Show failure reason & prompt to complete profile
+    end
+
+    Expert->>US: updateAvailabilityStatus(expertId, AVAILABLE)
+    US->>DB: updateAvailabilityStatus(expertId, AVAILABLE)
+    DB-->>US: status updated
+    US-->>Expert: Profile live
+```
+
 # Sequence Diagram 3
 ```mermaid
 sequenceDiagram

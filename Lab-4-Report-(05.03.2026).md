@@ -21,10 +21,12 @@
 ### Ahmet Hamza Çakmak
 - Opened issue: [#42](https://github.com/bounswe/bounswe2026group8/issues/42)
 - Started sequence diagram 7.
+- Discussed the Class Diagram with the Team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Ahmet Cem Çalık
 - Opened issue: [#44](https://github.com/bounswe/bounswe2026group8/issues/44)
 - Started sequence diagram 8.
+- Discussed the Class Diagram with the Team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Mete Damar
 - Wrote the [lab report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-4-Report-(05.03.2026)) [#48](https://github.com/bounswe/bounswe2026group8/issues/48)

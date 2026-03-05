@@ -33,27 +33,27 @@ sequenceDiagram
 sequenceDiagram
 title Use Case 2: Respond to Emergency Request
 
-actor "Medical Expert (Dr. Emre)" as User
-participant "Mobile App" as App
-participant "Backend Server" as Backend
-database "Database" as DB
+actor User as Medical Expert (Dr. Emre)
+participant App as Mobile App
+participant Backend as Backend Server
+participant DB as Database
 
-User -> App : View Emergency Report Page
+User->>App: View Emergency Report Page
 
-User -> App : Scroll to comment section
-User -> App : Write comment\n"I am on my way to help"
-User -> App : Submit comment
+User->>App: Scroll to comment section
+User->>App: Write comment "I am on my way to help"
+User->>App: Submit comment
 
-App -> Backend : Send comment(requestID, text)
+App->>Backend: Send comment(requestID, text)
 
-Backend -> DB : Store comment
-DB --> Backend : Success
+Backend->>DB: Store comment
+DB-->>Backend: Success
 
-Backend -> Backend : Update request status\n"Medical Expert Responding"
+Backend->>Backend: Update request status "Medical Expert Responding"
 
-Backend --> App : Confirmation
+Backend-->>App: Confirmation
 
-App -> User : Display status tag\n"Medical Expert Responding"
+App-->>User: Display status tag "Medical Expert Responding"
 ```
 
 # Sequence Diagram 7

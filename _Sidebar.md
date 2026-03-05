@@ -49,5 +49,6 @@
 - [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4)
 - [Final Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))
 - [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)
 
 </details>

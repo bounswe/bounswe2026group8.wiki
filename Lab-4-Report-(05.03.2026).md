@@ -42,7 +42,7 @@
 
 ### Ekin Menken
 - Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with my team.
-
+- Prepared the [sequence diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#50](https://github.com/bounswe/bounswe2026group8/issues/50)
 
 
 ### Barış Öksüz

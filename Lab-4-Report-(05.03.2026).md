@@ -36,9 +36,9 @@
 - Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Asya Betül Keskin
-- Cowrote [Diagram 1](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(initial)-%E2%80%90-Scenario-1) [#33](https://github.com/bounswe/bounswe2026group8/issues/33)
-- Wrote the wiki page of the diagram of Scenario 1.
-- Reviewed [Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902) [#36](https://github.com/bounswe/bounswe2026group8/issues/36)
+- Prepared the [Sequence Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#49]
+- Discussed the class diagram with the team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
+- Reviewed issue [#47](https://github.com/bounswe/bounswe2026group8/issues/47) 
 
 ### Ekin Menken
 - Discussed the [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram) with my team.

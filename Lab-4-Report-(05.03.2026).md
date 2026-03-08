@@ -26,6 +26,7 @@
 ### Ahmet Cem Çalık
 - Opened issue: [#44](https://github.com/bounswe/bounswe2026group8/issues/44)
 - Prepared the [Sequence Diagram 8](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams) [#44](https://github.com/bounswe/bounswe2026group8/issues/44).
+- Reviewed issue: [#42](https://github.com/bounswe/bounswe2026group8/issues/42).
 - Discussed the Class Diagram with the Team. [#41](https://github.com/bounswe/bounswe2026group8/issues/41)
 
 ### Mete Damar

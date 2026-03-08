@@ -237,5 +237,57 @@ Backend-->>App: Confirmation
 App-->>User: Display status tag "Medical Expert Responding"
 ```
 
-# Sequence Diagram 7
+# Sequence Diagram 7 - Request for Gathering Point Information
+```mermaid
+sequenceDiagram
+title Use Case 7: Request for Gathering Point Information
+
+actor User
+participant MobileApp
+participant ConnectivityStatusChecker
+participant OnlineModeManager
+participant OfflineModeManager
+participant GatheringPoint
+participant CachedData
+participant LocalStorage
+
+User -> MobileApp : getGatheringPoint()
+MobileApp -> ConnectivityStatusChecker : getStatus()
+ConnectivityStatusChecker --> MobileApp : status
+
+alt status ONLINE
+    MobileApp -> OnlineModeManager : getGatheringPoint()
+    OnlineModeManager -> GatheringPoint : getGatheringPoint()
+    GatheringPoint -> CachedData : getLocation()
+
+    alt Location permission exists
+        CachedData --> GatheringPoint : locationData
+        GatheringPoint --> OnlineModeManager : locationData
+        OnlineModeManager --> MobileApp : locationData
+        MobileApp --> User : locationData (on Map)
+    else Location permission doesn't exist
+        CachedData --> GatheringPoint : Error(LocationPermissionDenied)
+        GatheringPoint --> OnlineModeManager : Error(LocationPermissionDenied)
+        OnlineModeManager --> MobileApp : Error(LocationPermissionDenied)
+        MobileApp --> User : LocationPermissionDenied
+    end
+
+else status OFFLINE
+    MobileApp -> OfflineModeManager : getGatheringPoint()
+    OfflineModeManager -> GatheringPoint : getGatheringPoint()
+    GatheringPoint -> LocalStorage : getLocation()
+
+    alt Location exists in LocalStorage
+        LocalStorage --> GatheringPoint : locationData
+        GatheringPoint --> OfflineModeManager : locationData
+        OfflineModeManager --> MobileApp : locationData
+        MobileApp --> User : locationData (on Map)
+    else Location doesn't exist in LocalStorage
+        LocalStorage --> GatheringPoint : Error(LocationInfoDoesNotExist)
+        GatheringPoint --> OfflineModeManager : Error(LocationInfoDoesNotExist)
+        OfflineModeManager --> MobileApp : Error(LocationInfoDoesNotExist)
+        MobileApp --> User : LocationInfoDoesNotExist
+    end
+end
+```
 # Sequence Diagram 8

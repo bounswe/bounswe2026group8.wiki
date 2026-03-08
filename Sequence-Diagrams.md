@@ -291,3 +291,38 @@ else status OFFLINE
 end
 ```
 # Sequence Diagram 8
+```mermaid
+sequenceDiagram
+actor User
+participant MobileApp
+participant GetConnectivityStatus
+participant OfflineModeManager
+participant FirstAidInfo
+participant LocalStorage
+
+User->>MobileApp: Select "First Aid Information"
+MobileApp->>GetConnectivityStatus: getStatus()
+GetConnectivityStatus-->>MobileApp: status
+
+alt status OFFLINE
+    MobileApp->>OfflineModeManager: getFirstAidContent()
+    OfflineModeManager->>FirstAidInfo: getFirstAidContent()
+    FirstAidInfo->>LocalStorage: getFirstAidText()
+    FirstAidInfo->>LocalStorage: getFirstAidVideo()
+
+    alt data exists
+        LocalStorage-->>FirstAidInfo: FirstAidText
+        LocalStorage-->>FirstAidInfo: FirstAidVideo
+        OfflineModeManager-->>MobileApp: FirstAidText
+        OfflineModeManager-->>MobileApp: FirstAidVideo
+        MobileApp-->>User: FirstAidText
+        MobileApp-->>User: FirstAidVideo
+
+    else data missing
+        LocalStorage-->>FirstAidInfo: Error(DataMissing)
+        FirstAidInfo-->>OfflineModeManager: Error(DataMissing)
+        OfflineModeManager-->>MobileApp: Error(DataMissing)
+        MobileApp-->>User: Data Missing
+    end
+end
+```

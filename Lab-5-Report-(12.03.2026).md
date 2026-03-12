@@ -1,11 +1,18 @@
 ## Stub App completion
 Ahmet Cem: Done
+
 Ahmet Erdem: Done
+
 Ahmet Hamza: Done
+
 Asya: Done
+
 Barış: Done
+
 Ekin: Done
+
 İrem: Done
+
 Mete: Done
 
 ---

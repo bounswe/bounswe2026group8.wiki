@@ -63,6 +63,7 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 
 ### Barış Öksüz
+* Added the button for showing pokemons and opened the [PR](https://github.com/bounswe/bounswe2026group8/pull/55) for it.
 
 
 

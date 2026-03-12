@@ -26,13 +26,15 @@ Mete: Done
 
 ## Conventions
 
-[Note down the conventions you decided on: commit naming, branching, merge policy, etc.]
+* Commit naming: We are going to use "feat:, fix:, docs:" as prefixes.
+* Branch naming: We will have branches with prefix feat/ for feature implementations, fix/ for bug fixes.
+* Merge policy:
 
 ---
 
 ## Team Structure and Roles
 
-[Team structure chosen (Option A or B) and roles assigned to each member]
+We'll go option B: Unanimous full-stack development. We will separate the works as whole features and share the workload accordingly.
 
 ---
 ## Implementation Plan

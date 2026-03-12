@@ -26,7 +26,7 @@ Mete: Done
 
 ## Conventions
 
-* Commit naming: We are going to use "feat:, fix:, docs:" as prefixes.
+* Commit naming: We are going to use "feat:, fix:, docs:, enh:" as prefixes.
 * Branch naming: We will have branches with prefix feat/ for feature implementations, fix/ for bug fixes.
 * Merge policy:
 

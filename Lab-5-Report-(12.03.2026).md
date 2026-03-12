@@ -70,7 +70,9 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 
 ### Ekin Menken
-
+* Added button one that gives random cat facts. [PR](https://github.com/bounswe/bounswe2026group8/pull/58)
+* Reviewed and merged a pull request. [PR](https://github.com/bounswe/bounswe2026group8/pull/57)
+* Discussed conventions with the team.
 
 
 ### Barış Öksüz
@@ -83,4 +85,7 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 
 ### İrem Önen
-
+* Added the button that displays data retrieved from the Random User API. [PR](https://github.com/bounswe/bounswe2026group8/pull/57)
+* Reviewed the [PR](https://github.com/bounswe/bounswe2026group8/pull/58), handled the conflicts and merged it successfully.
+* Discussed the git contribution conventions with the team.
+* Created the issue for git contribution guideline. [#70](https://github.com/bounswe/bounswe2026group8/issues/70)

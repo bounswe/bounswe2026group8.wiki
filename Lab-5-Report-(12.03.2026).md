@@ -69,6 +69,7 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 ### Asya Betül Keskin
 * Created [milestones roadmap wikipage](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
+* Reviewed and merged a pull request. [PR](https://github.com/bounswe/bounswe2026group8/pull/62)
 * Implemented button 3 with Dog API, and submitted the work through a pull request [#71](https://github.com/bounswe/bounswe2026group8/pull/71)
 
 ### Ekin Menken

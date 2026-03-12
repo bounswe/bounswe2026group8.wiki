@@ -58,8 +58,11 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 - Created a pull request into feature/stub-app
 
 ### Ahmet Cem Çalık
-- Implemented the button 8 on local
-- Created a pull request into feature/stub-app
+- Implemented a button that gives a joke.
+- Opened issue: [#74] (https://github.com/bounswe/bounswe2026group8/issues/74)
+- Created a pull request into feature/stub-app [PR] (https://github.com/bounswe/bounswe2026group8/pull/64)
+- Reviewed and merged a pull request [PR] ()
+- Discussed conventions with team.
 
 ### Mete Damar
 - Implemented button 5 [PR](https://github.com/bounswe/bounswe2026group8/pull/56) [#60](https://github.com/bounswe/bounswe2026group8/issues/43) [#45](https://github.com/bounswe/bounswe2026group8/issues/60)

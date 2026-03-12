@@ -49,7 +49,8 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 
 ### Ahmet Hamza Çakmak
-
+- Implemented the button 8 on local #59
+- Created a pull request into feature/stub-app
 
 ### Ahmet Cem Çalık
 - Implemented the button 8 on local

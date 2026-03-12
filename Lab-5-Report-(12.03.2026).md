@@ -57,7 +57,10 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 - Created a pull request into feature/stub-app
 
 ### Mete Damar
-
+- Implemented button 5 [PR](https://github.com/bounswe/bounswe2026group8/pull/56) [#60](https://github.com/bounswe/bounswe2026group8/issues/43) [#45](https://github.com/bounswe/bounswe2026group8/issues/60)
+- Opened issues:[#60](https://github.com/bounswe/bounswe2026group8/issues/60)
+- Reviewed: [#53](https://github.com/bounswe/bounswe2026group8/issues/53)
+- Discussed the lab 5 report conventions.
 
 ### Asya Betül Keskin
 

@@ -68,7 +68,8 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 - Discussed the lab 5 report conventions.
 
 ### Asya Betül Keskin
-* Created milestone roadmap wikipage
+* Created [milestones roadmap wikipage](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
+* Implemented button 3 with Dog API, and submitted the work through a pull request [#71](https://github.com/bounswe/bounswe2026group8/pull/71)
 
 ### Ekin Menken
 * Added button one that gives random cat facts. [PR](https://github.com/bounswe/bounswe2026group8/pull/58)

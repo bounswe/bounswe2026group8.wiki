@@ -48,7 +48,8 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 ### Ahmet Erdem Bulut
 - Implemented the button 4 which gives random fun facts. [#65](https://github.com/bounswe/bounswe2026group8/issues/65)
 - Created [PR](https://github.com/bounswe/bounswe2026group8/pull/62) into feature/stub-app
-- Merged [PR](https://github.com/bounswe/bounswe2026group8/pull/55)
+- Merged a [PR](https://github.com/bounswe/bounswe2026group8/pull/55) into feature/stub-app
+- Discussed contribution conventions with the team.
 
 
 

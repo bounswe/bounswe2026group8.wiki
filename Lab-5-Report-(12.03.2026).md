@@ -61,7 +61,7 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 - Implemented a button that gives a joke.
 - Opened issue: [#74] (https://github.com/bounswe/bounswe2026group8/issues/74)
 - Created a pull request into feature/stub-app [PR] (https://github.com/bounswe/bounswe2026group8/pull/64)
-- Reviewed and merged a pull request [PR] ()
+- Reviewed and merged a pull request [PR] (https://github.com/bounswe/bounswe2026group8/pull/75)
 - Discussed conventions with team.
 
 ### Mete Damar

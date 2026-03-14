@@ -55,9 +55,9 @@ To discuss the topics covered during the lab session, review the project workflo
 
 ## Action Items
 
-- @iremonen will create the PR template.
+- @iremonen will create the PR template. [#76](https://github.com/bounswe/bounswe2026group8/issues/76)
 - @asyabetulkeskin will revise and update the mock-up images in the Scenario 2 wiki page.
-- @iremonen will create the contribution guideline wiki page, and @ahmeterdmbulut will review it.
+- @iremonen will create the contribution guideline wiki page, and @ahmeterdmbulut will review it. [#70](https://github.com/bounswe/bounswe2026group8/issues/70)
 - The team will define a project milestone and prepare a roadmap.
 - A README file will be added to the codebase.
 - All members will complete the pre-lab tasks individually.

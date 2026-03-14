@@ -39,7 +39,7 @@ We'll go option B: Unanimous full-stack development. We will separate the works 
 ---
 ## Implementation Plan
 
-Implementation Plan (MVP + Final Milestone): [Insert Link]
+Implementation Plan (MVP + Final Milestone): [Milestone Roadmap](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
 
 ---
 

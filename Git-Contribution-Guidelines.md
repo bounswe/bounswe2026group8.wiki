@@ -78,3 +78,9 @@ A Pull Request **cannot** be merged unless it meets the following criteria:
 ### Code Review Etiquette
 * **Reviewers:** Look for logical errors, edge cases, and code clarity. Leave constructive, actionable feedback.
 * **Authors:** Treat feedback as a tool for improvement, not as a personal critique.
+
+## 6. Hotfixes
+Occasionally, a critical bug makes it into the `main` production environment and requires immediate attention.
+
+* **Procedure:** Branch directly off `main` using the `hotfix/` prefix (e.g., `hotfix/fix-database-connection`).
+* **Merging:** Once the hotfix is approved, it must be merged into **both** `main` (to fix production) and `develop` (so the bug isn't reintroduced in the next release).

@@ -52,8 +52,11 @@ Implementation Plan (MVP + Final Milestone): [Milestone Roadmap](https://github.
 
 
 ### Ahmet Hamza Çakmak
-- Implemented the button 8 on local #59
-- Created a pull request into feature/stub-app
+- Implemented the button 7 on local #59
+- Opened issue: [#59](https://github.com/bounswe/bounswe2026group8/issues/59)
+- Created a pull request into feature/stub-app [PR](https://github.com/bounswe/bounswe2026group8/pull/75)
+- Reviewed and merged a pull request [PR](https://github.com/bounswe/bounswe2026group8/pull/64)
+- Discussed conventions with team.
 
 ### Ahmet Cem Çalık
 - Implemented a button that gives a joke [PR](https://github.com/bounswe/bounswe2026group8/pull/64)

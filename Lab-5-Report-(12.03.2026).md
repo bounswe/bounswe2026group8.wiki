@@ -19,7 +19,7 @@ Mete: Done
 
 ## Planning Situation
 
-[Brief description of your planning situation for the term]
+We have discussed the features for MVP and final milestone. We will start implentation phase.
 
 
 ---

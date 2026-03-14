@@ -1,5 +1,3 @@
-# Git Contribution Guidelines
-
 Welcome to our team's Git Contribution Guidelines! To keep our codebase clean, stable, and easy to collaborate on, we follow a structured Git workflow. Please read through this guide carefully before contributing.
 
 ## 1. Workflow Overview

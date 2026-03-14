@@ -26,9 +26,7 @@ Mete: Done
 
 ## Conventions
 
-* Commit naming: We are going to use "feat:, fix:, docs:, enh:" as prefixes.
-* Branch naming: We will have branches with prefix feat/ for feature implementations, fix/ for bug fixes.
-* Merge policy:
+[Git Contribution Guideline](https://github.com/bounswe/bounswe2026group8/wiki/Git-Contribution-Guidelines)
 
 ---
 

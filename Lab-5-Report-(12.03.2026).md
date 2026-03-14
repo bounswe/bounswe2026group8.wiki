@@ -85,6 +85,8 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 * Added the button for showing pokemons and opened the [PR](https://github.com/bounswe/bounswe2026group8/pull/55) for it.
 * Reviewed the [PR](https://github.com/bounswe/bounswe2026group8/pull/56), and merged it.
 * Created the report template
+* Discussed contribution conventions with the team.
+
 
 
 

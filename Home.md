@@ -44,7 +44,9 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 |---|---|
 | [Weekly Meeting 1](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-1) | 15.02.2026 |
 | [Weekly Meeting 2](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-2-(23.02.2026)) | 23.02.2026 |
-| [Weekly Meeting 3](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026)) | 03.03.2026|
+| [Weekly Meeting 3](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026)) | 03.03.2026 |
+| [Weekly Meeting 4](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-4-(11.03.2026)) | 11.03.2026 |
+| [Weekly Meeting 5](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-5-(16.03.2026)) | 16.03.2026 |
 
 ---
 
@@ -94,4 +96,4 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 - [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)
 
-*Last updated: 4 March 2026*
+*Last updated: 16 March 2026*

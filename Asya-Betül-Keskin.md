@@ -7,8 +7,7 @@ Hi, I'm Asya Betül Keskin, a junior Computer Engineering student at Boğaziçi 
 ### Personal Interests 
 - Playing volleyball 
 - Charcoal drawing and painting
-- Watching films and going to the cinema
-- Thought-provoking conversations and discussions
+
 *** 
 ### Contact 
 You can reach out to me via: 

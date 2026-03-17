@@ -34,7 +34,7 @@ To discuss implementation details for each feature team, align on interteam comm
 ---
 
 ## Meeting Results
-* The login/registration and landing page team (@asyabetulkeskin and @MeteDamar) held an internal meeting and announced they will start backend development on Tuesday (17.03), with the goal of building a shared backend that all feature teams can build upon.
+* The login/registration and landing page team (@asyabetulkeskin and @MeteDamar) held an internal meeting and announced they will start backend development on Tuesday (17.03), with the goal of establishing a backend foundation, including the base project structure and initial endpoints, that other feature teams can build on top of.
 * For the initial login and landing page UI, it was suggested that a sidebar and placeholder content on the main screen would be sufficient as a starting point.
 * It was proposed that while the login team focuses on the backend, other feature teams can begin their frontend work in parallel. Each subgroup will finalize this decision internally.
 * The content and flow of the login feature were discussed in further detail.

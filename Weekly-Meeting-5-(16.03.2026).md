@@ -55,6 +55,6 @@ To discuss implementation details for each feature team, align on interteam comm
 ## Action Items
 
 * @ahmeterdmbulut will delete the stub app branches. [#79](https://github.com/bounswe/bounswe2026group8/issues/79)
-* @barisoksuz will create the GitHub milestones.
+* @barisoksuz will create the GitHub milestones. [issue link]
 * All feature teams will hold an internal meeting, define a roadmap, and begin implementation this week.
 * All members will ensure their assigned PRs and issues have proper assignees set.

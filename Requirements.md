@@ -16,7 +16,7 @@
     - 1.1.1.2.1 The system shall allow a user to list expertise fields they possess.
 
 - 1.1.2 Sign up & Login
-    - 1.1.2.1 The system shall allow users to create an account.
+    - 1.1.2.1 The system shall allow users to create an account using their unique mail adresses.
 
 - 1.1.3 Forum
     - 1.1.3.1 Users shall be able to comment on forum posts.

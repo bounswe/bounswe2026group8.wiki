@@ -17,6 +17,7 @@
 * [Weekly Meeting 3 (03.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026))
 * [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-4-(11.03.2026))
 * [Weekly Meeting 5 (16.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-5-(16.03.2026))
+* [Weekly Meeting 6 (23.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-6-(23.03.2026))
 
 # Lab Reports
 * [[Lab 1 Report (12.02.2026)]]

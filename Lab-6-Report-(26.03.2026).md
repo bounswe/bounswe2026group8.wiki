@@ -44,4 +44,7 @@
 
 
 ### İrem Önen
-- 
+- Decided on core implementation milestone date.
+- Crafted the test plan with the team. [#113](https://github.com/bounswe/bounswe2026group8/issues/113)
+- Decided how to proceed with the implementation tasks remaining and opened the corresponding issue [#88](https://github.com/bounswe/bounswe2026group8/issues/88)
+- Opened issues regarding the implementation and testing of the profile page [#96](https://github.com/bounswe/bounswe2026group8/issues/96), [#106](https://github.com/bounswe/bounswe2026group8/issues/94), [#114](https://github.com/bounswe/bounswe2026group8/issues/114)

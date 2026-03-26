@@ -9,11 +9,13 @@
 
 
 ### Ahmet Hamza Çakmak
-- 
+- Opened issue [#90](https://github.com/bounswe/bounswe2026group8/issues/90) for core implementation.
+- Discussed and decided on core milestone date.
 
 ### Ahmet Cem Çalık
-- Opened [#92](https://github.com/bounswe/bounswe2026group8/issues/92)
-- Opened [#87](https://github.com/bounswe/bounswe2026group8/issues/87)
+- Opened issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92) for core implementation.
+- Opened issue [#87](https://github.com/bounswe/bounswe2026group8/issues/87).
+- Discussed and decided on core milestone date.
 
 ### Mete Damar
 - 

@@ -12,6 +12,9 @@ Unit tests will validate isolated logic and core business rules.
 - Vote logic (upvote/downvote switching)
 - Help request status transitions
 - Data formatting and mapping
+- Expertise creation logic (restricted to expert users)
+- Resource creation and validation
+- Role-based permission checks (expert vs standard user)
 
 **Purpose**
 - Catch logic bugs early
@@ -29,6 +32,10 @@ Integration tests will verify that system components work correctly together.
 - Authentication and authorization
 - Forum flows (post → comment → vote)
 - Help request flows (create → respond → update status)
+- Profile retrieval and update flows
+- Adding resources to user profile
+- Adding expertises (expert users only)
+- Role-based access enforcement (standard vs expert users)
 
 **Purpose**
 - Ensure correct data flow across the system
@@ -44,6 +51,9 @@ End-to-end (E2E) tests will validate complete user journeys.
 - User creates a post → sees it in forum
 - User opens post → comments → votes
 - User creates help request → another user responds
+- User views and updates profile
+- Expert user adds expertise and sees it reflected in profile
+- User adds resources and verifies they are displayed
 
 **Purpose**
 - Ensure the system works as a whole
@@ -75,6 +85,9 @@ API testing will validate backend endpoints directly.
 - Status codes
 - Validation errors
 - Authentication behavior
+- Profile endpoints (get/update profile)
+- Resource creation endpoints
+- Expertise creation endpoints (with role validation)
 
 **Purpose**
 - Ensure backend reliability
@@ -107,6 +120,13 @@ Testing will focus on validating **user value**, not just technical correctness.
 #### Authentication & User Context
 - Registration with hub selection
 - Access control for actions (edit/delete)
+
+#### Profile Page
+- Viewing user profile
+- Editing profile information
+- Adding resources to profile
+- Adding expertises (expert users only)
+- Displaying user-specific data correctly
 
 #### Notifications
 - Receiving urgent notifications (FCM)
@@ -156,32 +176,38 @@ The MVP must successfully handle the following scenarios:
 ### 6.2 First-Time User
 - A new user can navigate and use the app without prior instruction
 
-### 6.3 Post Interaction
+### 6.3 Profile Management Flow
+- User views their profile
+- User adds a resource and sees it listed
+- Expert user adds expertise
+- Role restrictions are enforced correctly
+
+### 6.4 Post Interaction
 - User opens a post, comments, and votes successfully
 
-### 6.4 Help Request Flow
+### 6.5 Help Request Flow
 - User creates a help request
 - Another user responds
 - Request status is updated correctly
 
-### 6.5 Error Handling
+### 6.6 Error Handling
 - Invalid inputs are rejected with clear feedback
 - API failures do not crash the app
 
-### 6.6 Authorization
+### 6.7 Authorization
 - Users can only edit/delete their own content
 - Unauthorized actions are blocked
 
-### 6.7 Edge Cases
+### 6.8 Edge Cases
 - Empty states (no posts, no requests)
 - Duplicate actions (double submit)
 - Missing or partial data
 
-### 6.8 Notifications
+### 6.9 Notifications
 - User receives urgent notification
 - Tapping notification opens correct screen
 
-### 6.9 Offline Access
+### 6.10 Offline Access
 - Emergency numbers and first aid information should be accessible in offline mode through the mobile app.
 - Gathering points near the users last saved location should be visible on a map.
 

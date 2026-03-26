@@ -26,7 +26,8 @@
 - 
 
 ### Ekin Menken
-- 
+- Discussed milestone date with the team.
+- Opened issues [#100](https://github.com/bounswe/bounswe2026group8/issues/100), and [#107](https://github.com/bounswe/bounswe2026group8/issues/107)
 
 
 ### Barış Öksüz

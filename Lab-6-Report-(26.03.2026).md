@@ -31,7 +31,8 @@
 
 
 ### Barış Öksüz
-- 
+- Opened issues [#89](https://github.com/bounswe/bounswe2026group8/issues/89), [#91](https://github.com/bounswe/bounswe2026group8/issues/91), [#94](https://github.com/bounswe/bounswe2026group8/issues/94), [#95](https://github.com/bounswe/bounswe2026group8/issues/95), [#98](https://github.com/bounswe/bounswe2026group8/issues/98), [#101](https://github.com/bounswe/bounswe2026group8/issues/101), [#102](https://github.com/bounswe/bounswe2026group8/issues/102), and [#104](https://github.com/bounswe/bounswe2026group8/issues/104)
+- Created the wiki page and first draft of the plan [#113](https://github.com/bounswe/bounswe2026group8/issues/113)
 
 
 

@@ -30,6 +30,7 @@
 - Discussed and decided on core implementation milestone date with the team.
 - Dİscussed and decided on test plan with the team. [#113](https://github.com/bounswe/bounswe2026group8/issues/113)
 - Opened issues [#115](https://github.com/bounswe/bounswe2026group8/issues/115), [#116](https://github.com/bounswe/bounswe2026group8/issues/116), [#118](https://github.com/bounswe/bounswe2026group8/issues/118)
+- Created Lab 6 report [wiki page](https://github.com/bounswe/bounswe2026group8/wiki/Lab-6-Report-%2826.03.2026%29)
 
 ### Ekin Menken
 - Discussed milestone date with the team.

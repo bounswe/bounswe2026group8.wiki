@@ -4,7 +4,8 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- 
+- Discussed and decided on core implementation milestone date with the team.
+- Opened issues [#93](https://github.com/bounswe/bounswe2026group8/issues/93), [#97](https://github.com/bounswe/bounswe2026group8/issues/97), [#103](https://github.com/bounswe/bounswe2026group8/issues/103), [#105](https://github.com/bounswe/bounswe2026group8/issues/105), [#109](https://github.com/bounswe/bounswe2026group8/issues/109), [#110](https://github.com/bounswe/bounswe2026group8/issues/110), [#112](https://github.com/bounswe/bounswe2026group8/issues/112)
 
 
 

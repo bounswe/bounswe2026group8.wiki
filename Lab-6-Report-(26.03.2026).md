@@ -22,7 +22,9 @@
 - Placed these issues on roadmap.
 
 ### Mete Damar
-- 
+- Opened issues [#108](https://github.com/bounswe/bounswe2026group8/issues/108), [#111](https://github.com/bounswe/bounswe2026group8/issues/111), [#117](https://github.com/bounswe/bounswe2026group8/issues/117)
+- Placed these issues and some previous issues on roadmap.
+- Discussed and decided on core milestone date.
 
 ### Asya Betül Keskin
 - 

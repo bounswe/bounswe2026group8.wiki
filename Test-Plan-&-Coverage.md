@@ -181,6 +181,10 @@ The MVP must successfully handle the following scenarios:
 - User receives urgent notification
 - Tapping notification opens correct screen
 
+### 6.9 Offline Access
+- Emergency numbers and first aid information should be accessible in offline mode through the mobile app.
+- Gathering points near the users last saved location should be visible on a map.
+
 ---
 
 ## 7. Exit Criteria

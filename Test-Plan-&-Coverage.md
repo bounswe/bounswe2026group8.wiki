@@ -95,6 +95,17 @@ API testing will validate backend endpoints directly.
 
 ---
 
+### 2.6 Test Tools and Frameworks
+
+| Layer | Tool |
+|-------|------|
+| Backend unit & integration | Django `TestCase` + DRF `APIClient` |
+| Android unit | JUnit 4 |
+| Android UI | Espresso / Compose Test |
+| React unit & integration | Jest + React Testing Library |
+| API testing | Postman (manual) + Django test client (automated) |
+
+---
 
 ## 3. Test Plan Coverage
 

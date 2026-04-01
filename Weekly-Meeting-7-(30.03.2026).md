@@ -43,5 +43,5 @@ To discuss and review progress of each subteam, and plan the last steps of core 
 
 ## Action Items
 
-* @Metedamar will plan the presentation.
+* @MeteDamar will plan the presentation.
 

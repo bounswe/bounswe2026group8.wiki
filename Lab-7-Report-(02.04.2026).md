@@ -22,9 +22,8 @@
 - Placed these issues on roadmap.
 
 ### Mete Damar
-- Opened issues [#108](https://github.com/bounswe/bounswe2026group8/issues/108), [#111](https://github.com/bounswe/bounswe2026group8/issues/111), [#117](https://github.com/bounswe/bounswe2026group8/issues/117)
-- Placed these issues and some previous issues on roadmap.
-- Discussed and decided on core milestone date.
+- Opened issues [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 ### Asya Betül Keskin
 - Discussed and decided on core implementation milestone date with the team.
@@ -38,8 +37,8 @@
 
 
 ### Barış Öksüz
-- Created the lab report #144](https://github.com/bounswe/bounswe2026group8/issues/144)
-- Planned the data demo and the presentation with all my teammates
+- Created the lab report [#144](https://github.com/bounswe/bounswe2026group8/issues/144)
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 
 

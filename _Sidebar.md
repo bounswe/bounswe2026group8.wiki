@@ -27,6 +27,7 @@
 * [[Lab 4 Report (05.03.2026)]]
 * [[Lab 5 Report (12.03.2026)]]
 * [[Lab 6 Report (26.03.2026)]]
+* [[Lab 7 Report (02.04.2026)]]
 
 <details>
 <summary>Customer Meetings</summary>

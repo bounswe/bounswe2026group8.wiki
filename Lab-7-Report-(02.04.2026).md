@@ -8,9 +8,7 @@
 
 
 ### Ahmet Hamza Çakmak
-- Discussed and decided on core milestone date.
-- Opened issue [#90](https://github.com/bounswe/bounswe2026group8/issues/90) for core implementation.
-- Placed this issue on roadmap.
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 ### Ahmet Cem Çalık
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)

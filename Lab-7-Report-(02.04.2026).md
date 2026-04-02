@@ -21,8 +21,7 @@
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 ### Ekin Menken
-- Discussed milestone date with the team.
-- Opened issues [#100](https://github.com/bounswe/bounswe2026group8/issues/100), and [#107](https://github.com/bounswe/bounswe2026group8/issues/107)
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 
 ### Barış Öksüz
@@ -32,7 +31,4 @@
 
 
 ### İrem Önen
-- Decided on core implementation milestone date.
-- Crafted the test plan with the team. [#113](https://github.com/bounswe/bounswe2026group8/issues/113)
-- Decided how to proceed with the implementation tasks remaining and opened the corresponding issue [#88](https://github.com/bounswe/bounswe2026group8/issues/88)
-- Opened issues regarding the implementation and testing of the profile page [#96](https://github.com/bounswe/bounswe2026group8/issues/96), [#106](https://github.com/bounswe/bounswe2026group8/issues/94), [#114](https://github.com/bounswe/bounswe2026group8/issues/114)
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)

@@ -1,8 +1,6 @@
 MVP Demo Plan
 
-Roles:
-- Scenario:
-
+Scenario Roles:
  - Medical expert: Ahmet Cem
  - Learner: Barış 
  - Injured: Asya

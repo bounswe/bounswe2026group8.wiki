@@ -1,5 +1,5 @@
 ## MVP Demo Plan
-- Link to MVP Demo Plan : [Demo Plan](https://github.com/bounswe/bounswe2026group8/wiki/Test-Plan-&-Coverage)
+- Link to MVP Demo Plan : [Demo Plan](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Demo-Plan)
 ---
 ## Individual Contributions
 

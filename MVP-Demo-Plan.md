@@ -1,18 +1,90 @@
-MVP Demo Plan
+# MVP Demo Plan
 
-Scenario Roles:
- - Medical expert: Ahmet Cem
- - Learner: Barış 
- - Injured: Asya
- - Help requester: İrem
- - Demonstrater: Mete
- - Customer observer, note taker, time keeper: Erdem, Hamza, Ekin
+## 1. Demo Structure & User Scenario
+
+Our demo simulates a real-life emergency situation where users interact with both the web and mobile platforms of the system.
+
+### Scenario Overview
+
+- A learner is curious about emergency preparedness tools.
+- A medical expert introduces and demonstrates the system via the web platform.
+- An injury occurs during the demo.
+- A help request is created via the mobile app.
+- The medical expert receives and responds to the request.
+- The system continues to function even when internet connectivity is lost, demonstrating offline capability.
+
+---
+
+## 2. Roles
+
+- **Medical Expert:** Ahmet Cem  
+- **Learner:** Barış  
+- **Injured User:** Asya  
+- **Help Requester:** İrem  
+- **Demonstrator:** Mete  
+- **Observers / Note-takers / Time-keepers:** Erdem, Hamza, Ekin  
+
+---
+
+## 3. Script (Step-by-step Flow)
+
+### 0:00 – 0:30 (Learner & Medical Expert)
+- Learner expresses the need for an emergency preparedness app.
+- Medical expert introduces the system.
+
+### 0:30 – 2:00 (Web Demo)
+- Login to the web application.
+- Demonstrate:
+  - Profile page
+  - Difference between standard and expert users
+  - Forum page (posts, comments, votes)
+  - Help request page overview
+
+### 2:00 – 3:00 (Injury Scenario)
+- Injured user scenario begins.
+- Help requester suggests using the mobile app.
+
+### 3:00 – 4:30 (Mobile Demo – Help Request)
+- Open mobile app
+- Create help request:
+  - Category
+  - Description
+  - Urgency level
+
+### 4:30 – 5:30 (Medical Expert Response)
+- Medical expert receives notification (or simulated)
+- Opens request and demonstrates response
+
+### 5:30 – 6:30 (Offline Scenario)
+- Internet is simulated as unavailable
+- Learner: “I wish I could still use it”
+- Medical expert shows Offline Info section on mobile
+
+### 6:30 – End (Wrap-up)
+- Summary of system capabilities:
+  - Communication
+  - Help coordination
+  - Offline support
+
+---
+
+## 4. Demo Data Strategy
+
+### User Roles
+- Medical expert user
+- Standard user(s)
+
+### Pre-populated State
+- Forum contains posts with comments and vote counts
+- System includes resolved and active help requests
+
+### Edge Case Data
+- 
+
+---
 
 
-***
-
-Demo data: 
-- User roles: Medical expert, standard
-- Pre-populated State: Forum has posts inside with comments and vote counts. There will be some resolved help requests in the system.
-- Edge Case Data: -
-
+### Backup Plan
+- Preloaded screens/screenshots
+- Static demo data
+- Alternative explanation if technical issue occurs

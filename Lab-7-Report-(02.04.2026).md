@@ -13,10 +13,7 @@
 - Placed this issue on roadmap.
 
 ### Ahmet Cem Çalık
-- Discussed and decided on core milestone date.
-- Opened issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92) for core implementation.
-- Opened issue [#87](https://github.com/bounswe/bounswe2026group8/issues/87).
-- Placed these issues on roadmap.
+- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 ### Mete Damar
 - Opened issues [#143](https://github.com/bounswe/bounswe2026group8/issues/143)

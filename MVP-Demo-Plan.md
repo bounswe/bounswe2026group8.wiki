@@ -28,21 +28,24 @@ Our demo simulates a real-life emergency situation where users interact with bot
 
 ## 3. Script (Step-by-step Flow)
 
-### 0:00 – 0:30 (Learner & Medical Expert)
+### 0:00 – 1:00 (Learner & Medical Expert)
 - Learner expresses the need for an emergency preparedness app.
 - Medical expert introduces the system.
 
-### 0:30 – 2:00 (Web Demo)
+### 1:00 – 2:30 (Web Demo)
 - Login to the web application.
 - Demonstrate:
   - Profile page
   - Difference between standard and expert users
   - Forum page (posts, comments, votes)
   - Help request page overview
+  - Learner states the need for a mobile app and the expert says there is an app an starts to talk about it.
 
-### 2:00 – 3:00 (Injury Scenario)
+
+### 2:30 – 3:00 (Injury Scenario)
+- While the expert mentions the app:
 - Injured user scenario begins.
-- Help requester suggests using the mobile app.
+.
 
 ### 3:00 – 4:30 (Mobile Demo – Help Request)
 - Open mobile app
@@ -52,13 +55,13 @@ Our demo simulates a real-life emergency situation where users interact with bot
   - Urgency level
 
 ### 4:30 – 5:30 (Medical Expert Response)
-- Medical expert receives notification (or simulated)
-- Opens request and demonstrates response
+- Medical expert receives notification 
+- Opens request and demonstrates response and goes for help.
 
 ### 5:30 – 6:30 (Offline Scenario)
 - Internet is simulated as unavailable
-- Learner: “I wish I could still use it”
-- Medical expert shows Offline Info section on mobile
+- Learner: “I have to have access to critical data even if I don't have any connection.”
+- He/she finds out the Offline Info section on mobile
 
 ### 6:30 – End (Wrap-up)
 - Summary of system capabilities:

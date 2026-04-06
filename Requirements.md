@@ -27,13 +27,23 @@
     - 1.1.3.5 Users shall be able to search what they want to learn about in a search bar in forum.
 
 - 1.1.4 Help Requests
-    - 1.1.4.1 User shall comment on help requests.
-    - 1.1.4.2 User shall see the comments on help requests.
-    - 1.1.4.3 User shall view request location on a map.
-    - 1.1.4.4 User shall view help request details including description and urgency.
-    - 1.1.4.5 The system shall allow users to submit requests.
-    - 1.1.4.6 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
-    - 1.1.4.7 The system shall allow a user to create an offer of help specifying category, skill or resource, description, and availability.
+    - 1.1.4.1 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.
+    - 1.1.4.2 The system shall allow a user to attach images and an optional location (GPS coordinates and/or descriptive text) when creating a help request.
+    - 1.1.4.3 The system shall allow users to browse help requests filtered by category.
+    - 1.1.4.4 The system shall allow users to view help request details including title, description, category, urgency level, status, author information, images, and creation time.
+    - 1.1.4.5 The system shall allow users to view the request location on an interactive map when GPS coordinates are provided.
+    - 1.1.4.6 The system shall assign help requests one of three statuses: open, expert responding, or resolved.
+    - 1.1.4.7 The system shall automatically update a help request's status to expert responding when an expert user posts a comment on it.
+    - 1.1.4.8 The system shall allow the author of a help request to mark it as resolved.
+    - 1.1.4.9 The system shall allow the author of a help request to delete it.
+    - 1.1.4.10 The system shall allow users to comment on help requests.
+    - 1.1.4.11 The system shall allow users to view comments on a help request in chronological order.
+    - 1.1.4.12 The system shall allow the author of a comment to delete it.
+    - 1.1.4.13 The system shall allow a user to create a help offer specifying category, skill or resource, description, and availability.
+    - 1.1.4.14 The system shall allow users to browse help offers filtered by category.
+    - 1.1.4.15 The system shall allow the author of a help offer to delete it.
+    - 1.1.4.16 The system shall send push notifications to experts in the same hub when a new help request is created.
+
 
 - 1.1.5 Profile Preferences
     - 1.1.5.1 The system shall allow users to log in and log out.

@@ -43,7 +43,7 @@
 | Deployment, CI/CD, production environment, and infrastructure setup | **BO** | **BO** | AEB | All |
 | Test plan, coverage planning, and integration into workflow | **BO** | **BO, AEB, ABK, IO** | EM | All |
 | PR template, contribution guidelines, and git workflow conventions | **IO** | **IO** | AEB | All |
-| Weekly meeting notes, lab reports, and report-page preparation | **MD** | **MD, BO, ABK, AHC, AEB, IO** | ACC, EM | All |
+| Weekly meeting notes, lab reports, and report-page preparation | **All** | **MD, BO, ABK, AHC, AEB, IO** | ACC, EM | All |
 | Demo plan and presentation preparation | **MD** | **All members** | - | - |
 
 ---

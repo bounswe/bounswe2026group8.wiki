@@ -36,6 +36,7 @@
 ## Project Plan, Communication Plan, Responsibility Assignment Matrix:
 - [Project Plan & Team Organization](https://github.com/bounswe/bounswe2026group8/wiki/Project-Plan-&-Team-Organization)
 - [Profile Page Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Profile-Page-Implementation-Plan)
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group8/wiki/Test-Plan-&-Coverage)
 
 ---
 

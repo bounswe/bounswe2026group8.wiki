@@ -52,6 +52,10 @@
 - 1.1.6 User Interactions
     - 1.1.6.1 The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).
 
+- 1.1.7 Offline Ready Information
+    - 1.1.7.1 The system shall be able to provide last location of the user and the gathering points closer to him/her on an interactive map if the location information is granted by the user.
+    - 1.1.7.2 The system shall be able to provide fundamental emergency information (such as first-aid information) to user when internet connection does not exist.
+
 ### 1.2 System Requirements
 - 1.2.1 The system shall store user data securely.
 - 1.2.2 The system shall support offline access to **critical hub data**.

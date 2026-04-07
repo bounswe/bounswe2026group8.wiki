@@ -54,6 +54,14 @@
 - 1.1.5 Profile Preferences
     - 1.1.5.1 The system shall allow users to log in and log out.
     - 1.1.5.2 The system shall allow a user to set availability status.
+    - 1.1.5.3 The system shall allow a user to set phone number.
+    - 1.1.5.4 The system shall allow a user to set blood type.
+    - 1.1.5.5 The system shall allow a user to set emergency contact and their phone number.
+    - 1.1.5.6 The system shall allow a user to set language preferences.
+    - 1.1.5.7 The system shall allow a user to set the disability option.
+    - 1.1.5.8 The system shall allow a user to state special needs.
+
+
 
 - 1.1.6 User Interactions
     - 1.1.6.1 The system shall provide a messaging or contact mechanism between matched users (the requester and the helper).

@@ -30,10 +30,14 @@ To access information about location of predefined meeting point
 
 
 ## Criteria
+
+### Functional Requirement: (1.1.7)
 * Application shall be usable in offline mode while internet connection isnt available
     * Application shall be able to diffarentiate between offline and online modes
     * Application shall be able to show the offline features 
-        * Application shall be able to show the gathering points around the last online location of the user on a map
+        * Application shall be able to show the gathering points around the last online location of the user on a map (1.1.7.1)
+
+### Non-Functional Requirement: (2.3)
 * Information to be used in offline mode should be updated and saved into the device periodically when the device is in online mode.
     * Map and gathering point information should be periodically updated and saved.
     * Last location should be saved into the device periodically.

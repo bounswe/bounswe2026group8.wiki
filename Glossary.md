@@ -7,6 +7,7 @@
 ### A
 * **Account** — A registered identity that allows a user to access the system.
 * **Availability Status** — A user-defined status indicating whether a user is available to provide help.
+* **Authentication** — The process of verifying a user's identity during login.
 
 ---
 
@@ -44,17 +45,20 @@
 
 <a name="g"></a>
 ### G
+* **Global Range** — A scope where users can view and create forum posts across all hubs.
 
 ---
 
 <a name="h"></a>
 ### H
 * **Help Request** — A request created by a user specifying category, urgency level, description, and location to seek assistance.
+* **Help Offer** — An offer created by a user specifying category, resource or skill, description, and availability.
 
 ---
 
 <a name="i"></a>
 ### I
+* **Interactive Map** — A map interface used to display locations such as help requests or gathering points.
 
 ---
 
@@ -71,6 +75,7 @@
 <a name="l"></a>
 ### L
 * **Login** — The process that allows a registered user to access the system using their account.
+* **Location** — Geographic information (GPS coordinates or descriptive text) associated with a help request.
 
 ---
 
@@ -96,6 +101,7 @@
 <a name="p"></a>
 ### P
 * **Posts** — Content created by users in the forum that can be read, commented on, or voted on.
+* **Push Notification** — A real-time notification sent to users, especially experts, when new help requests are created.
 
 ---
 
@@ -107,6 +113,7 @@
 <a name="r"></a>
 ### R
 * **Resources** — Items or capabilities that users can offer to help others.
+* **Resolved** — A status indicating that a help request has been completed.
 
 ---
 
@@ -114,12 +121,14 @@
 ### S
 * **Standard Users** — Users who can create help requests, offer resources, comment, and interact in the forum.
 * **System** — The application that provides the described features.
+* **Status** — The state of a help request (open, expert responding, resolved).
 
 ---
 
 <a name="t"></a>
 ### T
 * **TLS Encryption** — Encryption used to secure all network communications.
+* **Token-Based Authentication** — A method used by the system to manage user sessions securely.
 
 ---
 
@@ -131,7 +140,6 @@
 
 <a name="v"></a>
 ### V
-
 
 ---
 

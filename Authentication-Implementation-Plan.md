@@ -1,464 +1,403 @@
-# Implementation Plan — Forum and Help Requests Subgroup
+# Implementation Plan — Authentication Subgroup
 
 ## 1. Scope Definition
 
-This implementation plan outlines the responsibilities and deliverables of the Forum and Help Requests Subgroup.
+This implementation plan outlines the responsibilities and deliverables of the Authentication Subgroup.
 
 The scope includes:
 
-- Community forum post creation and browsing
-- Global, standard, and urgent forum flows
-- Post comments, voting, reposting, and reporting
-- Image attachment support for forum posts
-- Help request creation and lifecycle management
-- Help-request comments and expert-response workflow
-- Standalone help-offer creation and browsing
-- Hub-based filtering and role-aware behavior
-- Cross-platform access through web and mobile clients
-- Push-notification support for urgent or assistance-related events
+- User registration (sign up)
+- User authentication (sign in / login)
+- JWT-based session management
+- Authenticated user retrieval
+- Logout functionality
+- Role-aware account creation
+- Cross-platform authentication support for web and mobile
+- Basic route/session protection for authenticated areas
 
 The scope excludes:
 
-- Direct user-to-user messaging
-- Full moderation dashboard and admin workflows
-- Automated volunteer/request matching engine
-- Offline synchronization for forum and help-request content
-- Advanced search infrastructure and large-scale pagination
+- Email verification
+- Forgot password / password reset
+- Social login providers
+- Multi-factor authentication
+- Advanced account recovery flows
+- Administrative user management features
 
 ---
 
 ## 2. System Overview
 
-The forum and help-request subsystem is designed to support both community discussion and actionable neighborhood assistance.
+The authentication subsystem is designed to provide secure and consistent user access across the Neighborhood Emergency Preparedness Hub platform.
 
-The subsystem is divided into two related domains:
-
-- **Forum:** community discussion, announcements, urgent broadcasts, reposting, and interaction
-- **Help Requests:** concrete assistance requests, expert participation, and standalone offers of help
-
-Both domains are served by a shared Django REST backend and consumed by:
+The system follows a stateless authentication model based on JSON Web Tokens (JWT). Users interact with the system through:
 
 - React-based web frontend
 - Android mobile application
 
----
+Both clients communicate with a shared Django REST backend, which is responsible for:
 
-## 3. Forum Domain Overview
+- User creation
+- Credential validation
+- Token generation
+- Protected endpoint authorization
+- Authenticated user retrieval
 
-### Objective
-To provide a structured discussion area for neighborhood communication.
-
-### Description
-The forum allows users to browse and create posts under different visibility and urgency contexts.
-
-### Forum Types
-
-- `GLOBAL`
-- `STANDARD`
-- `URGENT`
-
-### Functional Behavior
-
-- Global posts are not tied to a specific hub
-- Standard and urgent posts are associated with a hub
-- Users can browse posts by forum type
-- Users can view post details and engagement information
-- The system supports both list and detail representations of posts
+The authentication layer acts as the entry point for all role-based and personalized platform functionality.
 
 ---
 
-## 4. Forum Post Creation and Management
+## 3. User Registration (Sign Up) Flow
 
 ### Objective
-To enable authenticated users to create and manage forum posts.
+To allow new users to create an account in the system with the correct role and required profile information.
 
 ### Description
-Users create posts with a title, content, forum type, and optional image attachments.
+Users provide registration data through web or mobile forms. The backend validates the input and creates a new account if all constraints are satisfied.
 
 ### Functional Behavior
 
-- The system allows authenticated users to create posts
-- The system validates hub requirements based on forum type
-- The system stores post author, forum type, content, and media references
-- Authors can update their own posts
-- Authors can delete their own posts
-- Hidden or removed states can be represented at the backend level
-
-### Endpoint Summary
-
-- `GET /forum/posts/`
-- `POST /forum/posts/`
-- `GET /forum/posts/{id}/`
-- `PUT /forum/posts/{id}/`
-- `DELETE /forum/posts/{id}/`
-
----
-
-## 5. Forum Images
-
-### Objective
-To support media attachments in community posts.
-
-### Description
-Forum images are uploaded separately and then referenced from the post payload.
-
-### Functional Behavior
-
-- The system accepts multipart image uploads
-- The system validates allowed image types
-- The system applies per-file size limits
-- The system stores uploaded files and returns media URLs
-- The post payload stores image URLs as a list
+- The system accepts registration input including:
+  - Full name
+  - Email address
+  - Password
+  - Password confirmation
+  - Role selection
+- The system supports role-based registration for:
+  - Standard users
+  - Expert users
+- The system validates:
+  - Required fields
+  - Unique email address
+  - Password confirmation consistency
+  - Role-dependent field requirements where applicable
+- Upon successful validation:
+  - A new user account is created
+  - The account is persisted in the backend database
+  - A success response is returned to the client
 
 ### Endpoint
 
-- `POST /forum/upload/`
+- `POST /register`
 
 ---
 
-## 6. Forum Interaction Features
+## 4. Role-Aware Registration Logic
 
 ### Objective
-To support community engagement and moderation-oriented interaction.
+To ensure that user accounts are created with correct platform roles and required metadata.
 
 ### Description
-Users can interact with posts through comments, voting, reposting, and reporting.
+The platform distinguishes between different user roles during registration, which influences later authorization and platform behavior.
 
 ### Functional Behavior
 
-- Users can add comments to forum posts
-- Comment counts are maintained efficiently
-- Comment authors can delete their own comments
-- Users can upvote or downvote posts
-- Repeating the same vote removes it
-- Switching vote type updates the counters accordingly
-- Users can repost another user’s post
-- Users cannot repost their own post
-- Users can report inappropriate posts
-- Reaching the report threshold can automatically hide a post
-
-### Endpoint Summary
-
-- `GET /forum/posts/{id}/comments/`
-- `POST /forum/posts/{id}/comments/`
-- `DELETE /forum/comments/{id}/`
-- `POST /forum/posts/{id}/vote/`
-- `POST /forum/posts/{id}/repost/`
-- `POST /forum/posts/{id}/report/`
+- The system stores the selected user role as part of the account record
+- The system enforces role-specific validation rules when necessary
+- The system ensures that authenticated users carry their role information into later API responses
+- The system uses role information for downstream functionality such as expert-specific behavior and protected flows
 
 ---
 
-## 7. Forum Notification Behavior
+## 5. User Authentication (Login / Sign In) Flow
 
 ### Objective
-To improve awareness of urgent community announcements.
+To authenticate existing users and grant secure access to platform functionality.
 
 ### Description
-Urgent forum posts can trigger push notifications to relevant users.
+Registered users submit their credentials through the login interface. If the credentials are valid, the backend generates authentication tokens and returns them to the client.
 
 ### Functional Behavior
 
-- Urgent posts can trigger notification delivery
-- Hub-specific urgent posts target users in the same hub
-- The post author is excluded from recipient selection
-- Notification delivery uses device push tokens where available
-
----
-
-## 8. Help Requests Domain Overview
-
-### Objective
-To support concrete assistance needs in the neighborhood.
-
-### Description
-Help requests are separate from forum discussion and represent actionable cases requiring response.
-
-### Functional Behavior
-
-- Users can create help requests with:
-  - Category
-  - Urgency
-  - Title
-  - Description
-  - Optional images
-  - Optional coordinates
-  - Optional location text
-- Requests can belong to a hub or remain general
-- Requests track their lifecycle through status values
-
-### Status Model
-
-- `OPEN`
-- `EXPERT_RESPONDING`
-- `RESOLVED`
-
----
-
-## 9. Help Request Creation and Management
-
-### Objective
-To allow users to open, view, update, resolve, and delete help requests.
-
-### Description
-The system provides CRUD-style access to help requests, with status updates handled through dedicated workflow rules.
-
-### Functional Behavior
-
-- Authenticated users can create help requests
-- The system may auto-assign the user’s hub when appropriate
-- Authors can update their own help requests
-- Authors can delete their own help requests
-- Authors can mark their help requests as resolved
-- Only the `RESOLVED` transition is directly accepted from the dedicated status endpoint
-
-### Endpoint Summary
-
-- `GET /help-requests/`
-- `POST /help-requests/`
-- `GET /help-requests/{id}/`
-- `PUT /help-requests/{id}/`
-- `DELETE /help-requests/{id}/`
-- `PATCH /help-requests/{id}/status/`
-
----
-
-## 10. Help Request Images and Location Support
-
-### Objective
-To provide richer situational context for assistance requests.
-
-### Description
-Help requests may include uploaded images and location metadata.
-
-### Functional Behavior
-
-- The system accepts image uploads for help requests
-- The system validates image types and size constraints
-- The request payload can include image URLs
-- The request payload can include latitude and longitude
-- The request payload can include a human-readable location description
+- The system accepts login input including:
+  - Email address
+  - Password
+- The system validates the submitted credentials against stored user records
+- Upon successful authentication:
+  - A JWT access token is generated
+  - A JWT refresh token is generated
+  - Authenticated user information is returned
+- If authentication fails:
+  - The system returns a structured error response
+  - No authenticated session is established
 
 ### Endpoint
 
-- `POST /help-requests/upload/`
+- `POST /login`
 
 ---
 
-## 11. Help Request Comments and Expert Workflow
+## 6. JWT-Based Session Management
 
 ### Objective
-To support conversation and expert intervention around a request.
+To manage user sessions securely in a stateless manner.
 
 ### Description
-Help-request comments form the main response thread for each request. Expert comments affect request status.
+The system uses JWT tokens instead of server-stored sessions. This enables both web and mobile clients to authenticate with the same API structure.
 
 ### Functional Behavior
 
-- Users can list comments for a help request
-- Users can add comments to a help request
-- Comment counts are maintained as denormalized counters
-- Comment authors can delete their own comments
-- When an expert comments on an open request, the system promotes the request status to `EXPERT_RESPONDING`
-- If the last expert comment is removed and the request is not resolved, the system can revert the status to `OPEN`
-- Resolved requests are not reverted by expert-comment logic
+- The backend generates JWT tokens after successful login
+- The client stores the access token locally
+- The client includes the token in protected API requests using:
+  - `Authorization: Bearer <token>`
+- The backend validates incoming tokens for protected endpoints
+- Access control is based on token validity and authenticated user identity
+- The system does not rely on server-side session state for authenticated requests
 
-### Endpoint Summary
+### Protected Access Example
 
-- `GET /help-requests/{id}/comments/`
-- `POST /help-requests/{id}/comments/`
-- `DELETE /help-requests/comments/{id}/`
+- `GET /me`
 
 ---
 
-## 12. Help Offers
+## 7. Authenticated User Retrieval
 
 ### Objective
-To let users advertise available skills and resources independently of a specific request.
+To allow clients to retrieve the currently authenticated user’s information after login or app reload.
 
 ### Description
-Help offers are standalone entries that describe what a user can provide to the neighborhood.
+The authenticated user endpoint provides a consistent way for clients to confirm session validity and load user-specific data.
 
 ### Functional Behavior
 
-- Users can create help offers
-- Offers can be filtered by hub and category
-- Offers store:
-  - Category
-  - Skill or resource
-  - Description
-  - Availability
-- Authors can delete their own offers
+- The client sends an authenticated request with a valid bearer token
+- The backend resolves the user from the token
+- The backend returns user information required by the client
+- The endpoint supports persistence of login state across page refreshes or app restarts
 
-### Endpoint Summary
+### Endpoint
 
-- `GET /help-offers/`
-- `POST /help-offers/`
-- `DELETE /help-offers/{id}/`
+- `GET /me`
 
 ---
 
-## 13. Notification Behavior for Help Requests
+## 8. Logout Flow
 
 ### Objective
-To notify relevant experts when new assistance requests are created.
+To terminate the authenticated user session on the client side.
 
 ### Description
-When a new help request is created in a hub, experts in that hub may receive push notifications.
+Logout is handled primarily by removing locally stored authentication state and redirecting the user away from protected areas.
 
 ### Functional Behavior
 
-- The system targets expert users in the same hub
-- The author is excluded from notification recipients
-- Requests without a hub are not broadcast to all experts
-- Notification delivery uses stored device push tokens
+- The client removes stored authentication tokens
+- The client clears local authenticated state
+- The user is redirected to a non-protected screen or landing page
+- Requests to protected endpoints fail once the token is removed or no longer sent
+- The backend may optionally acknowledge logout through a dedicated endpoint, but the primary control is client-side token disposal
+
+### Endpoint
+
+- `POST /logout`
 
 ---
 
-## 14. Web Application Implementation
+## 9. Web Application Implementation
+
+### Objective
+To provide a complete authentication user experience on the web platform.
 
 ### Components
 
-- `ForumPage`
-- `PostCreatePage`
-- `PostDetailPage`
-- `MyPostsPage`
-- `HelpRequestsPage`
-- `HelpRequestCreatePage`
-- `HelpRequestDetailPage`
-- Shared API service layer
+- Landing page
+- Sign up page
+- Sign in page
+- Authentication context / provider
+- Protected route handling
+- API communication layer
+- Dashboard entry after login
 
 ### Responsibilities
 
-- Display forum tabs and sorting options
-- Support post creation and interaction
-- Show comments, votes, reposts, and reports
-- Display and create help requests
-- Display and create help offers
-- Handle image upload flows
-- Respect authenticated user state and selected hub context
+- Render sign up and sign in forms
+- Validate user input before submission
+- Submit authentication requests to the backend
+- Store and manage token state in the browser
+- Restore authenticated state when possible
+- Protect authenticated routes from unauthenticated access
+- Provide logout functionality
+- Support usability features such as password visibility toggling and user feedback messages
 
 ---
 
-## 15. Mobile Application Implementation
+## 10. Mobile Application Implementation
+
+### Objective
+To provide a complete authentication user experience on the Android mobile application.
 
 ### Components
 
-- `ForumActivity`
-- `CreatePostActivity`
-- `PostDetailActivity`
-- `HelpRequestListActivity`
-- `CreateHelpRequestActivity`
-- `HelpRequestDetailActivity`
-- `HelpOfferListActivity`
-- `CreateHelpOfferActivity`
-- Retrofit API layer and domain models
+- `LandingActivity`
+- `SignUpActivity`
+- `SignInActivity`
+- `DashboardActivity`
+- `TokenManager`
+- Retrofit-based API layer
 
 ### Responsibilities
 
-- Support forum browsing and creation
-- Support help-request browsing and creation
-- Support comments, deletion, and resolution actions
-- Support help-offer browsing and creation
-- Support image-upload workflows
-- Support notification-aware mobile usage
+- Render sign up and sign in screens
+- Submit registration and login data to the backend
+- Persist authentication tokens locally on the device
+- Automatically attach bearer tokens to protected requests
+- Restore authenticated state when the app reopens
+- Navigate users into the dashboard after successful login
+- Clear authentication state on logout
 
 ---
 
-## 16. Backend Implementation
-
-### Responsibilities
-
-- Define forum and help-request domain models
-- Enforce hub, role, and ownership rules
-- Maintain denormalized counters safely
-- Handle image-upload validation
-- Handle status transitions for help requests
-- Implement push-notification hooks
-- Provide consistent API contracts for both web and mobile clients
-
-### Key Apps
-
-- `forum`
-- `help_requests`
-
-### Key Backend Concerns
-
-- Author-only update/delete rules
-- Role-aware expert workflow
-- Atomic counter updates
-- Filterable list endpoints
-- JSON-based image URL storage
-- Push notification integration
-
----
-
-## 17. Validation and Error Handling
+## 11. Backend Implementation
 
 ### Objective
-To maintain data integrity and user-facing clarity.
+To provide secure authentication APIs and enforce authentication rules.
+
+### Responsibilities
+
+- Define and maintain the custom user model
+- Validate registration input
+- Validate login credentials
+- Generate JWT access and refresh tokens
+- Expose authentication-related endpoints
+- Protect authenticated endpoints
+- Return structured API responses for success and failure cases
+
+### Key Backend Areas
+
+- `models.py`
+- `serializers.py`
+- `views.py`
+- `urls.py`
+- `settings.py`
+- Authentication-related test files
+
+---
+
+## 12. Data Validation and Integrity
+
+### Objective
+To ensure correct user data enters the system and invalid states are prevented.
 
 ### Functional Behavior
 
-- The system validates required fields on create and update
-- The system enforces hub requirements for non-global forum posts
-- The system rejects duplicate reposts
-- The system rejects duplicate reports on the same post by the same user
-- The system restricts destructive actions to content owners
-- The system restricts help-request resolution to the author
-- The system returns structured API error responses
+- The system validates email uniqueness
+- The system validates password confirmation during registration
+- The system validates required input fields
+- The system rejects malformed or incomplete registration data
+- The system rejects invalid login credentials
+- The system returns explicit, structured validation messages to the client
 
 ---
 
-## 18. Cross-Platform Consistency
+## 13. Authorization and Protected Access
 
 ### Objective
-To ensure that forum and help-request behavior remains aligned across web and mobile clients.
+To ensure that only authenticated users can access protected parts of the system.
+
+### Description
+Authentication establishes identity, while authorization determines whether a user may access a protected resource.
+
+### Functional Behavior
+
+- Protected endpoints require a valid JWT bearer token
+- Unauthenticated requests are rejected
+- The authenticated user identity is resolved from the provided token
+- Role information can be used by downstream subsystems to enable role-sensitive behavior
+- Clients must redirect or block users from protected screens when no valid authentication state exists
+
+---
+
+## 14. Cross-Platform Consistency
+
+### Objective
+To provide the same authentication logic across web and mobile environments.
 
 ### Principles
 
-- Shared backend endpoints
-- Shared request/response structure
+- Shared Django backend for both clients
+- Common request and response structure
+- Common token-based authentication model
 - Consistent role handling
-- Consistent hub-based filtering
-- Comparable content lifecycle rules on both clients
+- Consistent login, logout, and authenticated-user retrieval behavior
+- Similar user experience expectations across platforms
 
 ---
 
-## 19. Deliverables
+## 15. Error Handling and User Feedback
 
-The Forum and Help Requests Subgroup delivers:
+### Objective
+To provide clear and actionable responses for authentication failures and validation errors.
 
-- Functional forum subsystem
-- Functional help-request subsystem
-- Post CRUD with engagement features
-- Help-request CRUD with status workflow
-- Help offers
-- Image upload support
-- Hub-based filtering
-- Mobile and web client integration
-- Push-notification integration for selected events
+### Functional Behavior
+
+- The system returns structured validation errors during registration
+- The system returns authentication failure responses for invalid login attempts
+- The web and mobile clients surface these errors to users in understandable form
+- The system avoids vague or silent failures
+- The system prevents invalid authentication state from being treated as successful login
 
 ---
 
-## 20. Current Limitations
+## 16. Security Considerations
+
+### Objective
+To provide a baseline secure authentication design appropriate for the current stage of the project.
+
+### Current Security Measures
+
+- Password-based authentication
+- JWT-based protected API access
+- Server-side credential validation
+- Protected authenticated-user endpoint
+- Client-side removal of tokens on logout
+
+### Current Limitations
+
+- No email verification yet
+- No forgot password flow yet
+- No multi-factor authentication
+- No advanced session invalidation or token blacklist workflow in the current scope
+
+---
+
+## 17. Deliverables
+
+The Authentication Subgroup delivers:
+
+- Functional user registration
+- Functional user login
+- JWT-based authentication infrastructure
+- Authenticated user retrieval endpoint
+- Logout flow
+- Web authentication screens and token handling
+- Mobile authentication screens and token handling
+- Basic protected-route / protected-screen behavior
+- Role-aware account creation support
+
+---
+
+## 18. Current Limitations
 
 The following limitations remain in the current implementation:
 
-- No direct messaging flow between requester and helper
-- No automated matchmaking between requests and offers
-- No full admin moderation dashboard yet
-- No offline-first queue/sync model for user-generated forum or help-request content
-- No advanced search, pagination, or large-scale content management layer yet
+- Email verification is not yet implemented
+- Forgot password / password reset is not yet implemented
+- There is no third-party login integration
+- There is no multi-factor authentication
+- Session invalidation is primarily client-side
+- Advanced account recovery flows are outside the current milestone scope
 
 ---
 
-## 21. Future Extensions
+## 19. Future Extensions
 
 The following features are planned but not included in the current implementation:
 
-- Direct communication between matched users
-- Advanced moderation and abuse-management tools
-- Search and pagination improvements
-- Recommendation or matching logic for offers and requests
-- Offline draft creation and deferred synchronization
-- Richer notification preferences and delivery controls
+- Email verification
+- Forgot password / password reset
+- External email provider integration
+- Stronger password policy enforcement
+- Multi-factor authentication
+- Improved session lifecycle management
+- Expanded account/profile recovery mechanisms

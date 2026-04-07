@@ -34,11 +34,11 @@
 ---
 
 ## Project Plan, Communication Plan, Responsibility Assignment Matrix:
-- [Communication Plan](https://github.com/bounswe/bounswe2026group8/wiki/Communication-Plan)
 - [Profile Page Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Profile-Page-Implementation-Plan)
 - [Authentication Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Authentication-Implementation-Plan)
 - [Forum and Help Requests Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Forum-and-Help-Requests-Implementation-Plan)
 - [Offline Info Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Offline-Info-Implementation-Plan)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group8/wiki/Communication-Plan)
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group8/wiki/Test-Plan-&-Coverage)
 
 ---

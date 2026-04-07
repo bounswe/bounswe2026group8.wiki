@@ -1,5 +1,8 @@
 # Requirements
 
+
+## [GLOSSARY](https://github.com/bounswe/bounswe2026group8/wiki/Glossary)
+
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements

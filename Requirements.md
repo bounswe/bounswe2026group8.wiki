@@ -71,6 +71,10 @@
 - 1.1.7 Offline Ready Information
     - 1.1.7.1 The system shall be able to provide last location of the user and the gathering points closer to him/her on an interactive map if the location information is granted by the user.
     - 1.1.7.2 The system shall be able to provide fundamental emergency information (such as first-aid information) to user when internet connection does not exist.
+    - 1.1.7.3 The system shall provide the user with a list of emergency numbers, including a general emergency number that comes with the app, and the functionality to add and remove additional labels with a name and telephone number.
+    - 1.1.7.4 The labels on emergency numbers shall direct the user to a call page for the number that is stored.
+***
+
 
 ### 1.2 System Requirements
 - 1.2.1 The system shall store user data securely.

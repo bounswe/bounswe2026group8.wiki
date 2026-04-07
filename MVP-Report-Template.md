@@ -34,7 +34,7 @@
 ---
 
 ## Project Plan, Communication Plan, Responsibility Assignment Matrix:
-[Link to related documents]
+[Project Plan & Team Organization](https://github.com/bounswe/bounswe2026group8/wiki/Project-Plan-&-Team-Organization)
 
 ---
 

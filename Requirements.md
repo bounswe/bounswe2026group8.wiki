@@ -17,8 +17,8 @@
 
 - 1.1.2 Sign up & Login
 
-    - 1.1.2.1 The system shall allow users to create an account using their unique mail addresses.
-    - 1.1.2.2 The system shall allow registered users to log in using their email and password.
+    - 1.1.2.1 Users shall be able to create an account using their unique mail addresses.
+    - 1.1.2.2 Users shall be able to log in using their email and password.
     - 1.1.2.3 The system shall use token-based authentication to manage user sessions.
     - 1.1.2.4 The system shall allow users to log out securely.
     - 1.1.2.5 The system shall provide consistent authentication across web and mobile platforms.

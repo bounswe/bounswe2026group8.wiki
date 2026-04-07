@@ -31,6 +31,9 @@
     - 1.1.3.3 Users shall be able to comment on forum posts.
     - 1.1.3.4 Users shall be able to filter posts from experts and general users in the forum.
     - 1.1.3.5 Users shall be able to search what they want to learn about in a search bar in forum.
+    - 1.1.3.6 Users shall be able to see forum posts in the global range.
+    - 1.1.3.7 Users shall be able to post in forum in the global range.
+    - 1.1.3.8 Users shall be able to create forum posts within the current hub, categorized as either standard or urgent.
 
 - 1.1.4 Help Requests
     - 1.1.4.1 The system shall allow a user to create a help request, specifying category(medical, food, shelter, transport), urgency level, description.

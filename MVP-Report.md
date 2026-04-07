@@ -47,6 +47,6 @@
 ---
 
 ## Pre-release Version of Software
-[Link to Software Release]
+[Link to Software Release](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))
 
 ---

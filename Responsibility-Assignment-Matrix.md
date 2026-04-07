@@ -27,7 +27,7 @@
 | Work Package / Activity | A | R | C | I |
 |---|---|---|---|---|
 | Requirements organization, restructuring, and updates | **ABK** | **ABK, IO** | AEB, ACC | All |
-| Wiki home / sidebar / glossary / contribution documentation | **AEB, AHC** | **AEB, ACC, MD, EM, IO** | ABK | All |
+| Wiki home / sidebar / glossary / contribution documentation | **ACC, AHC** | **AEB, ACC, MD, EM, IO** | ABK | All |
 | Milestones roadmap, milestone planning, and MVP planning | **ABK** | **ABK, BO, MD** | AEB, AHC, ACC, EM, IO | All |
 | Authentication, registration, login, JWT migration, landing flow | **ABK** | **ABK, MD** | AEB | All |
 | Password policy and authentication validation improvements | **MD** | **MD, ABK** | IO | All |

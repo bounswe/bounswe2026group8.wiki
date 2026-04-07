@@ -34,6 +34,7 @@
 ---
 
 ## Project Plan, Communication Plan, Responsibility Assignment Matrix:
+- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
 - [Profile Page Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Profile-Page-Implementation-Plan)
 - [Authentication Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Authentication-Implementation-Plan)
 - [Forum and Help Requests Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Forum-and-Help-Requests-Implementation-Plan)
@@ -41,7 +42,6 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2026group8/wiki/Communication-Plan)
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group8/wiki/Test-Plan-&-Coverage)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group8/wiki/Responsibility-Assignment-Matrix)
-- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
 
 
 ---

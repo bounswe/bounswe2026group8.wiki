@@ -42,7 +42,3 @@
 [Link to Software Release]
 
 ---
-
-## Notes (Optional)
-- Replace all placeholder links with actual URLs.
-- Ensure all documents are accessible.

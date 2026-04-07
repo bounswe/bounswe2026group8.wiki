@@ -17,7 +17,7 @@
 - [Use Case Diagram 2](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)
 - [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-3)
 - [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-For-Scenario-4)
-- [Final Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Initial)-for-Scenario%E2%80%902)
+- [Final Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))
 
 ### Sequence Diagrams
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)

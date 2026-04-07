@@ -40,6 +40,9 @@
 - [Offline Info Implementation Plan](https://github.com/bounswe/bounswe2026group8/wiki/Offline-Info-Implementation-Plan)
 - [Communication Plan](https://github.com/bounswe/bounswe2026group8/wiki/Communication-Plan)
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group8/wiki/Test-Plan-&-Coverage)
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group8/wiki/Responsibility-Assignment-Matrix)
+- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group8/wiki/Milestones-Roadmap)
+
 
 ---
 

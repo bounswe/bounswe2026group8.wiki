@@ -34,11 +34,12 @@
 | Profile page – backend and testing | **IO** | **IO** | EM | All |
 | Profile page – frontend and mobile implementation | **EM** | **EM** | IO | All |
 | Forum feature – backend, frontend, mobile, and urgent post flow | **BO** | **BO** | AEB, MD | All |
-| Help requests and help offers – backend, frontend, mobile, notifications | **AEB** | **AEB** | MD, BO | All |
-| Offline capabilities – map, gathering points, and offline mobile flow | **AHC** | **AHC** | ACC, BO | All |
+| Help requests and help offers – backend, frontend, mobile| **AEB** | **AEB** | MD, BO | All |
+| Notification services | **BO, AEB** | **BO, AEB** | - | All |
+| Offline capabilities – map, gathering points, and offline mobile flow | **BO, AHC** | **BO, AHC** | ACC, BO | All |
 | Offline capabilities – first aid, emergency numbers, and offline info content | **ACC** | **ACC** | AHC, EM, IO | All |
 | Emergency information page on web frontend | **EM** | **EM** | IO, AHC, ACC | All |
-| Offline messaging feasibility research | **MD** | **BO, MD, AHC** | ACC | All |
+| Offline messaging feasibility research | **BO , MD** | **BO, MD, AHC** | ACC | All |
 | Framework / technology research for mobile, frontend, backend | **EM** | **EM** | AEB, ABK | All |
 | Deployment, CI/CD, production environment, and infrastructure setup | **BO** | **BO** | AEB | All |
 | Test plan, coverage planning, and integration into workflow | **BO** | **BO, AEB, ABK, IO** | EM | All |
@@ -68,8 +69,8 @@
 - Covers models, CRUD, comments, offers, notifications, image upload, and mobile/web flows.
 
 ### Offline Information Team
-- **Primary ownership:** AHC, ACC
-- AHC mainly handled offline map / gathering point features.
+- **Primary ownership:** AHC, ACC, BO
+- AHC and BO mainly handled offline map / gathering point features.
 - ACC mainly handled first aid / emergency numbers / offline info content.
 - EM additionally contributed to the web emergency information page.
 

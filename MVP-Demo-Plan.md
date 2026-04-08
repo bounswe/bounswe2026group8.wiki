@@ -17,7 +17,7 @@ Our demo simulates a real-life emergency situation where users interact with bot
 
 ## 2. Roles
 
-- **Medical Expert:** Ahmet Cem  
+- **Medical Expert:** Cem  
 - **Learner:** Barış  
 - **Injured User:** Asya  
 - **Help Requester:** İrem  

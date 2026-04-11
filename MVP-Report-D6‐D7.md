@@ -305,8 +305,7 @@ From an evaluation perspective, the process was successful for delivering a cohe
 ### Tests
 - Contributed to shaping and running the milestone test plan coverage effort ([#204](https://github.com/bounswe/bounswe2026group8/issues/204)).
 
-### Additional Information
-[Other technical or non-technical contributions]
+
 
 ---
 

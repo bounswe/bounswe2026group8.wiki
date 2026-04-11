@@ -36,9 +36,9 @@
 
 ### D6.4.2 Test Execution Reports
 
-- **Backend API:** [Link to HTML Report] | [Link to XML]  
-- **Web App:** [Link to HTML Report] | [Link to XML]  
-- **Mobile App:** [Link to HTML Report] | [Link to XML]  
+- **Backend API:** [[Link to HTML Report]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/job/70908363184) | [[Link to XML]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/artifacts/6385824475)  
+- **Web App:** [[Link to HTML Report]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/job/70908318932) | [[Link to XML]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/artifacts/6385820069)  
+- **Mobile App:** [[Link to HTML Report]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/job/70908388553) | [[Link to XML]](https://github.com/bounswe/bounswe2026group8/actions/runs/24283234257/artifacts/6385827047)  
 
 ---
 

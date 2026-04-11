@@ -114,6 +114,39 @@
 
 ---
 
+## Ahmet Hamza Çakmak - Offline Features ([@Ahmet-Hamza-Cakmak](https://github.com/Ahmet-Hamza-Cakmak) as contributor)
+
+### Responsibilities
+- Responsible for the offline map feature in mobile.
+
+### Main Contributions
+- Contributed to offline map feature. (Implemented by using mapsforge library and static gathering points data which is replaced by osmdruid (instead of full download used caching method) and non-fully functional gathering points API (API that captures whole world does not exist) by [@barisoksuz](https://github.com/barisoksuz))
+
+### Significant Issues (Top 3 per category)
+
+#### Code-Related
+
+- [#87](https://github.com/bounswe/bounswe2026group8/issues/87); Implementing offline map feature and reviewing all offline features with [@AhmetCemCalik](https://github.com/AhmetCemCalik) as a subteam.
+- [#90](https://github.com/bounswe/bounswe2026group8/issues/90); Search for offline map feature is done and was decided to use mapsforge library and implemented in that way. Started to find a general gathering points API that at least covers country level.
+- [#180](https://github.com/bounswe/bounswe2026group8/issues/180); The offline map feature improvement (first version was good enough for MVP demo) If time permits this improvement was going to be done (and done) -> Downloading .map file automatized by using helper static disctionaries.
+
+#### Non-Code-Related
+- [#16](https://github.com/bounswe/bounswe2026group8/issues/16); Refine and restructure the elicitation questions for the first customer meeting of the Neighborhood Emergency Preparedness Hub.
+- [#200](https://github.com/bounswe/bounswe2026group8/issues/200); Reviewed the requirements related to offline features and checked whether we forgot to cover any of them and whether we added but didnt stated in requirements. Then updating the requirements page.
+- [#16](https://github.com/bounswe/bounswe2026group8/issues/16); The scenario that covers the usage of offline features is written to see the requirements explicity. (with [@AhmetCemCalik](https://github.com/AhmetCemCalik))
+
+### Pull Requests
+- [#183](https://github.com/bounswe/bounswe2026group8/pull/183); offline map feature added to mobile.
+- [#210](https://github.com/bounswe/bounswe2026group8/pull/210); offline information features reviewed and merged to develop brach.
+
+### Tests
+--
+
+### Additional Information
+- When a new assignment is given, the group is informed and discussions regarding decisions that need to be made collectively are initiated via WhatsApp. This is done to ensure timely decision-making, avoid time pressure, maintain clear communication within the group, and support a more organized workflow. Also meeting notes of weeks 2, 6 and 8 were taken.
+
+---
+
 ## [Member2 Name] ([Subgroup B])
 
 ### Responsibilities

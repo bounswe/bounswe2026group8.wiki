@@ -506,28 +506,43 @@ From an evaluation perspective, the process was successful for delivering a cohe
 
 ---
 
-## [Member2 Name] ([Subgroup B])
+## İrem Önen (Profile Page Subgroup with @ekinmenken)
 
 ### Responsibilities
-[Responsibilities]
+
+- Define and implement database models:
+  - Profile (linked to user, includes user type)
+  - Expertise (for expert users only)
+  - Resource (for all users)
+- Implement backend logic for:
+  - Viewing user profiles
+  - Adding and listing resources
+  - Adding and listing expertises (restricted to expert users)
+- Enforce role-based constraints (expert vs standard user)
+- Integrate with existing authentication system
+- Design web page and mobile section of the profile page 
 
 ### Main Contributions
-[Main Contributions]
+
+- Implemented backend logic for viewing and editing user profiles
+- Created the database tables that are related to the user, their resources, and expertises
+- Decided on the design of the profile section on the web and on the mobile application
+- Implemented an "Emergency Information" page on the web frontend that displays nearby emergency facilities (hospitals, assembly points, shelters, fire stations, police stations) within a configurable radius of the user's location
 
 ### Significant Issues (Top 3 per category)
 
 #### Code-Related
-- [Issue #ID]&#58; [Brief explanation]  
-- [Issue #ID]&#58; [Brief explanation]  
+- [#96] (https://github.com/bounswe/bounswe2026group8/issues/96); Implement the backend logic for the user profile page
+- [#100](https://github.com/bounswe/bounswe2026group8/issues/100); Profile page frontend implementation
+- [#107] (https://github.com/bounswe/bounswe2026group8/issues/107); Profile page mobile implementation
+- [#211](https://github.com/bounswe/bounswe2026group8/issues/211); Emergency info web page frontend implementation 
 
 #### Non-Code-Related
-- [Issue #ID]&#58; [Brief explanation]  
+- [#88](https://github.com/bounswe/bounswe2026group8/issues/88); Discussed the needs and the content of the profile page
 
-### Pull Requests
-- [PR #ID]&#58; [Description] - [Conflict Resolution if applicable]  
+### Pull Request
 
-### Tests
-- [Description of test] - [Link to test file]  
-
-### Additional Information
-[Other technical or non-technical contributions]
+- [#157](https://github.com/bounswe/bounswe2026group8/pull/157) ; Profile page backend logic, web page implementation 
+- [#174](https://github.com/bounswe/bounswe2026group8/pull/174); Profile page mobile implementation 
+- [#221](https://github.com/bounswe/bounswe2026group8/pull/221); Emergency checklist web page implementation
+- [#214](https://github.com/bounswe/bounswe2026group8/pull/214); Emergency map web page implementation

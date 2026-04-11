@@ -342,10 +342,21 @@ From an evaluation perspective, the process was successful for delivering a cohe
 - [#204](https://github.com/bounswe/bounswe2026group8/issues/204); Test plan coverage review across frontend and mobile, coordinating with other subgroups to close documentation gaps before the MVP.
 
 ### Pull Requests
-- [#137](https://github.com/bounswe/bounswe2026group8/pull/137); Help Requests feature - backend and frontend implementation (umbrella PR).
-- [#150](https://github.com/bounswe/bounswe2026group8/pull/150); Help requests section added to mobile (list, detail, and creation screens).
+- [#137](https://github.com/bounswe/bounswe2026group8/pull/137); Help Requests feature — backend and frontend implementation (umbrella PR).
+- [#150](https://github.com/bounswe/bounswe2026group8/pull/150); Help requests section added to mobile (list, detail, creation screens, and help offers).
+- [#158](https://github.com/bounswe/bounswe2026group8/pull/158); Image upload for help request creation on web.
+- [#165](https://github.com/bounswe/bounswe2026group8/pull/165); Image upload for help request creation on mobile.
+- [#166](https://github.com/bounswe/bounswe2026group8/pull/166); Fix: help requests created on mobile now appear in the hub feed.
 - [#170](https://github.com/bounswe/bounswe2026group8/pull/170); Help request push notifications (backend + mobile FCM integration).
-
+- [#175](https://github.com/bounswe/bounswe2026group8/pull/175); Allow users to delete their own help requests and comments (all three platforms).
+- [#193](https://github.com/bounswe/bounswe2026group8/pull/193); Fix: skip expert_responding transition when expert comments on own request.
+- [#194](https://github.com/bounswe/bounswe2026group8/pull/194); Fix: revert status from expert_responding when last expert comment is deleted.
+- [#195](https://github.com/bounswe/bounswe2026group8/pull/195); CI: APK build workflow.
+- [#209](https://github.com/bounswe/bounswe2026group8/pull/209); Test: test plan coverage.
+- [#217](https://github.com/bounswe/bounswe2026group8/pull/217); Fix: update the APK build workflow.
+- [#222](https://github.com/bounswe/bounswe2026group8/pull/222); Fix: update deploy files.
+- [#224](https://github.com/bounswe/bounswe2026group8/pull/224); Fix: update workflow port address.
+- [#229](https://github.com/bounswe/bounswe2026group8/pull/229); Test: update CI pipeline to get test reports and add mobile tests back.
 ### Tests
 - Help request API test suite (backend) — implemented as part of [#125](https://github.com/bounswe/bounswe2026group8/issues/125), covering CRUD, comment status transitions, and help offer endpoints.
 - Contributed to shaping and running the milestone test plan coverage effort ([#204](https://github.com/bounswe/bounswe2026group8/issues/204)).

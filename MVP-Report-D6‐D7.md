@@ -343,8 +343,6 @@ From an evaluation perspective, the process was successful for delivering a cohe
 - [#137](https://github.com/bounswe/bounswe2026group8/pull/137); Help Requests feature - backend and frontend implementation (umbrella PR).
 - [#150](https://github.com/bounswe/bounswe2026group8/pull/150); Help requests section added to mobile (list, detail, and creation screens).
 - [#170](https://github.com/bounswe/bounswe2026group8/pull/170); Help request push notifications (backend + mobile FCM integration).
-- [#175](https://github.com/bounswe/bounswe2026group8/pull/175); Allow users to delete their own help requests and comments (all three platforms).
-- [#195](https://github.com/bounswe/bounswe2026group8/pull/195); CI workflow that automatically builds the Android APK.
 
 ### Tests
 - Help request API test suite (backend) — implemented as part of [#125](https://github.com/bounswe/bounswe2026group8/issues/125), covering CRUD, comment status transitions, and help offer endpoints.

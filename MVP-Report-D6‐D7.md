@@ -404,7 +404,7 @@ From an evaluation perspective, the process was successful for delivering a cohe
 - [#92](https://github.com/bounswe/bounswe2026group8/issues/92); Implemented functional information pages on mobile. Also implemented the mobile database for storing emergency numbers.
 
 #### Non-Code-Related
-- [#14](https://github.com/bounswe/bounswe2026group8/issues/14); Created the requirements page together with [text](url).
+- [#14](https://github.com/bounswe/bounswe2026group8/issues/14); Created the requirements page together with [@asyabetulkeskin](https://github.com/asyabetulkeskin).
 - [#31](https://github.com/bounswe/bounswe2026group8/issues/31); Created and implemented the skeleton of the Glossary page on project wiki.
 - [#16](https://github.com/bounswe/bounswe2026group8/issues/16); The scenario that covers the usage of offline features is written to see the requirements explicitly. (with [@Ahmet-Hamza-Cakmak](https://github.com/Ahmet-Hamza-Cakmak))
 

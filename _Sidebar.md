@@ -11,7 +11,7 @@
 * [[Ahmet Cem Çalık]]
 </details>
 
-# Weekly Meetings
+## Weekly Meetings
 * [Weekly Meeting 1 (15.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-1)
 * [Weekly Meeting 2 (23.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-2-(23.02.2026))
 * [Weekly Meeting 3 (03.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026))
@@ -21,7 +21,7 @@
 * [Weekly Meeting 7 (30.03.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-7-(30.03.2026))
 * [Weekly Meeting 8 (06.04.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-8-(06.04.2026))
 
-# Lab Reports
+## Lab Reports
 * [[Lab 1 Report (12.02.2026)]]
 * [[Lab 2 Report (19.02.2026)]]
 * [[Lab 3 Report (26.02.2026)]]
@@ -29,6 +29,10 @@
 * [[Lab 5 Report (12.03.2026)]]
 * [[Lab 6 Report (26.03.2026)]]
 * [[Lab 7 Report (02.04.2026)]]
+
+## MVP Reports
+* [MVP Report D1-D5](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report)
+* [MVP Report D6-D7](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report-D6‐D7)
 
 <details>
 <summary>Customer Meetings</summary>

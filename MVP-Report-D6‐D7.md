@@ -374,7 +374,7 @@ From an evaluation perspective, the process was successful for delivering a cohe
 #### Non-Code-Related
 - [#16](https://github.com/bounswe/bounswe2026group8/issues/16); Refine and restructure the elicitation questions for the first customer meeting of the Neighborhood Emergency Preparedness Hub.
 - [#200](https://github.com/bounswe/bounswe2026group8/issues/200); Reviewed the requirements related to offline features and checked whether we forgot to cover any of them and whether we added but didnt stated in requirements. Then updating the requirements page.
-- [#16](https://github.com/bounswe/bounswe2026group8/issues/16); The scenario that covers the usage of offline features is written to see the requirements explicity. (with [@AhmetCemCalik](https://github.com/AhmetCemCalik))
+- [#16](https://github.com/bounswe/bounswe2026group8/issues/16); The scenario that covers the usage of offline features is written to see the requirements explicitly. (with [@AhmetCemCalik](https://github.com/AhmetCemCalik))
 
 ### Pull Requests
 - [#183](https://github.com/bounswe/bounswe2026group8/pull/183); offline map feature added to mobile.
@@ -388,6 +388,38 @@ From an evaluation perspective, the process was successful for delivering a cohe
 
 ---
 
+## Ahmet Cem Çalık - Offline Features ([@AhmetCemCalik](https://github.com/AhmetCemCalik) as contributor)
+
+## Responsibilities
+- Responsible for all offline information system features on mobile, gathering the information to be used on mobile and online information pages. 
+
+## Main Contributions
+- Contributed to offline emergency contact numbers page and emergency checklist page. 
+- Implemented a local database for the mobile app to store emergency contact numbers. 
+- Made research on emergency information to be submitted on mobile and online information pages.
+
+### Significant Issues (Top 3 per category)
+
+#### Code-Related
+- [#87](https://github.com/bounswe/bounswe2026group8/issues/87); Implementing offline map feature and reviewing all offline features with [@Ahmet-Hamza-Cakmak](https://github.com/Ahmet-Hamza-Cakmak) as a subteam.
+- [#92](https://github.com/bounswe/bounswe2026group8/issues/92); Implemented functional information pages on mobile. Also implemented the mobile database for storing emergency numbers.
+
+#### Non-Code-Related
+- [#14](https://github.com/bounswe/bounswe2026group8/issues/14); Created the requirements page together with [text](url).
+- [#31](https://github.com/bounswe/bounswe2026group8/issues/31); Created and implemented the skeleton of the Glossary page on project wiki.
+- [#16](https://github.com/bounswe/bounswe2026group8/issues/16); The scenario that covers the usage of offline features is written to see the requirements explicitly. (with [@Ahmet-Hamza-Cakmak](https://github.com/Ahmet-Hamza-Cakmak))
+
+### Pull Requests
+- [#197](https://github.com/bounswe/bounswe2026group8/pull/197); Implemented the skeleton structure of offline features.
+- [#210](https://github.com/bounswe/bounswe2026group8/pull/210); Solidified the offline features, reimplemented some of the core functionalities to be consistent with the rest of the system.
+
+### Tests
+- Conducted manual testing on offline features on mobile, tested coherency with other mobile features and possible bugs.
+
+### Additional Information:
+- In addition to coding, helped with requirements and scenarios.
+
+---
 ## Asya Betül Keskin - Authentication Subgroup (together with [@metedamar](https://github.com/metedamar))
 
 ### Responsibilities:

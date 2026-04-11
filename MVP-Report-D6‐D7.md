@@ -301,9 +301,23 @@ From an evaluation perspective, the process was successful for delivering a cohe
 
 
 ### Pull Requests
-- [#141](https://github.com/bounswe/bounswe2026group8/pull/141)
-- [#184](https://github.com/bounswe/bounswe2026group8/pull/184) 
-- [#198](https://github.com/bounswe/bounswe2026group8/pull/198)
+- [#141](https://github.com/bounswe/bounswe2026group8/pull/141); Forum feature — backend and web frontend implementation.
+- [#146](https://github.com/bounswe/bounswe2026group8/pull/146); Forum section added to mobile.
+- [#148](https://github.com/bounswe/bounswe2026group8/pull/148); Fix: uploaded web images now shown in mobile.
+- [#151](https://github.com/bounswe/bounswe2026group8/pull/151); Push notification for urgent forum posts.
+- [#153](https://github.com/bounswe/bounswe2026group8/pull/153); Forum post reporting and deletion.
+- [#160](https://github.com/bounswe/bounswe2026group8/pull/160); Fix: hub field normalized per user and hub filtering applied.
+- [#163](https://github.com/bounswe/bounswe2026group8/pull/163); My Posts page added to profile; user labels added to posts.
+- [#169](https://github.com/bounswe/bounswe2026group8/pull/169); Feature: users can view other users' profiles.
+- [#173](https://github.com/bounswe/bounswe2026group8/pull/173); Fix: back navigation after tapping a notification no longer lands on the phone screen.
+- [#184](https://github.com/bounswe/bounswe2026group8/pull/184); Deployment setup.
+- [#185](https://github.com/bounswe/bounswe2026group8/pull/185); Merge develop into main.
+- [#187](https://github.com/bounswe/bounswe2026group8/pull/187); CI: trigger deployment on main branch.
+- [#189](https://github.com/bounswe/bounswe2026group8/pull/189); Fix: use BuildConfig for mobile API base URL and fix endpoint paths.
+- [#191](https://github.com/bounswe/bounswe2026group8/pull/191); Fix: hub selector behavior and auth error handling.
+- [#198](https://github.com/bounswe/bounswe2026group8/pull/198); Offline map optimized with location-based fetching and caching.
+- [#226](https://github.com/bounswe/bounswe2026group8/pull/226); Fix: offline deletion revert.
+- [#227](https://github.com/bounswe/bounswe2026group8/pull/227); Merge develop into main.
 
 ### Tests
 - Contributed to shaping and running the milestone test plan coverage effort ([#204](https://github.com/bounswe/bounswe2026group8/issues/204)).
@@ -472,6 +486,8 @@ From an evaluation perspective, the process was successful for delivering a cohe
 
 - [#99](https://github.com/bounswe/bounswe2026group8/pull/99); Integrated the stabilized login-related frontend and backend changes into the main development flow.
 
+- [#140](https://github.com/bounswe/bounswe2026group8/pull/140); Added mobile landing offline entry point and web password visibility toggle.
+
 ### Testing:
 - Performed manual testing of core authentication scenarios, including login, registration, mobile authentication / entry flow, landing page behavior, and related integration checks, also helped identify and report bugs observed during broader system testing.
 - Addressed build and integration problems encountered during testing and development, such as the invalid `mipmap ic_launcher` reference that caused a build failure.
@@ -505,8 +521,10 @@ From an evaluation perspective, the process was successful for delivering a cohe
 - [#143](https://github.com/bounswe/bounswe2026group8/issues/143); Cowrite MVP Demo plan.
 ### Pull Requests
 - [#168](https://github.com/bounswe/bounswe2026group8/pull/168); Implemented password policy for register endpoint.
+- [#202](https://github.com/bounswe/bounswe2026group8/pull/202); Implement back button for offline information page on mobile.
 - [#206](https://github.com/bounswe/bounswe2026group8/pull/206); Fixed the bug encountered in mobile which gives network errors for deleting comments 
 - [#215](https://github.com/bounswe/bounswe2026group8/pull/215); Fixed the bug encountered in mobile while creating a post for a specific hub.
+- [#220](https://github.com/bounswe/bounswe2026group8/pull/220); Merge develop branch into main.
 ### Tests
 - Performed manual testing for mobile, frontend, and backend for all features. 
 

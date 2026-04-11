@@ -517,7 +517,7 @@ From an evaluation perspective, the process was successful for delivering a cohe
 
 ---
 
-## İrem Önen (Profile Page Subgroup with @ekinmenken)
+## İrem Önen (Profile Page Subgroup with ([@ekinmenken](https://github.com/ekinmenken)))
 
 ### Responsibilities
 
@@ -543,9 +543,9 @@ From an evaluation perspective, the process was successful for delivering a cohe
 ### Significant Issues (Top 3 per category)
 
 #### Code-Related
-- [#96] (https://github.com/bounswe/bounswe2026group8/issues/96); Implement the backend logic for the user profile page
+- [#96](https://github.com/bounswe/bounswe2026group8/issues/96); Implement the backend logic for the user profile page
 - [#100](https://github.com/bounswe/bounswe2026group8/issues/100); Profile page frontend implementation
-- [#107] (https://github.com/bounswe/bounswe2026group8/issues/107); Profile page mobile implementation
+- [#107](https://github.com/bounswe/bounswe2026group8/issues/107); Profile page mobile implementation
 - [#211](https://github.com/bounswe/bounswe2026group8/issues/211); Emergency info web page frontend implementation 
 
 #### Non-Code-Related
@@ -557,3 +557,35 @@ From an evaluation perspective, the process was successful for delivering a cohe
 - [#174](https://github.com/bounswe/bounswe2026group8/pull/174); Profile page mobile implementation 
 - [#221](https://github.com/bounswe/bounswe2026group8/pull/221); Emergency checklist web page implementation
 - [#214](https://github.com/bounswe/bounswe2026group8/pull/214); Emergency map web page implementation
+
+## Ekin Menken - Profile Page Subgroup with [@iremonen](https://github.com/iremonen) ([@ekinmenken](https://github.com/ekinmenken))
+
+### Responsibilities
+- Co-designed and implemented relational database models, including Profile (linked to user), Expertise (for expert roles), and Resource entities.
+- Developed backend logic to handle user profile viewing, resource management, and expertise listing.
+- Implemented role-based access control (RBAC) to enforce constraints between expert and standard user accounts.
+- Collaborated on the architectural design and UI flow for the profile section across both web and mobile platforms.
+- Integrated the profile management services with the existing authentication and security framework.
+
+### Main Contributions
+- Engineered the backend services necessary for retrieving and updating user profile data.
+- Established the database schema and tables governing the relationships between users, their resources, and specialized expertises.
+- Contributed to the final design and layout decisions for the profile section on the web and the Kotlin-based mobile application.
+- Developed the "Emergency Information" web interface, implementing a feature to locate nearby hospitals, shelters, and fire stations within a user-defined radius.
+
+### Significant Issues (Top 3 per category)
+
+#### Code-Related
+- [#96](https://github.com/bounswe/bounswe2026group8/issues/96); Implementation of backend logic for user profile management.
+- [#100](https://github.com/bounswe/bounswe2026group8/issues/100); Frontend development of the profile page for the web application.
+- [#107](https://github.com/bounswe/bounswe2026group8/issues/107); Mobile implementation of the profile page in Kotlin.
+
+#### Non-Code-Related
+- [#88](https://github.com/bounswe/bounswe2026group8/issues/88); Requirement gathering and content discussion for the profile subgroup.
+
+### Pull Requests
+- [#157](https://github.com/bounswe/bounswe2026group8/pull/157)
+- [#174](https://github.com/bounswe/bounswe2026group8/pull/174)
+- [#221](https://github.com/bounswe/bounswe2026group8/pull/221)
+- [#214](https://github.com/bounswe/bounswe2026group8/pull/214)
+

@@ -147,6 +147,54 @@
 
 ---
 
+## Asya Betül Keskin - Authentication Subgroup (together with [@metedamar](https://github.com/metedamar))
+
+### Responsibilities:
+- Contributed to the Login / Registration / Landing Page related work in the subgroup.
+- Worked on the authentication workflow across backend, frontend, and mobile components.
+
+### Main Contributions:
+- Actively contributed to the login / registration and landing page workstream.
+- Took part in building and integrating the authentication flow across backend, frontend, and mobile.
+- Contributed to the migration of the authentication mechanism from DRF token-based authentication to JWT-based authentication.
+- Contributed to adding the initial Android mobile application structure together with the authentication / entry flow.
+- Worked on adding the offline information entry point on the mobile landing page.
+- Contributed to restructuring and improving the requirements wiki and to preparing several documentation pages.
+
+### Significant Issues (Top 3 per category):
+
+#### Code-Related:
+
+- [#118](https://github.com/bounswe/bounswe2026group8/issues/118); Contributed to the Android-side authentication and entry flow implementation.
+
+- [#81](https://github.com/bounswe/bounswe2026group8/pull/81); Contributed to the implementation of the React-based frontend for the initial requirements on the web side.
+
+- [#135](https://github.com/bounswe/bounswe2026group8/issues/135); Contributed to improving the authentication infrastructure by supporting the transition from DRF token-based authentication to JWT.
+
+#### Non-Code-Related:
+
+- [#223](https://github.com/bounswe/bounswe2026group8/issues/223); Contributed to the preparation of the MVP Report page and related milestone deliverables for the project wiki.
+
+- [#39](https://github.com/bounswe/bounswe2026group8/issues/39); Contributed to restructuring the Requirements Wiki Page to improve clarity, organization, and consistency of the documented requirements.
+
+- [#203](https://github.com/bounswe/bounswe2026group8/issues/203); Contributed to reviewing and updating related requirements in the wiki to keep the documentation aligned with the implemented project scope.
+
+### Pull Requests:
+- [#136](https://github.com/bounswe/bounswe2026group8/pull/136); Integrated the JWT-based authentication migration together with the initial Android mobile app structure.  
+
+- [#84](https://github.com/bounswe/bounswe2026group8/pull/184); Integrated login-related frontend and backend development into the authentication branch.  
+
+- [#99](https://github.com/bounswe/bounswe2026group8/pull/99); Integrated the stabilized login-related frontend and backend changes into the main development flow.
+
+### Testing:
+- Performed manual testing of core authentication scenarios, including login, registration, mobile authentication / entry flow, landing page behavior, and related integration checks, also helped identify and report bugs observed during broader system testing.
+- Addressed build and integration problems encountered during testing and development, such as the invalid `mipmap ic_launcher` reference that caused a build failure.
+
+### Additional Information:
+- In addition to code contributions, I also contributed to requirements, roadmap, meeting notes, and MVP report related documentation and organization tasks.
+
+---
+
 ## [Member2 Name] ([Subgroup B])
 
 ### Responsibilities

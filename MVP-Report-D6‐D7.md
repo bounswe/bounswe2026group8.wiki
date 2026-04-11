@@ -182,7 +182,7 @@
 ### Pull Requests:
 - [#136](https://github.com/bounswe/bounswe2026group8/pull/136); Integrated the JWT-based authentication migration together with the initial Android mobile app structure.  
 
-- [#84](https://github.com/bounswe/bounswe2026group8/pull/184); Integrated login-related frontend and backend development into the authentication branch.  
+- [#84](https://github.com/bounswe/bounswe2026group8/pull/84); Integrated login-related frontend and backend development into the authentication branch.  
 
 - [#99](https://github.com/bounswe/bounswe2026group8/pull/99); Integrated the stabilized login-related frontend and backend changes into the main development flow.
 

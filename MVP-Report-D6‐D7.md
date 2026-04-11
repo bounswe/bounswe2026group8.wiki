@@ -71,7 +71,7 @@
 
 # D7. Individual Contributions
 
-## Barış Öksüz - Full Stack ([@barisoksuz](https://github.com/barisoksuz) and [@baris-oksuz](https://github.com/baris-oksuz) as contributor)
+## Barış Öksüz - Forum & Help Requests ([@barisoksuz](https://github.com/barisoksuz) and [@baris-oksuz](https://github.com/baris-oksuz) as contributor)
 
 ### Responsibilities
 - Fully responsible for the forum part and all the features related, both mobile and web.
@@ -111,6 +111,53 @@
 
 ### Additional Information
 [Other technical or non-technical contributions]
+
+---
+
+## Ahmet Erdem Bulut - Forum & Help Requests ([@ahmeterdmbulut](https://github.com/ahmeterdmbulut) as contributor)
+
+### Responsibilities
+- Fully responsible for the Help Requests feature end-to-end across all three platforms (backend, web, mobile), including models, API, UI, image upload, and status-transition logic.
+- Responsible for the Android APK build CI/CD workflow.
+- Responsible for the help-request push notification pipeline on top of the FCM infrastructure set up by [@barisoksuz](https://github.com/barisoksuz).
+- Responsible for the early-phase architectural documentation (use case, sequence, and class diagrams) and several wiki deliverables.
+
+### Main Contributions
+
+- Implemented the Help Requests feature end-to-end across backend, web, and mobile. This includes models, CRUD endpoints, comment/offer logic with automatic status transitions, API tests, and the list/detail/creation screens on both clients.
+- Added image upload support to the help request creation flow on backend, web, and mobile.
+- Built the help request push notification pipeline on top of the FCM infrastructure (backend triggers + mobile integration).
+- Enabled users to delete their own help requests and comments across all three platforms, and fixed several status-transition and hub-visibility bugs around the feature.
+- Set up and stabilized the Android APK build CI/CD workflow, and added frontend and Android unit test jobs to the shared pipeline.
+- Authored the early phase architectural documentation (use case, sequence, and class diagrams), drove the test plan coverage deliverable, and contributed to wiki organization and requirements review
+
+### Significant Issues (Top 3 per category)
+
+#### Code-Related
+- [#131](https://github.com/bounswe/bounswe2026group8/issues/131); Help request detail screen on mobile. (There are many issues related to the help requests feature, this is just one of them.)
+- [#133](https://github.com/bounswe/bounswe2026group8/issues/133); Mobile push notification pipeline for help requests, built on top of the FCM infrastructure and requiring coordination between Android client, backend triggers, and token registration.
+- [#179](https://github.com/bounswe/bounswe2026group8/issues/179); Android APK build CI workflow 
+
+#### Non-Code-Related
+- [#47](https://github.com/bounswe/bounswe2026group8/issues/47); Sequence diagram for forum and post interactions, used as the reference for forum implementation.
+- [#41](https://github.com/bounswe/bounswe2026group8/issues/41); PreLab 4 class diagrams that formed the basis of the app.
+- [#204](https://github.com/bounswe/bounswe2026group8/issues/204); Test plan coverage review across frontend and mobile, coordinating with other subgroups to close documentation gaps before the MVP.
+
+### Pull Requests
+- [#137](https://github.com/bounswe/bounswe2026group8/pull/137); Help Requests feature - backend and frontend implementation (umbrella PR).
+- [#150](https://github.com/bounswe/bounswe2026group8/pull/150); Help requests section added to mobile (list, detail, and creation screens).
+- [#170](https://github.com/bounswe/bounswe2026group8/pull/170); Help request push notifications (backend + mobile FCM integration).
+- [#175](https://github.com/bounswe/bounswe2026group8/pull/175); Allow users to delete their own help requests and comments (all three platforms).
+- [#195](https://github.com/bounswe/bounswe2026group8/pull/195); CI workflow that automatically builds the Android APK.
+
+### Tests
+- Help request API test suite (backend) — implemented as part of [#125](https://github.com/bounswe/bounswe2026group8/issues/125), covering CRUD, comment status transitions, and help offer endpoints.
+- Contributed to shaping and running the milestone test plan coverage effort ([#204](https://github.com/bounswe/bounswe2026group8/issues/204)).
+
+### Additional Information
+- Served as the primary integrator for the help requests feature, coordinating the backend contract with both the web and mobile clients so that the three platforms shipped in lockstep for the MVP demo.
+- Contributed early project scaffolding work: issue template ([#1](https://github.com/bounswe/bounswe2026group8/issues/1)), additional issue labels ([#15](https://github.com/bounswe/bounswe2026group8/issues/15)), and weekly meeting notes for Meeting-5.
+
 
 ---
 

@@ -9,7 +9,7 @@ Below are the specific standards we have integrated into our system architecture
 
 **Why we chose it?** During a natural disaster, individuals with disabilities are often the most vulnerable. It is a strict requirement that our React frontend is fully navigable via keyboard and screen readers. We must ensure that critical actions—such as creating a "Help Request" or viewing "Urgent Posts"—are accessible to everyone.
 
-**How we plan to integrate it into your system?** * **Semantic HTML & ARIA:** We will use native HTML5 structural tags and enforce the use of `aria-live="assertive"` on our Urgent Post feeds so that screen readers instantly announce new critical alerts (e.g., flash flood warnings).
+**How we plan to integrate it into our system?**  **Semantic HTML & ARIA:** We will use native HTML5 structural tags and enforce the use of `aria-live="assertive"` on our Urgent Post feeds so that screen readers instantly announce new critical alerts (e.g., flash flood warnings).
 * **Color Contrast:** The status tags (`🔴 Critical`, `🟠 Warning`) will be audited to ensure they meet the 4.5:1 contrast ratio required by WCAG Level AA, ensuring readability during power outages or low-light situations.
 
 ---
@@ -19,7 +19,7 @@ Below are the specific standards we have integrated into our system architecture
 
 **Why we chose it?** We want our public "Urgent Posts" (e.g., Izmir heatwaves, Hisarüstü water outages) to be easily parsed by search engines. `SpecialAnnouncement` is the industry standard for broadcasting time-sensitive, local emergency alerts to platforms like Google Search and Google Maps.
 
-**How we plan to integrate it into your system?** When a user publishes a public Urgent Post, our React frontend will inject a JSON-LD script block into the page `<head>`. It will map our database fields to the Schema.org properties:
+**How we plan to integrate it into our system?** When a user publishes a public Urgent Post, our React frontend will inject a JSON-LD script block into the page `<head>`. It will map our database fields to the Schema.org properties:
 * `name`: The post title.
 * `text`: The details of the hazard.
 * `datePosted`: The timestamp of the alert.
@@ -32,7 +32,7 @@ Below are the specific standards we have integrated into our system architecture
 
 **Why we chose it?** Our application features a dual-user system (`STANDARD` and `EXPERT`). For our verified Expert users (e.g., doctors, structural engineers), using a standardized schema ensures their professional credentials and locations are formatted in a universally understood way.
 
-**How we plan to integrate it into your system?** We will map our Spring Boot `User` and `Expertise` entity attributes to the `Person` schema using JSON-LD. Specifically, we will utilize:
+**How we plan to integrate it into our system?** We will map our `User` and `Expertise` entity attributes to the `Person` schema using JSON-LD. Specifically, we will utilize:
 * `knowsAbout`: Mapped to our user's `expertiseFields` (e.g., "First Aid", "Search & Rescue").
 * `address`: Mapped to our `neighborhood` field to indicate where the expert is located.
 
@@ -43,6 +43,6 @@ Below are the specific standards we have integrated into our system architecture
 
 **Why we chose it?** CAP is the international standard format for emergency alerting and public warning. While our internal database uses custom entities for posts, we need the ability to eventually export our neighborhood's "Urgent Posts" to external municipal systems or ingest official government weather warnings into our app.
 
-**How we plan to integrate it into your system?** We will implement an API endpoint in our Spring Boot backend (e.g., `/api/alerts/cap`) that serializes our urgent Help Requests into the standard CAP XML/JSON format. We will map our specific attributes to CAP elements:
+**How we plan to integrate it into our system?** We will implement an API endpoint in our backend (e.g., `/api/alerts/cap`) that serializes our urgent Help Requests into the standard CAP XML/JSON format. We will map our specific attributes to CAP elements:
 * `Status`: Mapped from our `availabilityStatus`.
 * `Urgency`, `Severity`, and `Certainty`: Mapped from our `🔴 Critical` and `🟠 Warning` tags.

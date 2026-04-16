@@ -5,7 +5,7 @@ Below are the specific standards we have integrated into our system architecture
 ---
 
 ## 1. W3C Web Content Accessibility Guidelines (WCAG)
-**Which standard you selected?** W3C WCAG 2.1 (Level AA compliance) focusing on ARIA (Accessible Rich Internet Applications) attributes.
+**Which standard we selected?** W3C WCAG 2.1 (Level AA compliance) focusing on ARIA (Accessible Rich Internet Applications) attributes.
 
 **Why we chose it?** During a natural disaster, individuals with disabilities are often the most vulnerable. It is a strict requirement that our React frontend is fully navigable via keyboard and screen readers. We must ensure that critical actions—such as creating a "Help Request" or viewing "Urgent Posts"—are accessible to everyone.
 

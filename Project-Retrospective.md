@@ -46,6 +46,9 @@ The `local.properties` / `BASE_URL` fallback issue — where debug builds silent
 **Push notifications only partially implemented**
 The MVP Report D6-D7 marks push notification infrastructure as partially completed. The Firebase / FCM integration exists but full delivery across all relevant flows was not achieved by the milestone.
 
+**Weak coordination in offline implementation**
+File structures on mobile app were not agreed upon among the mobile implementers, causing refactoring and compatibility issues in mobile features.
+
 ---
 
 ## What We Can Improve

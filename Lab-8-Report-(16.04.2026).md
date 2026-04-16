@@ -44,8 +44,7 @@
 
 
 ### Barış Öksüz
-- Created the lab report [#144](https://github.com/bounswe/bounswe2026group8/issues/144)
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Opened issues [#233](https://github.com/bounswe/bounswe2026group8/issues/233), [#234](https://github.com/bounswe/bounswe2026group8/issues/234), [#235](https://github.com/bounswe/bounswe2026group8/issues/235), [#236](https://github.com/bounswe/bounswe2026group8/issues/236), [#238](https://github.com/bounswe/bounswe2026group8/issues/238), [#240](https://github.com/bounswe/bounswe2026group8/issues/240), [#241](https://github.com/bounswe/bounswe2026group8/issues/241), [#242](https://github.com/bounswe/bounswe2026group8/issues/242), [#243](https://github.com/bounswe/bounswe2026group8/issues/243), [#245](https://github.com/bounswe/bounswe2026group8/issues/245), [#246](https://github.com/bounswe/bounswe2026group8/issues/246), [#247](https://github.com/bounswe/bounswe2026group8/issues/247), [#248](https://github.com/bounswe/bounswe2026group8/issues/248) for everyone and assigned them each member
 
 
 ### İrem Önen

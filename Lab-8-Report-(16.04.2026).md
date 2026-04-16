@@ -15,10 +15,13 @@
 
 
 ### Ahmet Hamza Çakmak
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective)
 
 ### Ahmet Cem Çalık
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective).
+- Co-opened claimed the task and in issue [#235](https://github.com/bounswe/bounswe2026group8/issues/235) along with @asyabetulkeskin.
+- Co-opened claimed the task and in issue [#233](https://github.com/bounswe/bounswe2026group8/issues/233).
+- Opened issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237).
 
 ### Mete Damar
 - Opened issues [#143](https://github.com/bounswe/bounswe2026group8/issues/143)

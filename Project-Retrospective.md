@@ -62,6 +62,9 @@ Branches should be opened, reviewed, and merged within a few days. Large feature
 **Balance feature work with test coverage**
 Tests should be written alongside features, not deferred as separate cleanup tasks. The open test issues at the end of the milestone indicate that testing was deprioritised under time pressure, which compounds risk during the final stretch.
 
+**Live the scenario, don't just present the app**
+During the MVP demo, the team focused on walking through the application's features and screens. However, the expectation was to embody the scenario, acting as the defined personas experiencing a real emergency, with the app as a natural part of that story. For the final demo, the team should fully commit to the narrative: introduce the characters, set the scene, and let the features emerge through the story rather than explaining them from the outside.
+
 
 ---
 

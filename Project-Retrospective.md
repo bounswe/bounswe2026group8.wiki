@@ -24,6 +24,9 @@ This was one of the technically hardest features in the project, caching map til
 **Effective parallel development**
 The team operated in specialised subgroups (Authentication, Forum & Help Requests, Profile & Web Info, Offline Features, DevOps) as outlined in the MVP Report D6-D7. This structure allowed parallel development across platforms without members constantly blocking each other.
 
+**Good separation of dependencies of requirement tasks**
+Within subgroups, separation of tasks were handled cleverly to ensure independent development between subgroups was possible.
+
 ---
 
 ## What Held Us Back
@@ -41,7 +44,7 @@ Several reverts and conflict-fix commits in the history indicate that some branc
 The Firebase / FCM integration exists but full delivery across all relevant flows was not achieved by the milestone. Current version only sends notifications to experts, but in some cases standard users should also get notifications. These cases have to be determined with discussion.
 
 **Weak coordination in offline implementation**
-File structures on mobile app were not agreed upon among the mobile implementers, causing refactoring and compatibility issues in mobile features.
+File structures on mobile app were not agreed upon among the mobile implementers, causing refactoring and compatibility issues (which were eventually fixed without any problems) in mobile features.
 
 ---
 

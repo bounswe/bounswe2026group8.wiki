@@ -12,7 +12,7 @@
 
 ### Ahmet Erdem Bulut
 - Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective). [#239](https://github.com/bounswe/bounswe2026group8/issues/239)
-- Co-opened and claimed issues [#242]((https://github.com/bounswe/bounswe2026group8/issues/242), [#243]((https://github.com/bounswe/bounswe2026group8/issues/243), [#245]((https://github.com/bounswe/bounswe2026group8/issues/245)  
+- Co-opened and claimed issues [#242](https://github.com/bounswe/bounswe2026group8/issues/242), [#243]((https://github.com/bounswe/bounswe2026group8/issues/243), [#245]((https://github.com/bounswe/bounswe2026group8/issues/245)  
 - Reviewed the ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards) [#244](https://github.com/bounswe/bounswe2026group8/issues/244)
 
 

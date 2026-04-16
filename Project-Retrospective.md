@@ -16,7 +16,7 @@ The system runs on EC2 with HTTPS, Nginx, Docker Compose, and automatic deploys.
 Delivering a working Django backend, React web frontend, and Android app in parallel within a single semester was ambitious. As detailed in the MVP Report D6-D7, all three were functional and demonstrated at the milestone with full end-to-end user flows.
 
 **Backend test coverage**
-Backend tests were written covering the forum, help requests, and accounts modules. The MVP Report D6-D7 documents five significant bugs caught and fixed during testings before the demo which is an evidence that the testing culture caught real problems.
+Backend tests were written covering the forum, help requests, and accounts modules. Many bugs caught and fixed during testings before the demo which is an evidence that the testing culture caught real problems.
 
 **Offline map feature**
 This was one of the technically hardest features in the project, caching map tiles and gathering points for use without connectivity. It was delivered and demonstrated at the MVP despite its complexity.

@@ -67,18 +67,17 @@ Tests should be written alongside features, not deferred as separate cleanup tas
 
 ## Final Decisions
 
-The following decisions were made as a team based on the MVP milestone feedback and the remaining time before the final milestone.
+The following decisions were made as a team based and we will be working on them in the remaining time before the final milestone.
 
 **In scope for the final milestone:**
-- Email verification and password reset will be completed — these are baseline requirements that were deprioritised during the MVP phase.
-- Admin role with user moderation and reporting functionality will be implemented, as originally planned for Milestone 2.
-- Language preference will be standardised to ISO 639-1 codes as a concrete first step toward multi-language support.
+- Email verification and password reset will be completed
+- Admin role with user moderation and reporting functionality will be implemented
+- Multi-language support will be added.
 - Application logo will be delivered for both web and mobile.
-- Push notification delivery will be completed across all remaining flows, building on the partial infrastructure already in place per the MVP Report D6-D7.
-
-**Moved out of scope:**
-- **Offline device-to-device communication** (Bluetooth / WiFi Direct mesh) is removed from the final milestone scope. The implementation cost exceeds the remaining time. This will be documented as future work in the final report.
-- **Audio-to-text conversion** is similarly deferred. A note on accessibility intent will be included in the report instead.
+- Push notification delivery will be completed across all remaining flows, building on the partial infrastructure already in place.
+- Direct message system between help requester and helper will be implemented.
+- Hubs will be defined in more detail. 
+- Help request notifications will be matched to necessary expert classes. Necessary expert classes will be discussed and defined as a team.
 
 **Process commitments going forward:**
 - No branch should stay open for more than one week without a review.

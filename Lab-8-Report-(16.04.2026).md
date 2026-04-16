@@ -28,7 +28,10 @@
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 ### Asya Betül Keskin
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective).
+- Co-opened and claimed the task and in issue [#235](https://github.com/bounswe/bounswe2026group8/issues/235) along with [@AhmetCemCalik](https://github.com/ahmetcemcalik).
+- Co-opened and claimed the task and in issue [#234](https://github.com/bounswe/bounswe2026group8/issues/234).
+- Created Lab 8 Report Template
 
 ### Ekin Menken
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)

@@ -19,7 +19,7 @@
 
 ### Ahmet Cem Çalık
 - Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective).
-- Co-opened claimed the task and in issue [#235](https://github.com/bounswe/bounswe2026group8/issues/235) along with @asyabetulkeskin.
+- Co-opened claimed the task and in issue [#235](https://github.com/bounswe/bounswe2026group8/issues/235) along with [@asyabetulkeskin](https://github.com/asyabetulkeskin).
 - Co-opened claimed the task and in issue [#233](https://github.com/bounswe/bounswe2026group8/issues/233).
 - Opened issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237).
 

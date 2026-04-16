@@ -4,7 +4,7 @@
 ---
 
 ## Project Retrospective
-- Link to Project Retrospective : 
+- Link to Project Retrospective : [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective)
 
 ---
 

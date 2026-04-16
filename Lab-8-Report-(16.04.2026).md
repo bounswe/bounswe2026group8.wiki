@@ -1,5 +1,5 @@
 ## Use of Standards
-- Link to Use of Standards :
+- Link to Use of Standards : [Use of Standards](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards)
 
 ---
 
@@ -36,6 +36,8 @@
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
 
 
-
 ### İrem Önen
 - Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Discussed which parts of the project requires integration of the standards
+- Determined the standards we are going to use in the project
+- Cowrote the wiki page that documents ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards)

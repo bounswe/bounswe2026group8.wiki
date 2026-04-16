@@ -37,8 +37,8 @@
 - Created Lab 8 Report Template
 
 ### Ekin Menken
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
-- Cowrote the wiki page ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards)
+- Reviewed the [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective).
+- Cowrote the wiki page ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards).
 
 
 

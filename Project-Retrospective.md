@@ -54,16 +54,14 @@ File structures on mobile app were not agreed upon among the mobile implementers
 At least one mid-semester check-in would have allowed us to validate whether what we were building matched what the customer actually needed. Any scope change or ambiguity going forward should be resolved with the customer directly, not assumed internally.
 
 **Define done before starting**
-Several features were merged in a partially working state and required follow-up fixes. The five bugs documented in the MVP Report D6-D7 (missing `hub_id`, incorrect expert status on self-comments, mobile deletion errors, hub-specific posting failure, broken blood type selection) could have been caught earlier with a clearer definition of done that includes a working UI check before merge.
+Several features were merged in a partially working state and required follow-up fixes. The bugs documented in the MVP Report D6-D7 could have been caught earlier with a clearer definition of done that includes a working UI check before merge.
 
 **Keep branches short-lived**
 Branches should be opened, reviewed, and merged within a few days. Large features should be split into independently mergeable pieces from the start. This reduces the cost of integration and prevents the revert patterns visible in the git history.
 
-**Distribute knowledge across the team**
-Environment setup, deployment steps, and architectural decisions should be written down as they are made. The team should not be blocked when one person is unavailable.
-
 **Balance feature work with test coverage**
-Tests should be written alongside features, not deferred as separate cleanup tasks. The open test issues at the end of the semester indicate that testing was deprioritised under time pressure, which compounds risk during the final stretch.
+Tests should be written alongside features, not deferred as separate cleanup tasks. The open test issues at the end of the milestone indicate that testing was deprioritised under time pressure, which compounds risk during the final stretch.
+
 
 ---
 

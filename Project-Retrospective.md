@@ -29,22 +29,16 @@ The team operated in specialised subgroups (Authentication, Forum & Help Request
 ## What Held Us Back
 
 **Only one customer meeting**
-A single customer meeting took place in February. For the rest of the semester, development continued without external validation. The MVP Report D6-D7 itself notes that "requirement-to-implementation traceability" was identified as needing improvement — a direct consequence of requirements not being re-validated with the customer as the project evolved.
+A single customer meeting took place at the beginning of the project. For the rest of the process, development continued without external validation. The MVP Report D6-D7 itself notes that "requirement-to-implementation traceability" was identified as needing improvement — a direct consequence of requirements not being re-validated with the customers as the project evolved.
 
 **Core auth features left incomplete**
-Email verification and password reset — baseline features in any production system — remained as draft issues going into the final milestone. They were deprioritised in favour of more visible features, but as the MVP Report D6-D7 shows under its "Not Completed" section, some planned scope was left unaddressed.
+Email verification and password reset, which are baseline features in any production system, remained as draft issues going into the final milestone. They were deprioritised in favor of more visible features.
 
 **Branch integration left too late**
-Several reverts and conflict-fix commits in the history indicate that long-lived branches were merged without sufficient coordination. Integration problems that could have been caught early accumulated and surfaced at the last moment before the demo.
-
-**Uneven test coverage across modules**
-Despite strong overall test numbers, the profile module still has open issues for both unit and integration testing. Coverage was not distributed evenly across the codebase — a pattern the MVP Report D6-D7 acknowledges when noting that "some advanced requirements remain partially addressed."
-
-**Build configuration not shared across the team**
-The `local.properties` / `BASE_URL` fallback issue — where debug builds silently connected to the production server — revealed that environment setup knowledge was not shared across the team. This is a concrete example of the documentation gap identified in the MVP Report D6-D7.
+Several reverts and conflict-fix commits in the history indicate that some branches were merged without sufficient coordination. Integration problems that could have been caught early accumulated and surfaced at the last moment before the demo.
 
 **Push notifications only partially implemented**
-The MVP Report D6-D7 marks push notification infrastructure as partially completed. The Firebase / FCM integration exists but full delivery across all relevant flows was not achieved by the milestone.
+The Firebase / FCM integration exists but full delivery across all relevant flows was not achieved by the milestone. Current version only sends notifications to experts, but in some cases standard users should also get notifications. These cases have to be determined with discussion.
 
 **Weak coordination in offline implementation**
 File structures on mobile app were not agreed upon among the mobile implementers, causing refactoring and compatibility issues in mobile features.

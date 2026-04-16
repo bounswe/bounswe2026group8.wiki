@@ -51,3 +51,4 @@
 - Discussed which parts of the project requires integration of the standards
 - Determined the standards we are going to use in the project
 - Cowrote the wiki page that documents ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards)
+- Reviewed and commented about [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective)

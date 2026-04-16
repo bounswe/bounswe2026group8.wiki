@@ -11,7 +11,10 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
-- Planned the data demo and the presentation with all my teammates [#143](https://github.com/bounswe/bounswe2026group8/issues/143)
+- Cowrote [Project Retrospective](https://github.com/bounswe/bounswe2026group8/wiki/Project-Retrospective). [#239](https://github.com/bounswe/bounswe2026group8/issues/239)
+- Co-opened and claimed issues [#242]((https://github.com/bounswe/bounswe2026group8/issues/242), [#243]((https://github.com/bounswe/bounswe2026group8/issues/243), [#245]((https://github.com/bounswe/bounswe2026group8/issues/245)  
+- Reviewed the ['Use of Standards'](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards) [#244](https://github.com/bounswe/bounswe2026group8/issues/244)
+
 
 
 ### Ahmet Hamza Çakmak

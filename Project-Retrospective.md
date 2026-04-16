@@ -1,1 +1,1 @@
-.
+This page reflects on the team's work from the start of the semester through the MVP Milestone. This page focuses on what worked, what slowed us down, what we would do differently, and the decisions we decided on for the final milestone.

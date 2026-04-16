@@ -46,7 +46,7 @@ To discuss goals and sharing of responsibilities on the project.
 
 ## Action Items
 
-* @ahmeterdembulut will make the improvements on help request system.
-* @iremonen and @ekinmenken will implement the necessary admin features to monitor forum posts.
-* @AhmetCemCalik and @asyabetulkeskin will add the language feature to display the website on other languages. Languages to be displayed will be decided.
+* [@ahmeterdmbulut](https://github.com/ahmeterdmbulut) will make the improvements on help request system.
+* [@iremonen](https://github.com/iremonen) and [@ekinmenken](https://github.com/ekinmenken) will implement the necessary admin features to monitor forum posts.
+* [@AhmetCemCalik](https://github.com/AhmetCemCalik) and [@asyabetulkeskin](https://github.com/asyabetulkeskin) will add the language feature to display the website on other languages. Languages to be displayed will be decided.
 

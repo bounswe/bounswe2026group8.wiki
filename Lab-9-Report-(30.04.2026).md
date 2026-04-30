@@ -21,6 +21,7 @@
 ## Individual Contributions
 
 ### Ahmet Erdem Bulut
+- Wrote the Acceptance Test [TC-AUTH-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-forum-001--create-a-forum-post), [#273](https://github.com/bounswe/bounswe2026group8/issues/273).
 
 ### Ahmet Hamza Çakmak
 - Wrote the Acceptance Test [TC-HELP-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests), [#270](https://github.com/bounswe/bounswe2026group8/issues/270).

@@ -12,3 +12,20 @@ Write your data strategy
 Write your acceptance tests
 
 ## Individual Contributions
+
+### Ahmet Erdem Bulut
+
+### Ahmet Hamza Çakmak
+
+### Ahmet Cem Çalık
+- Created Lab 9 Report [#266](https://github.com/bounswe/bounswe2026group8/issues/266)
+
+### Mete Damar
+
+### Asya Betül Keskin
+
+### Ekin Menken
+
+### Barış Öksüz
+
+### İrem Önen

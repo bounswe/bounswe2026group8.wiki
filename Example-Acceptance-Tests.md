@@ -198,7 +198,7 @@
 | **Pre-condition** | A forum post exists (from TC-FORUM-001). User logged in as `expert1@example.com` (different from post author). |
 | **Dependencies** | TC-FORUM-001 |
 | **Automated** | No |
-| **Requirement** | R8 |
+| **Requirement** | 1.1.3.2 |
 
 **Test Steps**:
 

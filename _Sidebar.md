@@ -43,6 +43,8 @@
 
 - [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-1)
 - [Customer Meeting 2 (17.04.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-2-(17.04.2026))
+- [Customer Meeting 3 (30.04.2026)](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-3-(30.04.2026))
+
 </details>
 
 <details>

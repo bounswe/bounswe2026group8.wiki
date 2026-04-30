@@ -22,7 +22,8 @@
 
 ### Ahmet Erdem Bulut
 - Wrote the Acceptance Test [TC-FORUM-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-forum-001--create-a-forum-post), [#273](https://github.com/bounswe/bounswe2026group8/issues/273).
-- Prepared the [Acceptance Testing Strategy](https://github.com/bounswe/bounswe2026group8/wiki/Acceptance-Testing-Strategy)
+- Prepared the [Acceptance Testing Strategy](https://github.com/bounswe/bounswe2026group8/wiki/Acceptance-Testing-Strategy), [#269](https://github.com/bounswe/bounswe2026group8/issues/269).
+- Reviewed the wiki page that contains our Data Strategy in the issue [#274](https://github.com/bounswe/bounswe2026group8/issues/274)
 
 ### Ahmet Hamza Çakmak
 - Wrote the Acceptance Test [TC-HELP-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests), [#270](https://github.com/bounswe/bounswe2026group8/issues/270).

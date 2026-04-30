@@ -3,95 +3,99 @@
 ## 1. Current Status vs Requirements
 
 ### Fully / Largely Implemented
-
--   Forum basics (posting, reading, commenting, voting)
--   User profiles and preferences
--   Language support
--   Offline-related features (offline posting, offline message
-    inventory)
--   Speech recognition for posting (extra feature)
+- Forum section
+- User profile page
+- User profile viewing (own and others)
+- Offline information
+- Offline access to the map and close gathering points
+- Help request section
+- Log in page, authentication 
 
 ### Partially Implemented / Modified
+- **1.1.3.4 Forum filtering** → Not implemented yet (planned)
+- **1.1.3.5 Forum search** → Will not be implemented, 
+- **1.1.6.1 Messaging system** → Will not be implemented  
+  *(Alternative approach: users will share personal contact information such as phone numbers when needed)*
 
--   1.1.3.4 Forum filtering → Planned
--   1.1.3.5 Forum search → Not necessary
--   1.1.6.1 Messaging → Will not be implemented
+---
 
-### Additional Features
+## 2. Planned Features for Final Delivery
 
--   Offline posting without login
--   Offline message synchronization
--   Voice-based posting
+The following features are **not fully implemented yet** but are planned for final delivery:
 
-------------------------------------------------------------------------
+- Forum filtering (1.1.3.4)
+- Language support (multi-language UI)
+- Settings & profile preferences
+- Offline messaging
+- Speech recognition for posting (voice input in text fields)
+- Onboarding screen (before or after login, TBD)
 
-## 2. Requirements for Final Delivery
+---
 
-### Will Be Covered
+## 3. Requirements That Will NOT Be Covered
 
--   Forum filtering (1.1.3.4)
--   Core help request system (1.1.4.x)
--   Authentication system (1.1.2.x)
--   Profile preferences (1.1.5.x)
--   Offline functionality and synchronization
+- **1.1.3.5 Forum search**
+- **1.1.6.1 Direct messaging system**
 
-### Will NOT Be Covered
+### Justification
+- Forum search is considered non-critical given the presence of categorization and planned filtering.
+- Direct messaging introduces significant complexity and is not essential for core functionality. Communication will instead be handled via shared contact details when necessary.
 
--   Forum search (1.1.3.5)
--   Messaging system (1.1.6.1)
+---
 
-------------------------------------------------------------------------
+## 4. Plan to Address Missing Requirements and planned features
 
-## 3. Plan for Missing Requirements
+### Forum Filtering (1.1.3.4)
+- Implement filtering options (All / Experts / Standard Users)
+- Apply role-based filtering on backend
+- Integrate into forum UI
 
-### Forum Filtering
+### Settings & Preferences 
+- Develop settings module from scratch
+- Include:
+  - Privacy controls (visibility of personal info)
+  - Language preferences
+  - Basic profile configuration
 
--   Add filter (All / Experts / Users)
--   Backend role-based filtering
+### Offline Functionality
+- Implement offline messaging
+- Post all the offline posts a user has in his/her inventory when he/she becomes online
 
-### Help Request System
+### Speech Recognition
+- Integrate voice input into posting interfaces
 
--   Ensure status transitions
--   Enable filtering and commenting
+### Onboarding
+- Create onboarding flow to introduce app features
+- Decide placement (pre-login or post-login)
 
-### Offline System
+---
 
--   Implement synchronization logic
--   Handle conflicts (timestamps or last-write-wins)
-
-### Stability Improvements
-
--   Improve performance
--   Ensure data persistence
--   Fix bugs
-
-------------------------------------------------------------------------
-
-## 4. Prioritization
+## 5. Prioritization Strategy
 
 ### High Priority
-
--   Forum filtering
--   Help request system
--   Authentication
--   Offline sync
+- Settings and preferences system
+- Offline messaging 
 
 ### Medium Priority
-
--   UI improvements
--   Profile enhancements
+- Settings and preferences system
+- Language support
+- Onboarding experience
+- Speech recognition for posting
 
 ### Low Priority
+- Forum filtering
 
--   Search
--   Messaging
+---
 
-------------------------------------------------------------------------
+## 6. Final Reflection
 
-## 5. Final Reflection
+The project currently has a solid foundation with core forum functionality in place. However, several important features—including offline support, and user settings—are still in the development phase.
 
-The project is in a strong state with core features implemented.
-Additional offline and voice features enhance usability.
+For the final delivery, the focus will be on:
+- Completing the planned but unimplemented features
+- Ensuring system stability and usability
+- Prioritizing essential functionality over expanding scope
 
-The final phase will focus on: - Completing essential requirements -
-Stabilizing the system - Prioritizing usability over adding new features
+Decisions to exclude certain requirements (such as search and direct messaging) were made to reduce complexity and ensure a more reliable and maintainable system.
+
+Overall, the team aims to deliver a **focused, functional, and stable product** that satisfies the most critical user needs.

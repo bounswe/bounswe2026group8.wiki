@@ -28,11 +28,15 @@
 - Created Lab 9 Report [#266](https://github.com/bounswe/bounswe2026group8/issues/266)
 
 ### Mete Damar
+- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
 
 ### Asya Betül Keskin
 
 ### Ekin Menken
+- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
 
 ### Barış Öksüz
+- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
 
 ### İrem Önen
+- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)

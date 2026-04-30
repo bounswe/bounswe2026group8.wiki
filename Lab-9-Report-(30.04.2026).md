@@ -23,6 +23,9 @@
 ### Ahmet Erdem Bulut
 
 ### Ahmet Hamza Çakmak
+- Wrote the Acceptance Test [TC-HELP-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests), [#270](https://github.com/bounswe/bounswe2026group8/issues/270).
+- Reviewed issue [#268](https://github.com/bounswe/bounswe2026group8/issues/268)
+- Reviewed issue [#271](https://github.com/bounswe/bounswe2026group8/issues/271)
 
 ### Ahmet Cem Çalık
 - Created Lab 9 Report [#266](https://github.com/bounswe/bounswe2026group8/issues/266)

@@ -41,6 +41,7 @@
 
 ### Ekin Menken
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
+- Wrote test TC-HELP-003 in [Example Acceptance Tests](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests)
 
 ### Barış Öksüz
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
@@ -49,3 +50,4 @@
 
 ### İrem Önen
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
+- Wrote test TC-MOBILE-001 in [Example Acceptance Tests](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests)

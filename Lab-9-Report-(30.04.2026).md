@@ -35,7 +35,9 @@
 - Reviewed issue [#270](https://github.com/bounswe/bounswe2026group8/issues/270)
 
 ### Mete Damar
-- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
+- Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review), [#267](https://github.com/bounswe/bounswe2026group8/issues/267)
+- Wrote test TC-FORUM-002 in [Example Acceptance Tests](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests), [#272](https://github.com/bounswe/bounswe2026group8/issues/272)
+- Opened the issue [#272](https://github.com/bounswe/bounswe2026group8/issues/272)
 
 ### Asya Betül Keskin
 - Wrote the Acceptance Test [TC-AUTH-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-001--user-registration-as-expert), [#271](https://github.com/bounswe/bounswe2026group8/issues/271).

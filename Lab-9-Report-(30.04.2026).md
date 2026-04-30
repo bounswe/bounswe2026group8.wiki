@@ -1,20 +1,20 @@
 ## Requirements Review
-Write your requirements review.
+- Link to Requirements Review: [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
 
 ---
 
 ## Acceptance Testing Strategy
-Write your acceptance testing strategy
+- Link to Acceptance Testing Strategy: [Acceptance Testing Strategy](https://github.com/bounswe/bounswe2026group8/wiki/Acceptance-Testing-Strategy)
 
 ---
 
 ## Data Strategy
-Write your data strategy
+- Link to Data Strategy: [Data Strategy](url)
 
 ---
 
 ## Example Acceptance Tests
-Write your acceptance tests
+- Link to Acceptance Tests: [Acceptance Tests](url)
 
 ---
 

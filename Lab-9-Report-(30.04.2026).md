@@ -44,7 +44,7 @@
 ### Asya Betül Keskin
 - Wrote the Acceptance Test [TC-AUTH-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-001--user-registration-as-expert), [#271](https://github.com/bounswe/bounswe2026group8/issues/271).
 - Prepared the [Data Strategy](https://github.com/bounswe/bounswe2026group8/wiki/Data-Strategy)
-- Reviewed the issue [#267](https://github.com/bounswe/bounswe2026group8/issues/267).
+- Reviewed the issues [#267](https://github.com/bounswe/bounswe2026group8/issues/267), [#273](https://github.com/bounswe/bounswe2026group8/issues/273).
 
 ### Ekin Menken
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)

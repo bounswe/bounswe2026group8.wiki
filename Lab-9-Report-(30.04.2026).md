@@ -14,7 +14,7 @@
 ---
 
 ## Example Acceptance Tests
-- Link to Acceptance Tests: [Acceptance Tests](url)
+- Link to Example Acceptance Tests: [Example Acceptance Tests](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests)
 
 ---
 

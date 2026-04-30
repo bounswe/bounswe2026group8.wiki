@@ -37,6 +37,7 @@
 
 ### Barış Öksüz
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
+- Opened and planned the issue [#267](https://github.com/bounswe/bounswe2026group8/issues/267)
 
 ### İrem Önen
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)

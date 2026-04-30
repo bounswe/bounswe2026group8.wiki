@@ -1,7 +1,3 @@
-# Lab 9 Report
-
----
-
 ## Requirements Review
 Write your requirements review.
 

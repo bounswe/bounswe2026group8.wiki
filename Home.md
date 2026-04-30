@@ -66,6 +66,7 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 | [Lab 6 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-6-Report-(26.03.2026)) | 26.03.2026 |
 | [Lab 7 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-7-Report-(02.04.2026)) | 02.04.2026 |
 | [Lab 8 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-8-Report-(16.04.2026)) | 16.04.2026 |
+| [Lab 9 Report](https://github.com/bounswe/bounswe2026group8/wiki/Lab-9-Report-(30.04.2026)) | 30.04.2026 |
 
 ---
 

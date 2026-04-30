@@ -9,7 +9,7 @@
 ---
 
 ## Data Strategy
-- Link to Data Strategy: [Data Strategy](url)
+- Link to Data Strategy: [Data Strategy](https://github.com/bounswe/bounswe2026group8/wiki/Data-Strategy)
 
 ---
 

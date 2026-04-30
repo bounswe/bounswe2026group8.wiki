@@ -77,7 +77,6 @@ The following features are **not fully implemented yet** but are planned for fin
 - Offline messaging 
 
 ### Medium Priority
-- Settings and preferences system
 - Language support
 - Onboarding experience
 - Speech recognition for posting

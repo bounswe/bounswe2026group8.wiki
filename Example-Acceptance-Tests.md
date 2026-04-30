@@ -11,7 +11,7 @@
 | **Name** | Register a new user with Expert role |
 | **Module** | Accounts — Registration |
 | **Priority** | High |
-| **Designed by** | Ahmet Erdem Bulut |
+| **Designed by** | Asya Betül Keskin |
 | **Date** | 2026-04-30 |
 | **Pre-condition** | Application is running. The email `newexpert@example.com` does not already exist in the database. |
 | **Dependencies** | None |
@@ -162,7 +162,7 @@
 | **Name** | User creates a forum post |
 | **Module** | Forum — Post Creation |
 | **Priority** | Medium |
-| **Designed by** | Asya Betül Keskin |
+| **Designed by** | Ahmet Erdem Bulut |
 | **Date** | 2026-04-30 |
 | **Pre-condition** | User logged in as `standard1@example.com`. |
 | **Dependencies** | TC-AUTH-002 |

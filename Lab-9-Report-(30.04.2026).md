@@ -27,6 +27,7 @@
 ### Ahmet Cem Çalık
 - Created Lab 9 Report [#266](https://github.com/bounswe/bounswe2026group8/issues/266)
 - Wrote the Acceptance Test [TC-AUTH-002](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-002--login-with-valid-credentials), [#268](https://github.com/bounswe/bounswe2026group8/issues/268).
+- Reviewed issue [#270](https://github.com/bounswe/bounswe2026group8/issues/270)
 
 ### Mete Damar
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)

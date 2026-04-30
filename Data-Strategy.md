@@ -21,7 +21,7 @@ The test dataset will include the following entities:
 
 - **Help Requests**
   - Requests in different categories: medical, food, shelter, transport, and other
-  - Different urgency levels: low, medium, high, and critical
+  - Different urgency levels: low, medium and high
   - Requests with and without images
   - Requests with GPS location and/or textual location descriptions
   - Requests in different statuses: open, expert responding, resolved

@@ -1,5 +1,5 @@
 
-> **Note**: "Actual Result" and "Status" columns are left blank as the tests have not been executed yet.
+> **Note**: "Actual Result" and "Status" columns are left blank as the tests have not been executed yet. In addition, test accounts (`standard1@example.com`, `expert1@example.com`, password: `password123`) are only available in the local Docker Compose environment. They are seeded automatically on first run and do not exist in production.
 
 ---
 

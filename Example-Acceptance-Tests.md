@@ -79,7 +79,7 @@
 | **Pre-condition** | User is logged in as `standard1@example.com`. |
 | **Dependencies** | TC-AUTH-002 |
 | **Automated** | No |
-| **Requirement** | R4 |
+| **Requirement** | 1.1.4.1 |
 
 **Test Steps**:
 

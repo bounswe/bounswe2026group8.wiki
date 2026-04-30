@@ -51,4 +51,5 @@
 
 ### İrem Önen
 - Prepared the [Requirements Review](https://github.com/bounswe/bounswe2026group8/wiki/Requirements-Review)
-- Wrote the Acceptance Test [TC-MOBILE-001](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-001--user-registration-as-expert)
+- Developed the test TC-MOBILE-001 in [Example Acceptance Tests](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests)
+- Reviewed the wiki page that contains our Acceptance Test Strategy in the issue [#269](https://github.com/bounswe/bounswe2026group8/issues/269)

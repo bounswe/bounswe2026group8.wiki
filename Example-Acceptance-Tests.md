@@ -16,7 +16,7 @@
 | **Pre-condition** | Application is running. The email `newexpert@example.com` does not already exist in the database. |
 | **Dependencies** | None |
 | **Automated** | No |
-| **Requirement** | R1, R2 |
+| **Requirement** | 1.1.2.1, 1.1.1.2.1 |
 
 **Test Steps**:
 
@@ -49,7 +49,7 @@
 | **Pre-condition** | User `standard1@example.com` exists with password `password123`. |
 | **Dependencies** | TC-AUTH-001 |
 | **Automated** | No |
-| **Requirement** | R3 |
+| **Requirement** | 1.1.2.2, 1.1.2.3, 1.1.2.6 |
 
 **Test Steps**:
 
@@ -79,7 +79,7 @@
 | **Pre-condition** | User is logged in as `standard1@example.com`. |
 | **Dependencies** | TC-AUTH-002 |
 | **Automated** | No |
-| **Requirement** | R4 |
+| **Requirement** | 1.1.4.1 |
 
 **Test Steps**:
 
@@ -110,7 +110,7 @@
 | **Pre-condition** | A help request with status OPEN exists (created in TC-HELP-001). User logged in as `expert1@example.com`. |
 | **Dependencies** | TC-HELP-001 |
 | **Automated** | No |
-| **Requirement** | R5, R7 |
+| **Requirement** | 1.1.4.7, 1.1.4.10 |
 
 **Test Steps**:
 
@@ -138,7 +138,7 @@
 | **Pre-condition** | A help request with status EXPERT_RESPONDING exists. User logged in as the request author (`standard1@example.com`). |
 | **Dependencies** | TC-HELP-002 |
 | **Automated** | No |
-| **Requirement** | R5 |
+| **Requirement** | 1.1.4.6, 1.1.4.8 |
 
 **Test Steps**:
 
@@ -167,7 +167,7 @@
 | **Pre-condition** | User logged in as `standard1@example.com`. |
 | **Dependencies** | TC-AUTH-002 |
 | **Automated** | No |
-| **Requirement** | R8 |
+| **Requirement** | 1.1.3.1, 1.1.3.8 |
 
 **Test Steps**:
 
@@ -229,7 +229,7 @@
 | **Pre-condition** | Android emulator is running. User has previously logged in to the app at least once (cards were cached). |
 | **Dependencies** | TC-AUTH-002 (mobile login) |
 | **Automated** | No |
-| **Requirement** | R13 |
+| **Requirement** | 1.1.7.2, 1.2.2 |
 
 **Test Steps**:
 

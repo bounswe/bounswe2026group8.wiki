@@ -1,4 +1,4 @@
-# High-Level Plan: Staff Roles Implementation
+# Staff Roles Implementation Plan
 
 This plan outlines the addition of application-level staff roles to the Neighborhood Emergency Preparedness Hub. 
 

@@ -1,8 +1,8 @@
 # Roles
 
-- Narrator:
-- Demonstrator:
-- Observer/Note Taker/Time Keeper:
-- Injured:
-- Foreigner and Local:
-- 
+- Narrator: Cem
+- Demonstrator: Mete
+- Observer/Note Taker/Time Keeper: Hamza, Barış, Erdem
+- Injured: Asya
+- Foreigner and Local: İrem, Ekin
+

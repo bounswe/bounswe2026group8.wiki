@@ -100,3 +100,156 @@ curl -X POST "https://emergencyhub.duckdns.org/api/auth/register/" \
   "username": "exampleuser",
   "password": "ExamplePassword123"
 }'
+```
+## 5. Individual Contributions
+
+### 5.1 [Team Member Name]
+
+#### Responsibilities
+
+- [Responsibility 1]
+- [Responsibility 2]
+- [Responsibility 3]
+
+#### Main Contributions
+
+- [Contribution 1]
+- [Contribution 2]
+- [Contribution 3]
+
+#### Significant Issues
+
+##### Code-Related Issues
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+##### Non-Code-Related Issues
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+#### Pull Requests
+
+- **PR #[ID]: [PR Title]**  
+  [Brief explanation]  
+  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+
+- **PR #[ID]: [PR Title]**  
+  [Brief explanation]  
+  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+
+- **PR #[ID]: [PR Title]**  
+  [Brief explanation]  
+  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+1. **[Tool Name]**  
+   [How the tool was used]
+
+2. **[Tool Name]**  
+   [How the tool was used]
+
+3. **[Tool Name]**  
+   [How the tool was used]
+
+##### Prompts
+
+- [Link to prompts stored in the GitHub Wiki]
+
+#### Individual Testing Efforts
+
+1. **[Test Name / Commit #ID]**  
+   [Brief explanation]
+
+2. **[Test Name / Commit #ID]**  
+   [Brief explanation]
+
+3. **[Test Name / Commit #ID]**  
+   [Brief explanation]
+
+#### Additional Information
+
+- [Additional notes, if any]
+
+---
+
+### 5.2 [Team Member Name]
+
+#### Responsibilities
+
+- [Responsibility 1]
+- [Responsibility 2]
+- [Responsibility 3]
+
+#### Main Contributions
+
+- [Contribution 1]
+- [Contribution 2]
+- [Contribution 3]
+
+#### Significant Issues
+
+##### Code-Related Issues
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+##### Non-Code-Related Issues
+
+- **Issue #[ID]: [Issue Title]**  
+  [Brief explanation]
+
+#### Pull Requests
+
+- **PR #[ID]: [PR Title]**  
+  [Brief explanation]  
+  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+1. **[Tool Name]**  
+   [How the tool was used]
+
+##### Prompts
+
+- [Link to prompts stored in the GitHub Wiki]
+
+#### Individual Testing Efforts
+
+1. **[Test Name / Commit #ID]**  
+   [Brief explanation]
+
+#### Additional Information
+
+- [Additional notes, if any]
+
+---
+
+## 6. Final Software Release & Setup
+
+### Release Information
+
+- **Release Tag:** `final-milestone`
+- **Release Link:** [Link to GitHub Release]
+- **Live Deployment:** [Link to deployed web application]
+- **Mobile APK:** [Link to APK file / GitHub Release asset]
+
+---

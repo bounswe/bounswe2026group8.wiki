@@ -41,6 +41,11 @@
 * [MVP Report D1-D5](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report)
 * [MVP Report D6-D7](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report-D6‐D7)
 
+## Glossary
+[Glossary](https://github.com/bounswe/bounswe2026group8/wiki/Glossary)
+
+---
+
 <details>
 <summary>Customer Meetings</summary>
 
@@ -73,3 +78,4 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)
 
 </details>
+

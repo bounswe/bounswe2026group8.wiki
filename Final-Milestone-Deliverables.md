@@ -90,7 +90,6 @@
   - 1.1.3.2: Users can upvote and downvote forum posts.
   - 1.1.3.3: Users can comment on forum posts.
   - 1.1.3.4: Forum posts can be filtered based on user/post type, including expert-related filtering.
-  - 1.1.3.5: Forum search functionality is implemented.
   - 1.1.3.6: Users can view global forum posts.
   - 1.1.3.7: Users can create global forum posts.
   - 1.1.3.8: Users can create hub-based standard or urgent forum posts.
@@ -150,6 +149,7 @@
   - 2.9.2: Core flows are expected to work under constrained network conditions, but high-latency/packet-loss behavior should be tested.
 
 - **Not Started:**
+  - 1.1.3.5: Forum search functionality is implemented.
   - 2.4.1: Scalability to at least 1,000 registered users per neighborhood hub has not been proven with load testing.
   - 2.4.2: Support for at least 500 concurrent users per hub has not been proven with load testing.
   - 2.4.3: Support for at least 5,000 concurrent users across all hubs has not been proven with load testing.

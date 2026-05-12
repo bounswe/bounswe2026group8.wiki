@@ -111,4 +111,4 @@ We are a group of Computer Engineering students at Boğaziçi University, buildi
 - [Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)
 
-*Last updated: 1 May 2026*
+*Last updated: 12 May 2026*

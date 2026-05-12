@@ -76,6 +76,11 @@
     - 1.1.7.2 The system shall be able to provide fundamental emergency information (such as first-aid information) to user when internet connection does not exist.
     - 1.1.7.3 The system shall provide the user with a list of emergency numbers, including a general emergency number that comes with the app, and the functionality to add and remove additional labels with a name and telephone number.
     - 1.1.7.4 The labels on emergency numbers shall direct the user to a call page for the number that is stored.
+
+- 1.1.8 Tutorial Mode
+    - 1.1.8.1 The system shall provide a tutorial mode for new users to explore the application.
+    - 1.1.8.2 The tutorial mode shall allow users to navigate through predefined application scenarios.
+    - 1.1.8.3 The tutorial mode shall prevent users from interacting with registered users.
 ***
 
 

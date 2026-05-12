@@ -78,6 +78,7 @@
   - 1.1.1: The system supports two main user roles, standard users and experts, with role-specific behavior.
   - 1.1.1.1.1: Standard users can list resources they can offer through the resource/profile functionality.
   - 1.1.1.1.2: Users can report inappropriate or harmful forum content through the report mechanism.
+  - 1.1.1.1.3: Users receive notifications based on role and proximity.
   - 1.1.1.2.1: Expert users can list and manage their expertise fields.
   - 1.1.2.1: Users can register with unique email addresses.
   - 1.1.2.2: Users can log in using email and password.
@@ -128,7 +129,6 @@
   - 2.7.2: Offline-related mobile screens provide visible entry points and status for offline functionality.
 
 - **In Progress:**
-  - 1.1.1.1.3: Role-based notifications are implemented, but proximity-based notification behavior may still need final verification.
   - 1.1.6.1: A direct messaging/contact mechanism is partially covered through help request comments, expert assignment, and public profile/contact information, but a full matched-user messaging flow is not fully finalized.
   - 2.1.1: The project has mobile/web implementations, but the 3-second first interactive screen requirement needs performance testing before being marked complete.
   - 2.1.2: Background synchronization exists for offline/mesh features, but CPU usage below 20% still needs measurement.

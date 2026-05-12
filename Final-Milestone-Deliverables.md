@@ -61,10 +61,14 @@
 
 | Team Member | Contributions (Summary) | Major PRs/Issues |
 |---|---|---|
-| [Name] | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| [Name] | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| [Name] | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| [Name] | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ahmet Erdem Bulut | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ahmet Hamza Çakmak | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ahmet Cem Çalık | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Mete Damar | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Asya Betül Keskin | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Barış Öksüz | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| İrem Önen | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 
 ---
 

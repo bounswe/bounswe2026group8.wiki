@@ -8,7 +8,7 @@
 ### 1.1 User Requirements
 
 - 1.1.1 User Types
-  - There should be 2 types of users: standard users, experts.
+  - There shall be 3 types of users: standard users, experts, and staff users. Staff users are standard or expert accounts that have additionally been granted a staff role.
 
   - 1.1.1.1 Standard Users
     - 1.1.1.1.1 The system shall allow a user to list resources they can offer.
@@ -17,6 +17,13 @@
 
   - 1.1.1.2 Experts
     - 1.1.1.2.1 The system shall allow a user to list expertise fields they possess.
+
+  - 1.1.1.3 Staff Users
+    - 1.1.1.3.1 The system shall support three staff roles, mutually exclusive per account: Moderator, Verification Coordinator, and Admin. A staff role is layered on top of the base account type (standard or expert) and does not replace it.
+    - 1.1.1.3.2 Moderators shall moderate forum and help-request content; Verification Coordinators shall decide on expertise claims; Admins shall inherit both and shall additionally manage users, hubs, and the audit log.
+    - 1.1.1.3.3 Client applications shall only render staff UI as a convenience; the backend shall remain the sole source of truth for staff authorization.
+
+
 
 - 1.1.2 Sign up & Login
 
@@ -81,12 +88,25 @@
     - 1.1.8.1 The system shall provide a tutorial mode for new users to explore the application.
     - 1.1.8.2 The tutorial mode shall allow users to navigate through predefined application scenarios.
     - 1.1.8.3 The tutorial mode shall prevent users from interacting with registered users.
+
+- 1.1.9 Staff Operations
+
+    - 1.1.9.1 The system shall provide a staff dashboard whose visible tools are gated by the signed-in user's staff role; users with no staff role shall not see staff tools.
+    - 1.1.9.2 The system shall allow moderators and admins to list forum posts filtered by moderation status (active, hidden, removed, reported) and to hide, remove, or restore them; HIDE and REMOVE shall require a textual reason.
+    - 1.1.9.3 The system shall allow moderators and admins to list and delete any help request or help offer regardless of authorship, with a required textual reason.
+    - 1.1.9.4 The system shall allow verification coordinators and admins to list expertise claims filtered by status (pending, approved, rejected, all) and to approve, reject, or reopen them; rejection shall require a note.
+    - 1.1.9.5 The system shall allow admins to list, search, and filter user accounts; change any user's staff role between None, Moderator, Verification Coordinator, and Admin; and suspend or reactivate any account with a required reason. Suspended accounts shall not be able to authenticate until reactivated.
+    - 1.1.9.6 The system shall allow admins to list, create, rename, and delete hubs; deletion shall require an explicit confirmation as a safeguard.
+    - 1.1.9.7 The system shall record every privileged staff action — moderation actions, verification decisions, staff-role changes, account suspensions/reactivations, and hub create/rename/delete — and shall allow admins to view this log filtered by action and target type; entries shall not be editable or deletable from any client.
+
 ***
 
 
 ### 1.2 System Requirements
 - 1.2.1 The system shall store user data securely.
 - 1.2.2 The system shall support offline access to **critical hub data**.
+- 1.2.3 The system shall enforce role-based access control for all staff endpoints on the server, independent of any client-side gating.
+- 1.2.4 The system shall persist a staff audit log of privileged actions and shall expose it only to admins.
 
 ---
 
@@ -127,7 +147,7 @@
 
 - 2.5.1 The system shall use **TLS encryption** for all network communications.  
 - 2.5.2 The system shall encrypt sensitive data at rest on supported devices and in backend storage.  
-- 2.5.3 The system shall enforce **role-based access control (RBAC)** (e.g., coordinator vs. resident).  
+- 2.5.3 The system shall enforce **role-based access control (RBAC)** across base account types (standard, expert) and staff roles (Moderator, Verification Coordinator, Admin), with permissions enforced on the server.  
 - 2.5.4 The system shall minimize personal data collection and support pseudonymous participation where feasible.  
 - 2.5.5 The system shall provide a **Privacy in Crisis mode** that limits publicly visible data.  
 

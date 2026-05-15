@@ -476,63 +476,58 @@ curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync/" \
 ```
 If the response is an empty array, please change the post_id values inside the request and try again.
 ---
+### Scenario 4: View Badge Progress After Community Contributions
 
-### Scenario 4: Create a Help Request with Location and Image
+- **Endpoint:** `GET /api/api/badges/my-badges/`
 
-- **Endpoint:** `POST /api/help-requests/`
+- **Scenario Description:**
+  After commenting on posts and responding to help requests, a user checks their badge progress dashboard to see which milestones they have reached and how close they are to the next level. Each entry shows the badge metadata (name, icon, description, max level) alongside the user-specific `current_level`, `current_progress`, and `next_level_goal`.
 
-- **Scenario Description:**  
-  A user creates a high-urgency medical help request in their hub, attaches an uploaded image, and includes GPS coordinates so that nearby experts can see the exact location on the map and respond immediately via push notification.
+  First → log in (here as `gosling@mail.com`, but any authenticated user works) and copy the `token` from the response:
+  ```bash
+  curl -X POST "https://emergencyhub.duckdns.org/api/login" \
+    -H "Content-Type: application/json" \
+    -d '{
+      "email": "gosling@mail.com",
+      "password": "Ahmet!04"
+    }'
+  ```
+  Paste the token in place of `<INSERT_TOKEN>` below.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/" \
-  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzfQ.xyz789" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "hub": 3,
-    "category": "MEDICAL",
-    "urgency": "HIGH",
-    "title": "Elderly neighbor needs medical assistance",
-    "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
-    "image_urls": ["https://emergencyhub.duckdns.org/media/help_requests/injury_photo.jpg"],
-    "latitude": 40.9902,
-    "longitude": 29.0271,
-    "location_text": "Kadıköy, Moda district, near the park entrance"
-  }'
+curl -X GET "https://emergencyhub.duckdns.org/api/api/badges/my-badges/" \
+  -H "Authorization: Bearer <INSERT_TOKEN>"
 ```
 
 - **The Response:**
 
 ```json
-{
-  "id": 43,
-  "hub": 3,
-  "hub_name": "Kadıköy Emergency Hub",
-  "category": "MEDICAL",
-  "urgency": "HIGH",
-  "author": {
-    "id": 23,
-    "username": "concerned_neighbor",
-    "role": "STANDARD"
+[
+  {
+    "id": 22,
+    "badge_name": "Commenter",
+    "badge_icon": "🗣️",
+    "badge_description": "Awarded for commenting.",
+    "current_level": 1,
+    "current_progress": 4,
+    "max_level": 5,
+    "next_level_goal": 5,
+    "is_max_level": false
   },
-  "title": "Elderly neighbor needs medical assistance",
-  "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
-  "image_urls": ["https://emergencyhub.duckdns.org/media/help_requests/injury_photo.jpg"],
-  "latitude": 40.9902,
-  "longitude": 29.0271,
-  "location_text": "Kadıköy, Moda district, near the park entrance",
-  "status": "OPEN",
-  "comment_count": 0,
-  "assigned_expert": null,
-  "assigned_expert_username": null,
-  "assigned_at": null,
-  "resolved_at": null,
-  "is_expert_responding": false,
-  "created_at": "2026-05-15T15:00:00Z",
-  "updated_at": "2026-05-15T15:00:00Z"
-}
+  {
+    "id": 23,
+    "badge_name": "Responder",
+    "badge_icon": "⛑️",
+    "badge_description": "Awarded for responding to Help Requests",
+    "current_level": 3,
+    "current_progress": 4,
+    "max_level": 7,
+    "next_level_goal": 5,
+    "is_max_level": false
+  }
+]
 ```
 
 ---

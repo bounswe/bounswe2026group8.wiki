@@ -988,7 +988,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 ##### Prompts
 
-[Drive Link](https://drive.google.com/drive/folders/1Px6Bx9vpbFS8RvBPgsCQrKStZM1XBoar?usp=sharing). This isn’t all of the prompts, just a few examples to give an idea of how Codex is used.
+[Drive Link](https://drive.google.com/drive/folders/1PnsMx7booJz1zw7ihIKXVFuSE79RBEtw?usp=sharing). This isn’t all of the prompts, just a few examples to give an idea of how Codex is used.
 
 #### Individual Testing Efforts
 

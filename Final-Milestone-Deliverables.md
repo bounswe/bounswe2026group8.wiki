@@ -687,17 +687,6 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 - ** Issue [#337](https://github.com/bounswe/bounswe2026group8/issues/337): Updating the available hubs. **  
   Updated the hub system for both covering all over the world and covering small portions instead of big ones.
 
-##### Non-Code-Related Issues
-
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
-
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
-
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
-
 #### Pull Requests
 
 - **PR #[ID]: [PR Title]**  
@@ -716,14 +705,8 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 
 ##### Tool Summary
 
-1. **[Tool Name]**  
-   [How the tool was used]
-
-2. **[Tool Name]**  
-   [How the tool was used]
-
-3. **[Tool Name]**  
-   [How the tool was used]
+1. **Claude Code**  
+   I used in steps. First step is planning the tasks carefully, after planning, make him implement features in very small portions and review every portion. After I used some built-in skills for code review.
 
 ##### Prompts
 

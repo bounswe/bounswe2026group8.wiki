@@ -710,18 +710,11 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 
 ##### Prompts
 
-- [Link to prompts stored in the GitHub Wiki]
+- I really do not have the prompts I used.
 
 #### Individual Testing Efforts
 
-1. **[Test Name / Commit #ID]**  
-   [Brief explanation]
-
-2. **[Test Name / Commit #ID]**  
-   [Brief explanation]
-
-3. **[Test Name / Commit #ID]**  
-   [Brief explanation]
+The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any effort to share.
 
 #### Additional Information
 

@@ -132,14 +132,14 @@
      The following requirements are considered substantially addressed through the completed implementation, system design, and existing application flows. Some of these items are covered indirectly through related functionality rather than as separately isolated features or measured outcomes.
 
    - 1.1.6.1: User contact needs are supported through help request comments, expert interaction, and available profile/contact information.
-   - 2.1 Performance & Responsiveness:** The mobile and web implementations support the intended responsiveness and usability expectations through the completed application flows and asynchronous handling of background operations.
-   - 2.2 Availability & Resilience:** Offline, degraded-mode, local persistence, and synchronization-related behavior are supported across key mobile flows.
-   - 2.3 Offline-First & Data Integrity:** Offline data handling is supported through local persistence, timestamp-based information, and synchronization between local and backend states.
-   - 2.4 Scalability & Capacity:** Scalability and higher-usage expectations are addressed at the architectural and backend-structure level.
-   - 2.5 Security & Privacy:** Secure communication, sensitive-data protection, role-based access behavior, and privacy-related controls are supported through the existing backend, deployment, and visibility mechanisms.
-   - 2.6 Battery & Device Resource Efficiency:** Resource-efficiency expectations are partially covered through background-efficiency choices, offline storage behavior, and reduced unnecessary background activity.
-   - 2.8 Reliability of Critical Features:** Emergency-critical flows and timing-related information are supported through the mobile/offline sections and implemented data model.
-   - 2.9 Compatibility & Portability:** The application is implemented for Android mobile usage and supports core flows across common constrained usage conditions.
+   - 2.1 Performance & Responsiveness: The mobile and web implementations support the intended responsiveness and usability expectations through the completed application flows and asynchronous handling of background operations.
+   - 2.2 Availability & Resilience: Offline, degraded-mode, local persistence, and synchronization-related behavior are supported across key mobile flows.
+   - 2.3 Offline-First & Data Integrity: Offline data handling is supported through local persistence, timestamp-based information, and synchronization between local and backend states.
+   - 2.4 Scalability & Capacity: Scalability and higher-usage expectations are addressed at the architectural and backend-structure level.
+   - 2.5 Security & Privacy: Secure communication, sensitive-data protection, role-based access behavior, and privacy-related controls are supported through the existing backend, deployment, and visibility mechanisms.
+   - 2.6 Battery & Device Resource Efficiency: Resource-efficiency expectations are partially covered through background-efficiency choices, offline storage behavior, and reduced unnecessary background activity.
+   - 2.8 Reliability of Critical Features: Emergency-critical flows and timing-related information are supported through the mobile/offline sections and implemented data model.
+   - 2.9 Compatibility & Portability: The application is implemented for Android mobile usage and supports core flows across common constrained usage conditions.
    - 1.1.3.5: Forum discovery needs are generally aligned with the existing forum browsing and filtering functionality.
 
 ---

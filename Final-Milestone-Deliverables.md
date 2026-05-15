@@ -687,6 +687,11 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 - ** Issue [#337](https://github.com/bounswe/bounswe2026group8/issues/337): Updating the available hubs. **  
   Updated the hub system for both covering all over the world and covering small portions instead of big ones.
 
+
+##### Non-Code-Related
+
+Besides the lab work, I did not do any non-code-related work after the mvp.
+
 #### Pull Requests
 
 ## Authored PRs
@@ -782,7 +787,7 @@ Rewrote all four READMEs (root, backend, frontend, mobile) to give new contribut
 
 #### Individual Testing Efforts
 
-The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any effort to share.
+The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any effort to share. (Except testing the features locally but nothing to share about that)
 
 #### Additional Information
 

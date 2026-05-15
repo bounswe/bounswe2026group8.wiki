@@ -649,6 +649,7 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 - Did some refactoring to mobile after mvp.
 - Maintained the EC2 instance and the deployed code. Fixed it when it was down.
 - Worked on the deployed database by writing scripts for data population, data deletion etc.
+- Updated the hub system for both covering all over the world and covering small portions instead of big ones.
 
 #### Significant Issues
 

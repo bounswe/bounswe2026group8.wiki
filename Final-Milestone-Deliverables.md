@@ -148,29 +148,224 @@
 
 #### API Documentation
 
-- [Link to live API documentation]
+- [Swagger UI (live)](https://emergencyhub.duckdns.org/api/docs/)
+- [ReDoc (live)](https://emergencyhub.duckdns.org/api/redoc/)
+- [OpenAPI Schema (JSON)](https://emergencyhub.duckdns.org/api/schema/?format=json)
 
 ---
 
 #### Sample Usage Scenarios
 
-### Scenario 1: User Registration
+---
 
-- **Endpoint:** `POST /api/auth/register/`
+### Scenario 1: Expert Takes On a Help Request
+
+- **Endpoint:** `POST /api/help-requests/{id}/take-on`
 
 - **Scenario Description:**  
-  A new user creates an account by providing the required registration information.
+  An expert user with a matching expertise category claims responsibility for an open help request, transitioning its status to `EXPERT_RESPONDING` and becoming the assigned expert.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://emergencyhub.duckdns.org/api/auth/register/" \
--H "Content-Type: application/json" \
--d '{
-  "email": "user@example.com",
-  "username": "exampleuser",
-  "password": "ExamplePassword123"
-}'
+curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/42/take-on" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjd9.abc123"
+```
+
+- **The Response:**
+
+```json
+{
+  "id": 42,
+  "hub": 3,
+  "hub_name": "Kadıköy Emergency Hub",
+  "category": "MEDICAL",
+  "urgency": "HIGH",
+  "author": {
+    "id": 15,
+    "username": "concerned_neighbor",
+    "role": "STANDARD"
+  },
+  "title": "Elderly neighbor needs medical assistance",
+  "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
+  "image_urls": [],
+  "latitude": 40.9902,
+  "longitude": 29.0271,
+  "location_text": "Kadıköy, Moda district",
+  "status": "EXPERT_RESPONDING",
+  "comment_count": 0,
+  "assigned_expert": {
+    "id": 7,
+    "username": "dr_ayse_expert",
+    "role": "EXPERT"
+  },
+  "assigned_expert_username": "Dr. Ayşe Kaya",
+  "assigned_at": "2026-05-15T14:23:01Z",
+  "resolved_at": null,
+  "is_expert_responding": true,
+  "created_at": "2026-05-15T13:45:00Z",
+  "updated_at": "2026-05-15T14:23:01Z"
+}
+```
+
+---
+
+### Scenario 2: Mobile Device Syncs Offline Mesh Messages
+
+- **Endpoint:** `POST /api/mesh-messages/sync`
+
+- **Scenario Description:**  
+  A mobile user who was offline during an emergency reconnects and uploads a batch of posts and comments that were created while offline, so they become visible to others in the community.
+
+- **The Request:**
+
+```bash
+curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzfQ.xyz789" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "messages": [
+      {
+        "id": "offline-msg-a1b2c3",
+        "content": "Water distribution active at main square near the fountain.",
+        "timestamp": "2026-05-15T10:30:00Z",
+        "parent_post_id": null
+      },
+      {
+        "id": "offline-msg-d4e5f6",
+        "content": "Confirmed still active as of 10:45.",
+        "timestamp": "2026-05-15T10:45:00Z",
+        "parent_post_id": "offline-msg-a1b2c3"
+      }
+    ]
+  }'
+```
+
+- **The Response:**
+
+```json
+{
+  "accepted": [
+    "offline-msg-a1b2c3",
+    "offline-msg-d4e5f6"
+  ]
+}
+```
+
+---
+
+### Scenario 3: View Badge Progress After Community Contributions
+
+- **Endpoint:** `GET /api/badges/my-badges`
+
+- **Scenario Description:**  
+  After resolving several help requests and creating forum posts, an expert user checks their badge progress dashboard to see which milestones they have reached and how far they are from the next level.
+
+- **The Request:**
+
+```bash
+curl -X GET "https://emergencyhub.duckdns.org/api/badges/my-badges" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjd9.abc123"
+```
+
+- **The Response:**
+
+```json
+[
+  {
+    "id": 1,
+    "badge_name": "First Responder",
+    "badge_icon": "🚑",
+    "badge_description": "Awarded for responding to help requests as an expert.",
+    "current_level": 2,
+    "current_progress": 7,
+    "max_level": 5,
+    "next_level_goal": 10,
+    "is_max_level": false
+  },
+  {
+    "id": 2,
+    "badge_name": "Forum Contributor",
+    "badge_icon": "💬",
+    "badge_description": "Awarded for creating forum posts.",
+    "current_level": 1,
+    "current_progress": 3,
+    "max_level": 5,
+    "next_level_goal": 5,
+    "is_max_level": false
+  },
+  {
+    "id": 3,
+    "badge_name": "Community Voice",
+    "badge_icon": "🗳️",
+    "badge_description": "Awarded for casting votes on forum posts.",
+    "current_level": 1,
+    "current_progress": 1,
+    "max_level": 5,
+    "next_level_goal": 5,
+    "is_max_level": false
+  }
+]
+```
+
+---
+
+### Scenario 4: Create a Help Request with Location and Image
+
+- **Endpoint:** `POST /api/help-requests/`
+
+- **Scenario Description:**  
+  A user creates a high-urgency medical help request in their hub, attaches an uploaded image, and includes GPS coordinates so that nearby experts can see the exact location on the map and respond immediately via push notification.
+
+- **The Request:**
+
+```bash
+curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzfQ.xyz789" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "hub": 3,
+    "category": "MEDICAL",
+    "urgency": "HIGH",
+    "title": "Elderly neighbor needs medical assistance",
+    "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
+    "image_urls": ["https://emergencyhub.duckdns.org/media/help_requests/injury_photo.jpg"],
+    "latitude": 40.9902,
+    "longitude": 29.0271,
+    "location_text": "Kadıköy, Moda district, near the park entrance"
+  }'
+```
+
+- **The Response:**
+
+```json
+{
+  "id": 43,
+  "hub": 3,
+  "hub_name": "Kadıköy Emergency Hub",
+  "category": "MEDICAL",
+  "urgency": "HIGH",
+  "author": {
+    "id": 23,
+    "username": "concerned_neighbor",
+    "role": "STANDARD"
+  },
+  "title": "Elderly neighbor needs medical assistance",
+  "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
+  "image_urls": ["https://emergencyhub.duckdns.org/media/help_requests/injury_photo.jpg"],
+  "latitude": 40.9902,
+  "longitude": 29.0271,
+  "location_text": "Kadıköy, Moda district, near the park entrance",
+  "status": "OPEN",
+  "comment_count": 0,
+  "assigned_expert": null,
+  "assigned_expert_username": null,
+  "assigned_at": null,
+  "resolved_at": null,
+  "is_expert_responding": false,
+  "created_at": "2026-05-15T15:00:00Z",
+  "updated_at": "2026-05-15T15:00:00Z"
+}
 ```
 ## 5. Individual Contributions
 

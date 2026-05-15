@@ -157,7 +157,7 @@
 
 ### Scenario 1: User Registration
 
-- **Endpoint:** `POST /api/auth/register/`
+- **Endpoint:** `POST /api/register/`
 
 - **Scenario Description:**  
   A new user creates an account by providing the required registration information.
@@ -165,12 +165,16 @@
 - **The Request:**
 
 ```bash
-curl -X POST "https://emergencyhub.duckdns.org/api/auth/register/" \
--H "Content-Type: application/json" \
--d '{
-  "email": "user@example.com",
-  "username": "exampleuser",
-  "password": "ExamplePassword123"
+curl -X POST "https://emergencyhub.duckdns.org/api/register" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "full_name": "Example User",
+    "email": "user@example.com",
+    "username": "exampleuser",
+    "password": "ExamplePassword12!3",
+    "confirm_password": "ExamplePassword12!3",
+    "role": "STANDARD"
+  }'
 }'
 ```
 ## 5. Individual Contributions

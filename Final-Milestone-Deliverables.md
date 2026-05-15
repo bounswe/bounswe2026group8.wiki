@@ -634,19 +634,21 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 
 ## 5. Individual Contributions
 
-### 5.1 [Team Member Name]
+### 5.1 Barış Öksüz
 
 #### Responsibilities
 
-- [Responsibility 1]
-- [Responsibility 2]
-- [Responsibility 3]
+- In charge of the offline features.
+- Plan features and share them with the team so someone can take them on.
+- Responsible for devops.
 
 #### Main Contributions
 
-- [Contribution 1]
-- [Contribution 2]
-- [Contribution 3]
+- Implemented the `offline messaging and syncing when connectivity returns` feature from scratch. 
+- Implemented the speech recognition for sending posts and help requests. 
+- Did some refactoring to mobile after mvp.
+- Maintained the EC2 instance and the deployed code. Fixed it when it was down.
+- Worked on the deployed database by writing scripts for data population, data deletion etc.
 
 #### Significant Issues
 

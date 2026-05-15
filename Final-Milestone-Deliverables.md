@@ -892,6 +892,111 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 ---
 
+### 5.2 Ahmet Hamza Çakmak
+
+#### Responsibilities
+
+- Fully responsible for the Tutorial Page feature.
+
+- Contributed to project coordination by documenting meetings, customer feedback, and planning discussions throughout the project.
+
+#### Main Contributions
+
+- Implemented the Tutorial Page for both web and mobile platforms, including support for all languages available in the application.
+
+- Implemented the tutorial flow allowing new users to experience and understand the application to some extent without requiring sign-in.
+
+- Worked on several UI/UX improvements, especially fixing overlapping interface elements and improving consistency across subpages.
+
+- Added unit tests for the Tutorial web page to improve reliability and maintainability.
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#294](https://github.com/bounswe/bounswe2026group8/issues/294): UI & UX Improvements
+    - Unified the position and styling of the back button across subpages and fixed the superposition issue between the language selection bar and the hub selection bar.
+
+- Issue [#295](https://github.com/bounswe/bounswe2026group8/issues/295): Tutorial Page for New Users
+    - Implemented a tutorial system allowing new users to use and explore the application to some extent without signing in.
+
+- Issue [#349](https://github.com/bounswe/bounswe2026group8/issues/349): Adding Unit Tests for Tutorial Web Page
+    - Added unit tests for the Tutorial web page to improve reliability and maintainability.
+
+##### Non-Code-Related
+
+- Issue [#255](https://github.com/bounswe/bounswe2026group8/issues/255): Customer Meeting 2 Notes
+    - Documented and summarized the customer meeting after the MVP milestone. The meeting was important for shaping the roadmap from the MVP milestone to the Final Milestone.
+
+- Issue [#275](https://github.com/bounswe/bounswe2026group8/issues/275): Customer Meeting 3 Notes
+    - Documented the final customer meeting before the Final Milestone, clarifying which features should be prioritized and which features should be omitted in order to focus on critical implementations.
+
+- Issue [#363](https://github.com/bounswe/bounswe2026group8/issues/363): Final Demo Presentation Notes
+    - As the customer observer during the Final Demo presentation, observed the impressions and feedback of the instructor, teaching assistants, and guests, then shared the observations with the team.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI-UX Improvement
+    - Implemented multiple UI/UX improvements across the application, including layout consistency and overlap fixes.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial Feature for Both Mobile and Web
+    - Implemented the Tutorial feature for both mobile and web platforms, enabling new users to explore the application without signing in. Added multilingual support for all supported application languages.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Tutorial Web Page
+    - Added unit tests for the Tutorial web page to improve stability and ensure correct functionality.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+**Reviewed / Merged**
+
+- PR [#327](https://github.com/bounswe/bounswe2026group8/pull/327): Forum Filtering
+    - Reviewed and merged the forum filtering feature implementation.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#330](https://github.com/bounswe/bounswe2026group8/pull/330): Translation for Settings Page
+    - Reviewed and merged translation support improvements for the settings page.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Light Mode Feature
+    - Reviewed and merged the Light Mode feature implementation.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#353](https://github.com/bounswe/bounswe2026group8/pull/353): Populating the Local Docker Environment with Realistic Sample Data
+    - Reviewed and merged improvements for populating the local Docker environment with realistic sample data for development and testing purposes.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- Task planning was done by myself throughout the project. AI tools were used during implementation and while reviewing my teammates’ code. All AI-generated changes were carefully reviewed before being accepted.
+
+- Instead of directly accepting AI-generated outputs, I mainly used AI through discussions and by critically evaluating and arguing about the produced solutions.
+
+##### Prompts
+
+[Drive Link](url) will be added.
+
+#### Individual Testing Efforts
+
+- Wrote unit tests for the Tutorial web page.
+
+#### Additional Information
+
+I became familiar with integrating AI-assisted development tools directly into coding environments such as Visual Studio Code relatively late in the project timeline (around May 1st). Before that, I had experience using AI tools mainly through chat-based interfaces in web browsers rather than integrated development workflows.
+
+Although I actively participated in planning and coordination activities throughout the project, my implementation contribution level was relatively lower compared to my teammates during the earlier stages.
+
+Before starting to use AI-assisted tools such as CODEX within VS Code, I mainly focused on reviewing and understanding the code written by my teammates. Since this project was relatively large in scale, I was initially hesitant to make direct changes or implement major features on my own.
+
+After becoming more comfortable with integrated AI-assisted development workflows, I was able to contribute more actively to implementation tasks. This explains the noticeable increase in my code production during the later stages of the project compared to earlier periods.
+
+
+---
+
 ## 6. Final Software Release & Setup
 
 ### Release Information

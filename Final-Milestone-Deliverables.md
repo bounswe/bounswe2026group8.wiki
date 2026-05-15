@@ -616,8 +616,8 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 ### Release Information
 
 - **Release Tag:** `final-milestone`
-- **Release Link:** [Link to GitHub Release]
-- **Live Deployment:** [Link to deployed web application]
-- **Mobile APK:** [Link to APK file / GitHub Release asset]
+- **Release Link:** [[Link to GitHub Release](https://github.com/bounswe/bounswe2026group8/releases/tag/final-milestone)]
+- **Live Deployment:** [[Link to deployed web application](https://emergencyhub.duckdns.org)]
+- **Mobile APK:** [[Link to APK file / GitHub Release asset](https://github.com/bounswe/bounswe2026group8/releases/download/final-milestone/emergency-hub.apk)]
 
 ---

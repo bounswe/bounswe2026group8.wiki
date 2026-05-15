@@ -790,57 +790,97 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 ---
 
-### 5.2 [Team Member Name]
+### 5.2 Ahmet Erdem Bulut
 
 #### Responsibilities
 
-- [Responsibility 1]
-- [Responsibility 2]
-- [Responsibility 3]
+- Primary owner for the Help Requests and Help Offers feature across backend, frontend, and mobile.
+- Responsible for the expert role system: expertise category modeling, category-based FCM notification routing, and expertise-match filtering.
+- Responsible for setting up and maintaining the CI/CD testing pipeline (GitHub Actions), including Playwright E2E, Espresso instrumented, and React Testing Library test infrastructure.
+- Responsible for the local Docker Compose development environment enabling mobile-to-backend communication.
 
 #### Main Contributions
 
-- [Contribution 1]
-- [Contribution 2]
-- [Contribution 3]
+- Implemented the complete **expert role system with category-based notification routing** (PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262)): introduced the `ExpertiseCategory` model, replaced free-text expertise fields with structured FK references, added `GET /expertise-categories/` endpoint, implemented hub-scoped targeted FCM delivery to expertise-matched experts with a graceful fallback, and updated both the web and mobile UIs to reflect the new system.
+- Built the **full automated testing infrastructure** from scratch: Playwright E2E test suite (PRs [#302](https://github.com/bounswe/bounswe2026group8/pull/302), [#317](https://github.com/bounswe/bounswe2026group8/pull/317)), Espresso instrumented test suite (PRs [#303](https://github.com/bounswe/bounswe2026group8/pull/303), [#322](https://github.com/bounswe/bounswe2026group8/pull/322)), and React Testing Library frontend tests (PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314)); integrated all suites into the CI pipeline with dorny/test-reporter for clickable HTML reports on PRs.
+- Added **activity section to public profile** and fixed self-profile routing so users are redirected to their own editable profile rather than the read-only public view (commit [c0ef4bd](https://github.com/bounswe/bounswe2026group8/commit/c0ef4bd)).
+- Set up the **local Docker Compose environment** with HTTP-only Nginx and exposed backend port 8000 so the Android emulator can reach the backend without a live deployment (PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256)).
+- Updated all **README files** with complete step-by-step setup instructions covering web, backend, and mobile for both development and production, including data seeding and default credentials (PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346)).
 
-#### Significant Issues
+#### Significant Issues (Top 3 per category)
 
-##### Code-Related Issues
+##### Code-Related
 
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
+- **Issue [#243](https://github.com/bounswe/bounswe2026group8/issues/243): Implement Expert Role Model and Assignment** — Designed and implemented the `ExpertiseCategory` model with DB-seeded predefined categories, replaced the old free-text `ExpertiseField.field` with a FK, and updated all serializers, views, and migrations accordingly.
+- **Issue [#245](https://github.com/bounswe/bounswe2026group8/issues/245): Expertise-based expert notification routing** — Implemented the two-path FCM notification system: primary path sends to expertise-matched experts in the hub; fallback path notifies all hub experts and sends a `no_expert_available` notification to the requester when no matching expert has an FCM token.
+- **Issue [#293](https://github.com/bounswe/bounswe2026group8/issues/293): Write E2E Testing Scenarios in Playwright** — Implemented the full Playwright E2E test suite covering the acceptance scenarios defined in the test plan: registration, login, forum post creation, voting, help request creation/filtering, and profile management flows against the live full stack.
 
-##### Non-Code-Related Issues
+##### Non-Code-Related
 
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
+- **Issue [#242](https://github.com/bounswe/bounswe2026group8/issues/242): Plan Expert Roles and Help Request Mapping** — Designed the expert role taxonomy (MEDICAL, SHELTER, TRANSPORT, FOOD, OTHER), defined the mapping between help request categories and expertise areas, and documented the assignment model before implementation began.
+- **Issue [#269](https://github.com/bounswe/bounswe2026group8/issues/269): Creating Acceptance Test Strategy** — Wrote the Acceptance Testing Strategy section covering how the team verifies the system meets user expectations from a stakeholder perspective, including test scenario structure and coverage criteria.
+- **Issue [#334](https://github.com/bounswe/bounswe2026group8/issues/334): Update README with full setup, seeding, and default credentials** — Wrote complete, reviewer-ready setup instructions covering Docker Compose, environment variables, data seeding commands, and default credentials for all three platforms.
 
 #### Pull Requests
 
-- **PR #[ID]: [PR Title]**  
-  [Brief explanation]  
-  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+**Created / Owned**
+
+- **PR [#229](https://github.com/bounswe/bounswe2026group8/pull/229): test: update CI pipeline to get test reports and add mobile tests back** — Overhauled CI deploy workflow to run all test layers and produce XML/HTML artifacts. **Conflict Resolution:** No conflict.
+- **PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256): devops: add local Docker Compose setup with HTTP-only Nginx** — Local Nginx config exposing backend port 8000 for Android emulator access without production SSL. **Conflict Resolution:** No conflict.
+- **PR [#260](https://github.com/bounswe/bounswe2026group8/pull/260): fix: default debug BASE_URL to emulator localhost** — Mobile debug build now points to the local emulator by default instead of production. **Conflict Resolution:** No conflict.
+- **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing** — End-to-end expert role feature: ExpertiseCategory model, FCM routing, expertise-match filter, web and mobile UI. **Conflict Resolution:** Rebased onto `develop` twice; expertise migration conflicts resolved manually.
+- **PR [#302](https://github.com/bounswe/bounswe2026group8/pull/302): test: Add Playwright E2E test infrastructure** — Playwright setup, CI integration, and dorny/test-reporter wiring. **Conflict Resolution:** No conflict.
+- **PR [#303](https://github.com/bounswe/bounswe2026group8/pull/303): test: Add Espresso instrumented test infrastructure** — Espresso setup with API 34 emulator on ubuntu-22.04 and CI artifact upload. **Conflict Resolution:** No conflict.
+- **PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314): test: add RTL frontend tests for auth, forum, help requests, and profile pages** — React Testing Library unit tests for six core pages. **Conflict Resolution:** No conflict.
+- **PR [#315](https://github.com/bounswe/bounswe2026group8/pull/315): fix: resolve mobile build errors introduced by develop merge** — Fixed Kotlin compilation errors caused by conflicting changes from the develop merge. **Conflict Resolution:** No conflict.
+- **PR [#317](https://github.com/bounswe/bounswe2026group8/pull/317): test: add Playwright E2E tests for MVP acceptance scenarios** — TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request, and profile E2E scenarios. **Conflict Resolution:** No conflict.
+- **PR [#322](https://github.com/bounswe/bounswe2026group8/pull/322): test: add Espresso tests for forum, help request & profile flows** — Espresso instrumented tests for forum, help request, and profile activities. **Conflict Resolution:** No conflict.
+- **PR [#325](https://github.com/bounswe/bounswe2026group8/pull/325): fix: resolve all failing CI tests across backend, frontend, and Android** — Fixed backend xmlrunner output path, Vite server binding, and stale Android test selectors. **Conflict Resolution:** No conflict.
+- **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android** — Fixed Playwright selectors, duplicate Android string keys, and flaky Espresso assertions after hub-catalog merge. **Conflict Resolution:** No conflict.
+- **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation** — Fixed expertise display on web profile and resolved mobile expertise creation API key mismatch. **Conflict Resolution:** No conflict.
+- **PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346): docs: update all READMEs with complete setup** — Full setup documentation for web, backend, and mobile including seeding and default credentials. **Conflict Resolution:** No conflict.
+- **PR [#355](https://github.com/bounswe/bounswe2026group8/pull/355): ci: skip test jobs when merging to main** — Tests run on PRs; skipping redundant re-run on the merge commit to main saves CI time. **Conflict Resolution:** No conflict.
+
+**Reviewed / Merged**
+
+- **PR [#231](https://github.com/bounswe/bounswe2026group8/pull/231): Refactor Mobile Code by Extracting Shared Utility Functions** — Reviewed and merged.
+- **PR [#261](https://github.com/bounswe/bounswe2026group8/pull/261): Develop to Main Merge** — Reviewed and merged.
+- **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support** — Reviewed and merged.
+- **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage** — Reviewed and merged.
+- **PR [#277](https://github.com/bounswe/bounswe2026group8/pull/277): Implement Offline BLE Mesh Forum with Server Archive** — Reviewed and merged.
+- **PR [#306](https://github.com/bounswe/bounswe2026group8/pull/306): Implement Staff Roles** — Reviewed and merged.
+- **PR [#307](https://github.com/bounswe/bounswe2026group8/pull/307): feat: settings** — Reviewed and merged.
+- **PR [#309](https://github.com/bounswe/bounswe2026group8/pull/309): Fix BLE Write Race Condition and Serialize GATT Operations** — Reviewed and merged.
+- **PR [#312](https://github.com/bounswe/bounswe2026group8/pull/312): Add Speech Recognition Support for Forum and Help Requests** — Reviewed and merged.
+- **PR [#318](https://github.com/bounswe/bounswe2026group8/pull/318): feature: sos button added for offline forum** — Reviewed and merged.
+- **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system** — Reviewed and merged.
+- **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations** — Reviewed and merged.
+- **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section** — Reviewed and merged.
+- **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links** — Reviewed and merged.
+- **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery** — Reviewed and merged.
+- **PR [#357](https://github.com/bounswe/bounswe2026group8/pull/357): deploy.yml changed** — Reviewed and merged.
+- **PR [#361](https://github.com/bounswe/bounswe2026group8/pull/361): api-docs-fix** — Reviewed and merged.
+- **PR [#362](https://github.com/bounswe/bounswe2026group8/pull/362): api docs fixed** — Reviewed and merged.
 
 #### AI Transparency & Documentation
 
 ##### Tool Summary
 
-1. **[Tool Name]**  
-   [How the tool was used]
+1. **Claude Code (Anthropic)** — Used throughout the milestone for backend feature implementation (ExpertiseCategory model design, serializer nesting, notification routing logic), test writing (Playwright selectors, Espresso test structure), CI workflow debugging, and documentation drafting (README, wiki entries).
 
 ##### Prompts
 
-- [Link to prompts stored in the GitHub Wiki]
+- I don't have the full history of the prompts I used since Claude Code autocompacts long sessions.
 
 #### Individual Testing Efforts
 
-1. **[Test Name / Commit #ID]**  
-   [Brief explanation]
+1. **Playwright E2E infrastructure and test suite** ([PR #302](https://github.com/bounswe/bounswe2026group8/pull/302), [PR #317](https://github.com/bounswe/bounswe2026group8/pull/317)): Set up Playwright from scratch (configuration, CI integration, dorny/test-reporter), then wrote TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request creation/filtering, and profile update flows.
+2. **Espresso instrumented test infrastructure and test suite** ([PR #303](https://github.com/bounswe/bounswe2026group8/pull/303), [PR #322](https://github.com/bounswe/bounswe2026group8/pull/322)): Configured Espresso with API 34 emulator in CI (ubuntu-22.04, google_apis x86_64 snapshot), wrote `SignInActivityTest`, `DashboardActivityTest`, `ForumActivityTest`, `PostDetailActivityTest`, `HelpRequestListActivityTest`, `HelpRequestDetailActivityTest`, and `ProfileActivityTest`.
+3. **React Testing Library frontend tests** ([PR #314](https://github.com/bounswe/bounswe2026group8/pull/314)): Wrote unit tests for `SignInPage`, `SignUpPage`, `ForumPage`, `PostDetailPage`, `HelpRequestsPage`, `HelpRequestCreatePage`, and `ProfilePage` covering render correctness, form submission, API mocking, and routing behavior.
 
 #### Additional Information
 
-- [Additional notes, if any]
+- Maintained the CI pipeline throughout the milestone, resolving emulator boot race conditions (pinned to ubuntu-22.04), XML output path issues in the Django test runner, and Vite dev server binding problems that prevented Playwright from connecting.
 
 ---
 

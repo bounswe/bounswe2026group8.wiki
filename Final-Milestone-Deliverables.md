@@ -830,8 +830,6 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 **Created / Owned**
 
-- **PR [#229](https://github.com/bounswe/bounswe2026group8/pull/229): test: update CI pipeline to get test reports and add mobile tests back** — Overhauled CI deploy workflow to run all test layers and produce XML/HTML artifacts. 
-**Conflict Resolution:** No conflict.
 - **PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256): devops: add local Docker Compose setup with HTTP-only Nginx** — Local Nginx config exposing backend port 8000 for Android emulator access without production SSL. 
 **Conflict Resolution:** No conflict.
 - **PR [#260](https://github.com/bounswe/bounswe2026group8/pull/260): fix: default debug BASE_URL to emulator localhost** — Mobile debug build now points to the local emulator by default instead of production. 

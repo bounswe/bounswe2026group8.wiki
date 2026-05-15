@@ -1075,7 +1075,7 @@ After becoming more comfortable with integrated AI-assisted development workflow
 
 #### Individual Testing Efforts
 
-- Wrote the testing [TC-AUTH-002](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-002--login-with-valid-credentials) for logging in with valid credentials with @AhmetErdemBulut
+- Testing was done by Ahmet Erdem Bulut. Aside from local testing I don't have much to share.
 
 #### Additional Information
 

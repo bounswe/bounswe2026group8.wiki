@@ -129,7 +129,7 @@
 
 - **Substantially Addressed:**
 
-The following requirements are considered substantially addressed through the completed implementation, system design, and existing application flows. Some of these items are covered indirectly through related functionality rather than as separately isolated features or measured outcomes.
+     The following requirements are considered substantially addressed through the completed implementation, system design, and existing application flows. Some of these items are covered indirectly through related functionality rather than as separately isolated features or measured outcomes.
 
 - **1.1.6.1:** User contact needs are supported through help request comments, expert interaction, and available profile/contact information.
 - **2.1 Performance & Responsiveness:** The mobile and web implementations support the intended responsiveness and usability expectations through the completed application flows and asynchronous handling of background operations.

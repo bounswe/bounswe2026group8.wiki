@@ -689,17 +689,83 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 
 #### Pull Requests
 
-- **PR #[ID]: [PR Title]**  
-  [Brief explanation]  
-  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+**PR #231: Refactor Mobile Code by Extracting Shared Utility Functions**
+Refactored the Android codebase by extracting duplicated logic into shared utility classes (`TimeUtils`, `ErrorUtils`, `BadgeUtils`, `ImageUploadHelper`), removing duplicated code across ~7 adapters/activities and improving readability and consistency.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
 
-- **PR #[ID]: [PR Title]**  
-  [Brief explanation]  
-  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+**PR #276: Develop**
+Merged the `develop` branch into the feature branch to pull in the latest local development fixes.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
 
-- **PR #[ID]: [PR Title]**  
-  [Brief explanation]  
-  **Conflict Resolution:** [No conflict occurred / Explain how the conflict was resolved]
+**PR #277: Implement Offline BLE Mesh Forum with Server Archive**
+Introduced a fully functional offline communication system over BLE mesh with a gossip-based sync protocol, local post/comment storage, optional location sharing, an offline forum UI on Android, and a server-backed archive (web + mobile) for synced messages.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #309: Fix BLE Write Race Condition and Serialize GATT Operations**
+Fixed a critical race condition where a shared `CompletableDeferred` across peers caused dropped/corrupted writes. Introduced a global `writeMutex` to serialize GATT operations, scoped each deferred per write, and stabilized multi-peer mesh sync.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #312: Add Speech Recognition Support for Forum and Help Requests**
+Added speech-to-text input across forum post creation, help request creation, and comments with a microphone control, error/permission handling, and automatic field population — improving accessibility, especially in emergency scenarios.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #318: feature: sos button added for offline forum**
+Added an SOS button to the offline forum to let users quickly broadcast emergency messages over the mesh.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #336: Hub catalog changed**
+Made hubs globally available with a hierarchical country → city → district selection (district optional), replacing the prior limited hub catalog.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #357: deploy.yml changed**
+Updated `deploy.yml` to restart nginx during deployment so config changes are picked up reliably.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #360: api-docs fix introduced**
+Initial fix for API documentation that was not working in production.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #361: api-docs-fix**
+Follow-up adjustments to the API documentation deployment fix.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #362: api docs fixed**
+Updated API documentation URLs and ensured JSON format for both Swagger and ReDoc so the docs render correctly on production.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+## Reviewed PRs
+
+**PR #302: test: Add Playwright E2E test infrastructure**
+Set up Playwright E2E infrastructure for the frontend (config, chromium-only run, JUnit/HTML/GitHub reporters, smoke test) and added an `e2e` CI job that boots Postgres + Django + Vite together and gates the `deploy` job on it.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #303: test: Add Espresso instrumented test infrastructure**
+Set up Espresso instrumented testing for the Android project (deps, `BaseInstrumentedTest` with MockWebServer + token injection, smoke test) and added a CI emulator job (API 34, KVM, AVD caching) publishing results back to the PR.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #305: Feature/settings**
+Implemented the in-app settings feature allowing users to view and update available settings from the app interface.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #314: test: add RTL frontend tests for auth, forum, help requests, and profile pages**
+Added React Testing Library integration tests for five previously uncovered frontend pages and fixed a broken `SignInPage` test by mocking `react-i18next` with `en.json` key resolution. 95 tests pass across 9 suites with no regressions.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #317: test: add Playwright E2E tests for MVP acceptance scenarios**
+Added a full Playwright E2E suite covering the MVP acceptance scenarios against the real Django + Vite stack, with a shared `users.ts` helper for isolated per-run users and a CI step that seeds a test hub via `manage.py shell`.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #322: test: add Espresso tests for forum, help request & profile flows**
+Added Espresso UI tests for the forum, help request, and profile flows using MockWebServer, plus reliability fixes — revoking location permissions to avoid `getCurrentLocation()` hangs, stubbing `/hubs/` 404 to prevent mid-click reloads, per-test timeouts, and dropping the CI emulator to API 30 to keep input injection working.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #325: fix: resolve all failing CI tests across backend, frontend, and Android**
+Fixed five independent CI failures across the stack, including a production bug in expertise `PATCH` (stale `_VERIFICATION_RESET_FIELDS` reference after migration `0007`) and a `category_id` vs `category` mismatch in `ProfilePage.jsx`, plus assorted serializer, RTL mock, e2e isolation, and Android nullable-field fixes.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
+
+**PR #346: docs: update all READMEs with complete setup**
+Rewrote all four READMEs (root, backend, frontend, mobile) to give new contributors complete and accurate setup instructions — sample credentials, physical device setup via `local.properties`, exact Playwright/Espresso commands, full endpoint and page listings, and corrected env vars like `VITE_API_BASE`.
+**Conflict Resolution:** Solved the conflicts by reading the code and manually handled some parts if necessary.
 
 #### AI Transparency & Documentation
 

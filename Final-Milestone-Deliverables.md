@@ -655,11 +655,11 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 
 ##### Code-Related Issues
 
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
+- **Issue [#278](https://github.com/bounswe/bounswe2026group8/issues/278): Implement BLE Mesh Peer Discovery and Connection Management**  
+  The aim of the issue was implementing BLE discovery and establishing GATT server, which is the core of offline messaging.
 
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
+- **Issue [#282](https://github.com/bounswe/bounswe2026group8/issues/282): Implement speech recognition for forum and help requests **  
+  The aim of the issue was implementing speech recognition to make users easily post when they were not able to use their hands
 
 - **Issue #[ID]: [Issue Title]**  
   [Brief explanation]

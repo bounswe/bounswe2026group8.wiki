@@ -67,7 +67,7 @@
 | Mete Damar | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Asya Betül Keskin | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| Barış Öksüz | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Barış Öksüz | Implemented the offline messaging and speech recognition | [#277](https://github.com/bounswe/bounswe2026group8/issues/277), [#312](https://github.com/bounswe/bounswe2026group8/issues/312) |
 | İrem Önen | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 
 ---

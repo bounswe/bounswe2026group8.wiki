@@ -24,10 +24,10 @@
 
 ## 2. Project Documentation
 
-- **Final SRS:** [Link to SRS]
-- **Final Design:** [Link to UML Diagrams]
-- **Deployed Web App:** [Link to deployed web app]
-- **Mobile Release:** [Link to GitHub Release with `.apk`]
+- **Final SRS:** [[Link to SRS](https://github.com/bounswe/bounswe2026group8/wiki/Requirements)]
+- **Final Design:** [[Link to Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)], [[Link to Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)], [[Link to Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))] 
+- **Deployed Web App:** [[Link to deployed web app](https://emergencyhub.duckdns.org)]
+- **Mobile Release:** [[Link to GitHub Release with `.apk`](https://github.com/bounswe/bounswe2026group8/releases/tag/final-milestone)]
 
 ---
 

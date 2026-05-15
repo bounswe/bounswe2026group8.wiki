@@ -120,6 +120,16 @@
   - 1.1.7.2: The mobile app provides offline emergency/first-aid information.
   - 1.1.7.3: The mobile app provides emergency numbers and allows users to add or remove custom emergency contact labels.
   - 1.1.7.4: Emergency number labels can direct the user to the phone call flow.
+  - 1.1.8.1: The system provides a tutorial mode for new users to explore the application.
+  - 1.1.8.2: Tutorial mode allows users to navigate through predefined application scenarios.
+  - 1.1.8.3: Tutorial mode prevents users from interacting with registered users.
+  - 1.1.9.1: A staff dashboard is implemented with tools gated by the signed-in user’s staff role.
+  - 1.1.9.2: Moderators and admins can filter forum posts by moderation status and hide, remove, or restore them with required reasons.
+  - 1.1.9.3: Moderators and admins can list and delete help requests or help offers regardless of authorship, with a required reason.
+  - 1.1.9.4: Verification coordinators and admins can manage expertise claims by status and approve, reject, or reopen them.
+  - 1.1.9.5: Admins can manage user accounts, staff roles, suspensions, and reactivations.
+  - 1.1.9.6: Admins can list, create, rename, and delete hubs, with explicit confirmation required for deletion.
+  - 1.1.9.7: Privileged staff actions are recorded in an audit log, and admins can view the log using action and target-type filters.
   - 1.2.1: User data is stored through the backend database and protected through authentication and authorization mechanisms.
   - 1.2.2: Offline access to critical hub/emergency data is partially supported through mobile offline features.
   - 2.3.1: Offline-created mesh messages/posts are stored locally and synchronized when connectivity returns.
@@ -892,7 +902,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 ---
 
-### 5.2 Ahmet Hamza Çakmak
+### 5.3 Ahmet Hamza Çakmak
 
 #### Responsibilities
 

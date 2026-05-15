@@ -661,8 +661,8 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 - **Issue [#282](https://github.com/bounswe/bounswe2026group8/issues/282): Implement speech recognition for forum and help requests **  
   The aim of the issue was implementing speech recognition to make users easily post when they were not able to use their hands
 
-- **Issue #[ID]: [Issue Title]**  
-  [Brief explanation]
+- ** Issue [#337](https://github.com/bounswe/bounswe2026group8/issues/337): Updating the available hubs. **  
+  Updated the hub system for both covering all over the world and covering small portions instead of big ones.
 
 ##### Non-Code-Related Issues
 

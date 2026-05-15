@@ -177,6 +177,10 @@ curl -X POST "https://emergencyhub.duckdns.org/api/register" \
   }'
 }'
 ```
+- **The Response:**
+```bash
+{"message":"Account created successfully","user":{"id":172,"full_name":"Example User","email":"user@example.com","role":"STANDARD","staff_role":"NONE","neighborhood_address":null,"profile":{"phone_number":null,"blood_type":null,"emergency_contact_phone":null,"special_needs":null,"has_disability":false,"availability_status":"SAFE","bio":null,"preferred_language":null,"emergency_contact":null,"created_at":"2026-05-15T12:00:11.183609Z","updated_at":"2026-05-15T12:00:11.183626Z"},"resources":[],"expertise_fields":[],"hub":null}}
+```
 ## 5. Individual Contributions
 
 ### 5.1 [Team Member Name]

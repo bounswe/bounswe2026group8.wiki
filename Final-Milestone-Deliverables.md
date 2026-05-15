@@ -475,7 +475,7 @@ curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync/" \
   ]
 }
 ```
-If the response is an empty array, please change the post_id values inside the request and try again.
+- If the response is an empty array, please change the post_id values inside the request and try again.
 ---
 ### Scenario 4: View Badge Progress After Community Contributions
 

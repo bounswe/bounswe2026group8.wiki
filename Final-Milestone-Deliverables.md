@@ -483,7 +483,7 @@ If the response is an empty array, please change the post_id values inside the r
 - **Scenario Description:**
   After commenting on posts and responding to help requests, a user checks their badge progress dashboard to see which milestones they have reached and how close they are to the next level. Each entry shows the badge metadata (name, icon, description, max level) alongside the user-specific `current_level`, `current_progress`, and `next_level_goal`.
 
-  First → log in (here as `gosling@mail.com`, but any authenticated user works) and copy the `token` from the response:
+  First → log in:
   ```bash
   curl -X POST "https://emergencyhub.duckdns.org/api/login" \
     -H "Content-Type: application/json" \

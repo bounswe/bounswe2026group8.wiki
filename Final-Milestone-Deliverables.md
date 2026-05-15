@@ -24,10 +24,10 @@
 
 ## 2. Project Documentation
 
-- **Final SRS:** [[Link to SRS](https://github.com/bounswe/bounswe2026group8/wiki/Requirements)]
-- **Final Design:** [[Link to Sequence Diagrams](https://github.com/bounswe/bounswe2026group8/wiki/Sequence-Diagrams)], [[Link to Class Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Class-Diagram)], [[Link to Use Case Diagram](https://github.com/bounswe/bounswe2026group8/wiki/Use-Case-Diagram-(Final))] 
-- **Deployed Web App:** [[Link to deployed web app](https://emergencyhub.duckdns.org)]
-- **Mobile Release:** [[Link to GitHub Release with `.apk`](https://github.com/bounswe/bounswe2026group8/releases/tag/final-milestone)]
+- **Final SRS:** [Link to SRS]
+- **Final Design:** [Link to UML Diagrams]
+- **Deployed Web App:** [Link to deployed web app]
+- **Mobile Release:** [Link to GitHub Release with `.apk`]
 
 ---
 
@@ -127,20 +127,21 @@
   - 2.7.1: Multi-language UI support is implemented with localized resources for supported languages.
   - 2.7.2: Offline-related mobile screens provide visible entry points and status for offline functionality.
 
-- **Substantially Addressed:**
+- **In Progress:**
+  - **1.1.6.1 – User Interaction / Contact Flow:** The design is covered through help request comments, expert interaction, and profile/contact information, but a dedicated matched-user messaging flow was not separately tested as a complete feature.
+  - **2.1 Performance & Responsiveness:** The mobile and web implementations were designed to support responsive usage, including asynchronous background behavior, but numerical performance measurements were not conducted.
+  - **2.2 Availability & Resilience:** Offline, degraded-mode, local persistence, and synchronization behavior were included in the design and implementation, but resilience scenarios were not tested in detail.
+  - **2.3 Offline-First & Data Integrity:** Local persistence, timestamps, and backend synchronization were implemented to support offline-first behavior, but detailed conflict and consistency testing was not performed.
+  - **2.5 Security & Privacy:** Secure communication, authentication, authorization, and privacy-related visibility controls were included in the system design, but deeper deployment-level and storage-level verification was not separately performed.
+  - **2.6 Battery & Device Resource Efficiency:** The app was designed to reduce unnecessary background activity and support offline storage efficiently, but resource usage was not measured with explicit device-level tests.
+  - **2.8 Reliability of Critical Features:** Emergency-critical mobile and offline flows were implemented with timing-related support, but reliability under degraded scenarios was not separately tested.
+  - **2.9 Compatibility & Portability:** The Android implementation was designed to support common device and network conditions, but low-end device and constrained-network testing was not conducted separately.
+  - **1.1.3.5 – Forum Search / Discovery:** The forum already supports browsing and filtering behavior, which partially supports discovery needs, but a dedicated search-bar flow was not separately completed.
 
-     The following requirements are considered substantially addressed through the completed implementation, system design, and existing application flows. Some of these items are covered indirectly through related functionality rather than as separately isolated features or measured outcomes.
-
-   - 1.1.6.1: User contact needs are supported through help request comments, expert interaction, and available profile/contact information.
-   - 2.1 Performance & Responsiveness: The mobile and web implementations support the intended responsiveness and usability expectations through the completed application flows and asynchronous handling of background operations.
-   - 2.2 Availability & Resilience: Offline, degraded-mode, local persistence, and synchronization-related behavior are supported across key mobile flows.
-   - 2.3 Offline-First & Data Integrity: Offline data handling is supported through local persistence, timestamp-based information, and synchronization between local and backend states.
-   - 2.4 Scalability & Capacity: Scalability and higher-usage expectations are addressed at the architectural and backend-structure level.
-   - 2.5 Security & Privacy: Secure communication, sensitive-data protection, role-based access behavior, and privacy-related controls are supported through the existing backend, deployment, and visibility mechanisms.
-   - 2.6 Battery & Device Resource Efficiency: Resource-efficiency expectations are partially covered through background-efficiency choices, offline storage behavior, and reduced unnecessary background activity.
-   - 2.8 Reliability of Critical Features: Emergency-critical flows and timing-related information are supported through the mobile/offline sections and implemented data model.
-   - 2.9 Compatibility & Portability: The application is implemented for Android mobile usage and supports core flows across common constrained usage conditions.
-   - 1.1.3.5: Forum discovery needs are generally aligned with the existing forum browsing and filtering functionality.
+- **Not Started:**
+  - **2.4 Scalability & Capacity:** The backend and hub-based system structure were designed with scalability in mind, but load, concurrency, burst-traffic, and extreme-usage tests were not conducted.
+  - **2.5.5 – Privacy in Crisis:** Existing privacy and visibility-related mechanisms partially align with this requirement, but a dedicated crisis-specific privacy mode was not implemented as a separate feature.
+  - **2.6.2 – Low Power Mode:** The implementation includes some efficiency-oriented choices, but a dedicated low-power mode was not implemented as a separate feature.
 
 ---
 

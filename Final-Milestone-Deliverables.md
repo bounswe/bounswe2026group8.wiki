@@ -63,7 +63,7 @@
 |---|---|---|
 | Ahmet Erdem Bulut | Expert role system, category-based FCM notifications, full test infrastructure (Playwright/Espresso/RTL), README documentation. | [PR #262](https://github.com/bounswe/bounswe2026group8/pull/262), [PR #317](https://github.com/bounswe/bounswe2026group8/pull/317), [Issue #243](https://github.com/bounswe/bounswe2026group8/issues/243), [Issue #245](https://github.com/bounswe/bounswe2026group8/issues/245) |
 | Ahmet Hamza Çakmak | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| Ahmet Cem Çalık | Badge system, language support, offline information systems. | [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320)), [PR #263](https://github.com/bounswe/bounswe2026group8/pull/263) |
+| Ahmet Cem Çalık | Badge system, language support, offline information systems. | [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320), [PR #263](https://github.com/bounswe/bounswe2026group8/pull/263) |
 | Mete Damar | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Asya Betül Keskin | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |

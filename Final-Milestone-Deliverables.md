@@ -63,7 +63,7 @@
 |---|---|---|
 | Ahmet Erdem Bulut | Expert role system, category-based FCM notifications, full test infrastructure (Playwright/Espresso/RTL), README documentation. | [PR #262](https://github.com/bounswe/bounswe2026group8/pull/262), [PR #317](https://github.com/bounswe/bounswe2026group8/pull/317), [Issue #243](https://github.com/bounswe/bounswe2026group8/issues/243), [Issue #245](https://github.com/bounswe/bounswe2026group8/issues/245) |
 | Ahmet Hamza Çakmak | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
-| Ahmet Cem Çalık | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ahmet Cem Çalık | Badge system, language support. | [PR #320]([#320](https://github.com/bounswe/bounswe2026group8/pull/320)), [PR #263](https://github.com/bounswe/bounswe2026group8/pull/263) |
 | Mete Damar | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Asya Betül Keskin | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
@@ -1028,40 +1028,40 @@ After becoming more comfortable with integrated AI-assisted development workflow
 ##### Code-Related
 
 - Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237): Language Support
-* Implementing the language support on backend and frontend.
+    - Implementing the language support on backend and frontend.
 - Issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92): Offline Features
-* Creating the offline features pages aside from the map.
+    - Creating the offline features pages aside from the map.
 - Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Badge System
-* Creating the badge system on backend and frontend.
+    - Creating the badge system on backend and frontend.
 
 ##### Non-Code-Related
 
 - Issue [#31](https://github.com/bounswe/bounswe2026group8/issues/31): Glossary
-* Created a dedicated Glossary page on the repository Wiki that defines key terms, definitions and terminology.
+    - Created a dedicated Glossary page on the repository Wiki that defines key terms, definitions and terminology.
 
 #### Pull Requests
 
 **Created / Owned**
 
 - PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): Badge System
-* Creating the web pages and layouts of badges appearing on the users own profile page and other users viewed profile pages.
-* Creating the web page of the users acquired badges.
-* Implementing the backend logic for only top 3 leveled badges to appear on the profile. Also implementing the badge acquiring logic in the backend.
-* Creating the database and migrations for badges.
+    - Creating the web pages and layouts of badges appearing on the users own profile page and other users viewed profile pages.
+    - Creating the web page of the users acquired badges.
+    - Implementing the backend logic for only top 3 leveled badges to appear on the profile. Also implementing the badge acquiring logic in the backend.
+    - Creating the database and migrations for badges.
 - PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Language Support
-* Integrated the i18n language localization for the web pages.
-* Created the language .json files for English, Turkish, Spanish and Chinese.
-* Implemented the functionalities for changing languages across all web pages via a button that persist regardless of the open page.
+    - Integrated the i18n language localization for the web pages.
+    - Created the language .json files for English, Turkish, Spanish and Chinese.
+    - Implemented the functionalities for changing languages across all web pages via a button that persist regardless of the open page.
 - PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210): Offline Pages
-* Created the text and images to be displayed on First Aid information pages. Also created the pages for these on mobile.
-* Implemented the emergency numbers page on mobile. Also implemented the local database access and storage for emergency numbers.
+    - Created the text and images to be displayed on First Aid information pages. Also created the pages for these on mobile.
+    - Implemented the emergency numbers page on mobile. Also implemented the local database access and storage for emergency numbers.
 
 **Reviewed / Merged**
 
 - PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI/UX
-* Reviewed and merged the PR for organizing the web pages layouts.
+    - Reviewed and merged the PR for organizing the web pages layouts.
 - PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial
-* Reviewed and merged the PR for the tutorial feature.
+    - Reviewed and merged the PR for the tutorial feature.
 
 #### AI Transparency & Documentation
 

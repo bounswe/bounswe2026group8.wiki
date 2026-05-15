@@ -1004,6 +1004,69 @@ Before starting to use AI-assisted tools such as CODEX within VS Code, I mainly 
 
 After becoming more comfortable with integrated AI-assisted development workflows, I was able to contribute more actively to implementation tasks. This explains the noticeable increase in my code production during the later stages of the project compared to earlier periods.
 
+---
+
+### 5.4 Ahmet Cem Çalık
+
+#### Responsibilities
+
+- Primary owner of the Badge feature across frontend and backend
+- Primary owner of the Language Support system across frontend and backend.
+- Responsible for creating the English and Turkish translations and naming of the buttons, layout and badges. Also created the Chinese and Spanish language .json files with AI translation tools.
+- Primary writer of offline information and emergency numbers pages and organization of the said informations on web and mobile.
+
+#### Main Contributions
+
+- Implemented the **language support, translation and i18n localization of the language support** on frontend and backend (PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263)).
+- Created the glossary page on the wiki page.
+- Created the **backbone, implementation and database integration of the badge system**. Integrated the badge system in the backend and frontend (PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320)).
+- Created the main structure of the **offline information system**. Fully implemented the said system on mobile (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
+- Implemented the emergency numbers page and all the necessities for storing the numbers in device storage (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237) language
+- Issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92) offline
+- Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296) badge
+
+##### Non-Code-Related
+
+- Issue [#31](https://github.com/bounswe/bounswe2026group8/issues/31) Created a dedicated Glossary page on the repository Wiki that defines key terms, definitions and terminology.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320) badge
+- PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263) language
+- PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210) offline pages
+
+**Reviewed / Merged**
+
+- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308) UI
+- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313) tutorial
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- I have only used the Gemini web page for helping on coding. No integrated agents or automated code editing tools were used and all the generated code of the AI was read carefully before being used.
+
+##### Prompts
+
+- Sadly I don't keep the chats on the web page to keep everything clean.
+
+#### Individual Testing Efforts
+
+- Wrote the testing [TC-AUTH-002](https://github.com/bounswe/bounswe2026group8/wiki/Example-Acceptance-Tests#tc-auth-002--login-with-valid-credentials) for logging in with valid credentials with @AhmetErdemBulut
+
+#### Additional Information
+
+Took the notes for [Weekly Meeting 8](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-8-(06.04.2026)), although did not create a dedicated issue for it. Also created the lab reports [9](https://github.com/bounswe/bounswe2026group8/wiki/Lab-9-Report-%2830.04.2026%29) and [10](https://github.com/bounswe/bounswe2026group8/wiki/Lab-10-Report-%2807.05.2026%29).
+
+Helped creating the narrative and flow of the both presentations. Also took role of the main presenter/narrator in both demos.
 
 ---
 

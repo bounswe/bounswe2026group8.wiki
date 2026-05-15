@@ -158,57 +158,255 @@
 
 ---
 
-### Scenario 1: Expert Takes On a Help Request
+### Scenario 1: Create a Help Request with Location
 
-- **Endpoint:** `POST /api/help-requests/{id}/take-on`
+- **Endpoint:** `POST /api/help-requests/`
 
-- **Scenario Description:**  
-  An expert user with a matching expertise category claims responsibility for an open help request, transitioning its status to `EXPERT_RESPONDING` and becoming the assigned expert.
+- **Scenario Description:**
+  A standard user in the Kadıköy hub creates a high-urgency `MEDICAL` help request for an injured elderly neighbor, attaching GPS coordinates and a location note so that nearby medical experts can see exactly where to respond.
+
+  First -> 
+  ```bash
+  curl -X POST "https://emergencyhub.duckdns.org/api/login" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "ahmet.yilmaz@example.com",
+    "password": "EmHub2026!"
+  }'
+  ```
+  Take the token and insert 
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/42/take-on" \
-  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjd9.abc123"
+curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/" \
+  -H "Authorization: Bearer <INSERT_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "hub": 15,
+    "category": "MEDICAL",
+    "urgency": "HIGH",
+    "title": "Elderly neighbor needs medical assistance",
+    "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
+    "latitude": 40.9902,
+    "longitude": 29.0271,
+    "location_text": "Kadıköy, Moda district, near the park entrance"
+  }'
 ```
 
 - **The Response:**
 
 ```json
 {
-  "id": 42,
-  "hub": 3,
-  "hub_name": "Kadıköy Emergency Hub",
+  "id": 25,
+  "hub": 15,
+  "hub_name": "Istanbul / Kadikoy, Turkey",
   "category": "MEDICAL",
   "urgency": "HIGH",
   "author": {
-    "id": 15,
-    "username": "concerned_neighbor",
-    "role": "STANDARD"
+    "id": 84,
+    "full_name": "Ahmet Yılmaz",
+    "email": "ahmet.yilmaz@example.com",
+    "role": "STANDARD",
+    "staff_role": "NONE",
+    "neighborhood_address": "Istanbul / Kadikoy, Turkey",
+    "profile": {
+      "phone_number": null,
+      "blood_type": null,
+      "emergency_contact_phone": null,
+      "special_needs": null,
+      "has_disability": false,
+      "availability_status": "SAFE",
+      "bio": "Ahmet Yılmaz — community member in Istanbul / Kadikoy, Turkey.",
+      "preferred_language": "Turkish",
+      "emergency_contact": null,
+      "created_at": "2026-05-13T14:25:03.541282Z",
+      "updated_at": "2026-05-13T14:25:03.869379Z"
+    },
+    "resources": [],
+    "expertise_fields": [],
+    "hub": {
+      "id": 15,
+      "name": "Istanbul / Kadikoy, Turkey",
+      "slug": "istanbul-kadikoy",
+      "country": "Turkey",
+      "city": "İstanbul",
+      "district": "Kadıköy"
+    }
   },
   "title": "Elderly neighbor needs medical assistance",
   "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
   "image_urls": [],
-  "latitude": 40.9902,
-  "longitude": 29.0271,
-  "location_text": "Kadıköy, Moda district",
-  "status": "EXPERT_RESPONDING",
+  "latitude": "40.990200",
+  "longitude": "29.027100",
+  "location_text": "Kadıköy, Moda district, near the park entrance",
+  "status": "OPEN",
   "comment_count": 0,
-  "assigned_expert": {
-    "id": 7,
-    "username": "dr_ayse_expert",
-    "role": "EXPERT"
-  },
-  "assigned_expert_username": "Dr. Ayşe Kaya",
-  "assigned_at": "2026-05-15T14:23:01Z",
+  "assigned_expert": null,
+  "assigned_expert_username": null,
+  "assigned_at": null,
   "resolved_at": null,
-  "is_expert_responding": true,
-  "created_at": "2026-05-15T13:45:00Z",
-  "updated_at": "2026-05-15T14:23:01Z"
+  "is_expert_responding": false,
+  "created_at": "2026-05-15T12:31:50.570335Z",
+  "updated_at": "2026-05-15T12:31:50.570347Z"
 }
 ```
 
 ---
+
+### Scenario 2: Expert Takes On a Help Request
+
+- **Endpoint:** `POST /api/help-requests/{id}/take-on/`
+
+- **Scenario Description:**
+  Dr. Sarah Tabip — an `EXPERT` with approved `First Aid` and `Doctor/Nurse` expertise (both mapping to the `MEDICAL` help-request category) — claims responsibility for the open help request created in Scenario 1. The request transitions from `OPEN` to `EXPERT_RESPONDING` and she is recorded as the assigned expert.
+
+  First -> 
+  ```bash
+  curl -X POST "https://emergencyhub.duckdns.org/api/login" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "sarah.tabip@example.com",
+    "password": "EmHub2026!"
+  }'
+  ```
+  Take the token and insert. Other than this, copy the value of "id" from the previous help request response and insert in the url. 
+
+
+- **The Request:**
+
+```bash
+curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/{id}/take-on/" \
+  -H "Authorization: Bearer <INSERT_TOKEN>"
+```
+
+- **The Response:**
+
+```json
+{
+  "id": 25,
+  "hub": 15,
+  "hub_name": "Istanbul / Kadikoy, Turkey",
+  "category": "MEDICAL",
+  "urgency": "HIGH",
+  "author": {
+    "id": 84,
+    "full_name": "Ahmet Yılmaz",
+    "email": "ahmet.yilmaz@example.com",
+    "role": "STANDARD",
+    "staff_role": "NONE",
+    "neighborhood_address": "Istanbul / Kadikoy, Turkey",
+    "profile": {
+      "phone_number": null,
+      "blood_type": null,
+      "emergency_contact_phone": null,
+      "special_needs": null,
+      "has_disability": false,
+      "availability_status": "SAFE",
+      "bio": "Ahmet Yılmaz — community member in Istanbul / Kadikoy, Turkey.",
+      "preferred_language": "Turkish",
+      "emergency_contact": null,
+      "created_at": "2026-05-13T14:25:03.541282Z",
+      "updated_at": "2026-05-13T14:25:03.869379Z"
+    },
+    "resources": [],
+    "expertise_fields": [],
+    "hub": {
+      "id": 15,
+      "name": "Istanbul / Kadikoy, Turkey",
+      "slug": "istanbul-kadikoy",
+      "country": "Turkey",
+      "city": "İstanbul",
+      "district": "Kadıköy"
+    }
+  },
+  "title": "Elderly neighbor needs medical assistance",
+  "description": "My neighbor (80F) fell and cannot move her arm. She is conscious but in pain.",
+  "image_urls": [],
+  "latitude": "40.990200",
+  "longitude": "29.027100",
+  "location_text": "Kadıköy, Moda district, near the park entrance",
+  "status": "EXPERT_RESPONDING",
+  "comment_count": 0,
+  "assigned_expert": {
+    "id": 90,
+    "full_name": "Dr. Sarah Tabip",
+    "email": "sarah.tabip@example.com",
+    "role": "EXPERT",
+    "staff_role": "NONE",
+    "neighborhood_address": "Istanbul / Kadikoy, Turkey",
+    "profile": {
+      "phone_number": null,
+      "blood_type": null,
+      "emergency_contact_phone": null,
+      "special_needs": null,
+      "has_disability": false,
+      "availability_status": "SAFE",
+      "bio": "Dr. Sarah Tabip — community member in Istanbul / Kadikoy, Turkey.",
+      "preferred_language": "Turkish",
+      "emergency_contact": null,
+      "created_at": "2026-05-13T14:25:05.558568Z",
+      "updated_at": "2026-05-13T14:25:05.898285Z"
+    },
+    "resources": [],
+    "expertise_fields": [
+      {
+        "id": 29,
+        "category": {
+          "id": 13,
+          "name": "First Aid",
+          "help_request_category": "MEDICAL",
+          "translations": {}
+        },
+        "certification_level": "ADVANCED",
+        "certification_document_url": null,
+        "verification_status": "APPROVED",
+        "reviewed_by_id": null,
+        "reviewed_by_name": null,
+        "reviewed_at": "2026-05-13T14:25:05.901644Z",
+        "verification_note": "Seeded.",
+        "created_at": "2026-05-13T14:25:05.904962Z",
+        "updated_at": "2026-05-13T14:25:05.904970Z"
+      },
+      {
+        "id": 30,
+        "category": {
+          "id": 14,
+          "name": "Doctor/Nurse",
+          "help_request_category": "MEDICAL",
+          "translations": {}
+        },
+        "certification_level": "ADVANCED",
+        "certification_document_url": null,
+        "verification_status": "APPROVED",
+        "reviewed_by_id": null,
+        "reviewed_by_name": null,
+        "reviewed_at": "2026-05-13T14:25:05.905947Z",
+        "verification_note": "Seeded.",
+        "created_at": "2026-05-13T14:25:05.907648Z",
+        "updated_at": "2026-05-13T14:25:05.907656Z"
+      }
+    ],
+    "hub": {
+      "id": 15,
+      "name": "Istanbul / Kadikoy, Turkey",
+      "slug": "istanbul-kadikoy",
+      "country": "Turkey",
+      "city": "İstanbul",
+      "district": "Kadıköy"
+    }
+  },
+  "assigned_expert_username": "Dr. Sarah Tabip",
+  "assigned_at": "2026-05-15T12:32:33.851408Z",
+  "resolved_at": null,
+  "is_expert_responding": true,
+  "created_at": "2026-05-15T12:31:50.570335Z",
+  "updated_at": "2026-05-15T12:31:50.570347Z"
+}
+```
+
+---
+
 
 ### Scenario 2: Mobile Device Syncs Offline Mesh Messages
 

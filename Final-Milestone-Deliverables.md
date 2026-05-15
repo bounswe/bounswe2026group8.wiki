@@ -408,32 +408,57 @@ curl -X POST "https://emergencyhub.duckdns.org/api/help-requests/{id}/take-on/" 
 ---
 
 
-### Scenario 2: Mobile Device Syncs Offline Mesh Messages
+### Scenario 3: Mobile Device Syncs Offline Mesh Messages
 
-- **Endpoint:** `POST /api/mesh-messages/sync`
+- **Endpoint:** `POST /api/mesh-messages/sync/`
 
-- **Scenario Description:**  
-  A mobile user who was offline during an emergency reconnects and uploads a batch of posts and comments that were created while offline, so they become visible to others in the community.
+- **Scenario Description:**
+  A mobile user who was offline during an emergency reconnects and batch-uploads the posts and comments their device authored while disconnected. The server stores each row keyed by the UUID the mobile generated, so the call is idempotent — already-uploaded ids are skipped silently and the response lists only the newly accepted ids.
+
+  First → log in as the standard user and copy the `token` from the response:
+  ```bash
+  curl -X POST "https://emergencyhub.duckdns.org/api/login" \
+    -H "Content-Type: application/json" \
+    -d '{
+      "email": "ahmet.yilmaz@example.com",
+      "password": "EmHub2026!"
+    }'
+  ```
+  Paste the token in place of `<INSERT_TOKEN>` below.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync" \
-  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIzfQ.xyz789" \
+curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync/" \
+  -H "Authorization: Bearer <INSERT_TOKEN>" \
   -H "Content-Type: application/json" \
   -d '{
     "messages": [
       {
-        "id": "offline-msg-a1b2c3",
-        "content": "Water distribution active at main square near the fountain.",
-        "timestamp": "2026-05-15T10:30:00Z",
+        "id": "offline-msg-7f3e9b21",
+        "author_device_id": "device-ahmet-pixel-001",
+        "author_display_name": "Ahmet Yılmaz",
+        "body": "Water distribution active at main square near the fountain.",
+        "title": "Water distribution at main square",
+        "post_type": "OFFER_HELP",
+        "created_at": 1778841000000,
+        "received_at": 1778841000000,
+        "ttl_hours": 72,
+        "hop_count": 0,
+        "latitude": 40.9902,
+        "longitude": 29.0271,
         "parent_post_id": null
       },
       {
-        "id": "offline-msg-d4e5f6",
-        "content": "Confirmed still active as of 10:45.",
-        "timestamp": "2026-05-15T10:45:00Z",
-        "parent_post_id": "offline-msg-a1b2c3"
+        "id": "offline-msg-c82a4d50",
+        "author_device_id": "device-ahmet-pixel-001",
+        "author_display_name": "Ahmet Yılmaz",
+        "body": "Confirmed still active as of 10:45.",
+        "created_at": 1778841900000,
+        "received_at": 1778841900000,
+        "ttl_hours": 72,
+        "hop_count": 1,
+        "parent_post_id": "offline-msg-7f3e9b21"
       }
     ]
   }'
@@ -444,68 +469,11 @@ curl -X POST "https://emergencyhub.duckdns.org/api/mesh-messages/sync" \
 ```json
 {
   "accepted": [
-    "offline-msg-a1b2c3",
-    "offline-msg-d4e5f6"
+    "offline-msg-7f3e9b21",
+    "offline-msg-c82a4d50"
   ]
 }
 ```
-
----
-
-### Scenario 3: View Badge Progress After Community Contributions
-
-- **Endpoint:** `GET /api/badges/my-badges`
-
-- **Scenario Description:**  
-  After resolving several help requests and creating forum posts, an expert user checks their badge progress dashboard to see which milestones they have reached and how far they are from the next level.
-
-- **The Request:**
-
-```bash
-curl -X GET "https://emergencyhub.duckdns.org/api/badges/my-badges" \
-  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjd9.abc123"
-```
-
-- **The Response:**
-
-```json
-[
-  {
-    "id": 1,
-    "badge_name": "First Responder",
-    "badge_icon": "🚑",
-    "badge_description": "Awarded for responding to help requests as an expert.",
-    "current_level": 2,
-    "current_progress": 7,
-    "max_level": 5,
-    "next_level_goal": 10,
-    "is_max_level": false
-  },
-  {
-    "id": 2,
-    "badge_name": "Forum Contributor",
-    "badge_icon": "💬",
-    "badge_description": "Awarded for creating forum posts.",
-    "current_level": 1,
-    "current_progress": 3,
-    "max_level": 5,
-    "next_level_goal": 5,
-    "is_max_level": false
-  },
-  {
-    "id": 3,
-    "badge_name": "Community Voice",
-    "badge_icon": "🗳️",
-    "badge_description": "Awarded for casting votes on forum posts.",
-    "current_level": 1,
-    "current_progress": 1,
-    "max_level": 5,
-    "next_level_goal": 5,
-    "is_max_level": false
-  }
-]
-```
-
 ---
 
 ### Scenario 4: Create a Help Request with Location and Image

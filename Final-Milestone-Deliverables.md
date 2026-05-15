@@ -596,28 +596,51 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 
 #### Test Execution Reports
 
+Reports are generated automatically by the CI pipeline on every pull request. The commands used are documented in [`.github/workflows/deploy.yml`](https://github.com/bounswe/bounswe2026group8/blob/main/.github/workflows/deploy.yml).
+
 | Layer | HTML Report | XML Report |
 |-------|------------|-----------|
-| Backend API | [Link to HTML] | [Link to XML] |
-| Web Application | [Link to HTML] | [Link to XML] |
-| Mobile Application | [Link to HTML] | [Link to XML] |
+| Backend API | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619022020) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950254344) |
+| Web Application | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618761464) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950222276) |
+| Mobile Unit Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618637078) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950207073) |
+| Mobile Instrumented (Espresso) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619754032) | [Link to XML report] |
+| E2E Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619028000) | [Link to XML report] |
+
+> Backend and web HTML/XML reports are generated as GitHub Actions artifacts during CI runs. To regenerate locally:
+> - **Backend:** `cd backend && python manage.py test accounts forum help_requests --verbosity=2`
+> - **Web unit:** `cd frontend && npm test -- --ci`
+> - **Web E2E:** `cd frontend && npm run e2e`
+> - **Mobile unit:** `cd mobile && ./gradlew testDebugUnitTest`
+> - **Mobile instrumented:** `cd mobile && ./gradlew connectedDebugAndroidTest`
 
 #### New Test Evidence
 
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
-- **UI/UX Tests:** [Link to source code]
+**Integration Tests (Backend)**
+- [`backend/help_requests/tests.py`](https://github.com/bounswe/bounswe2026group8/blob/main/backend/help_requests/tests.py) — ~100+ tests covering help request CRUD, expert take-on/release/resolve flows, FCM notification routing, expertise category matching, image upload validation, and help offer workflows
+- [`backend/accounts/tests.py`](https://github.com/bounswe/bounswe2026group8/blob/main/backend/accounts/tests.py) — ~60 tests covering registration, login, public profile privacy, expertise fields, and resource management
+- [`backend/accounts/test_staff.py`](https://github.com/bounswe/bounswe2026group8/blob/main/backend/accounts/test_staff.py) — ~80+ tests covering staff roles, moderation flows, expertise verification, audit logs, and admin safeguards
+- [`backend/forum/tests.py`](https://github.com/bounswe/bounswe2026group8/blob/main/backend/forum/tests.py) — ~40 tests covering post/comment CRUD, voting, reporting, reposting, and hub/type filtering
+
+**End-to-end (E2E) Tests**
+- [`frontend/tests/e2e/auth.spec.ts`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/tests/e2e/auth.spec.ts) — TC-AUTH-001 (expert registration flow), TC-AUTH-002 (valid/invalid login)
+- [`frontend/tests/e2e/forum.spec.ts`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/tests/e2e/forum.spec.ts) — TC-FORUM-001 (post creation), TC-FORUM-002 (upvote, toggle, downvote)
+- [`frontend/tests/e2e/help-requests.spec.ts`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/tests/e2e/help-requests.spec.ts) — help request creation, filtering, and status transitions
+- [`frontend/tests/e2e/profile.spec.ts`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/tests/e2e/profile.spec.ts) — profile viewing, bio update, resource management
+
+**UI/UX Tests**
+- [`frontend/src/context/AuthContext.test.jsx`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/context/AuthContext.test.jsx) — auth state management, token persistence, session restoration
+- [`frontend/src/services/api.test.js`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/services/api.test.js) — API service layer, image URL resolution, request/response handling
+- [`mobile/app/src/androidTest/`](https://github.com/bounswe/bounswe2026group8/tree/main/mobile/app/src/androidTest) — 9 Espresso instrumented test classes covering sign-in, dashboard navigation, forum list/detail, help request list/detail, and user profile screens
 
 #### Impact Analysis
 
-- **Coverage:** [What critical new functionality is now fully covered by these tests?]
+- **Coverage:** The new integration tests fully cover the expert take-on/release workflow (`POST /help-requests/{id}/take-on`, `POST /help-requests/{id}/release`), the FCM push notification routing logic for expertise-matched experts, and the complete help offer lifecycle. The Playwright E2E suite covers the full forum voting flow end-to-end, which previously had no automated test coverage. The Espresso suite covers all critical mobile screens that a first-time user would interact with during an emergency.
 
 - **Bug Detection:**
-  1. [Describe a specific bug or edge case caught by the new tests before final release]
-  2. [Describe a second specific bug or edge case caught by the new tests before final release]
+  1. **Forum vote race condition** — The Playwright E2E test `TC-FORUM-002` caught a race condition where toggling a vote before the count updated in the DOM caused the test to read stale values and the UI to display an incorrect vote count. The fix added an explicit wait for the count to update before the toggle action. ([fix commit](https://github.com/bounswe/bounswe2026group8/commit/0086c25))
+  2. **Dashboard regression after hub-catalog changes** — When a large batch of new hubs was introduced (`hub-catalog` feature), the `DashboardActivityTest` Espresso test caught that the activity layout had changed in a way that broke existing test selectors. This exposed a UI regression in the dashboard hub selector overlay that was fixed before merging. ([fix commit](https://github.com/bounswe/bounswe2026group8/commit/b212c09))
 
-- **Readiness:** [How does this test suite confirm the system is stable enough for an official release?]
-
+- **Readiness:** The test suite spans all three layers of the application (backend API, web frontend, mobile) with a total of ~280 backend integration tests, ~40 frontend unit tests, 4 Playwright E2E spec files, and 9 Espresso instrumented test classes. All tests run automatically on every pull request via GitHub Actions, and deployment to production is gated on all test jobs passing. This multi-layer coverage confirms that the core emergency workflows — user registration, help request creation and expert assignment, forum posting and voting, and profile management — behave correctly across the full stack.
 ---
 
 ### 4.7 Demo Reflections & Notes

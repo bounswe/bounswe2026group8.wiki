@@ -12,7 +12,7 @@
 ## What Could Have Been Done Differently
 
 - **Cross-platform integration testing should have started earlier.** Backend, frontend, and mobile subgroups worked in parallel for most of the semester. Late-stage integration revealed compatibility issues (API contract mismatches, token handling differences) that consumed time better spent on feature quality.
-- **Mobile feature parity with web lagged behind.** Several web features (e.g., full forum filtering, profile editing) were not fully mirrored in the mobile app by the demo. A shared feature backlog tracked per platform from the start would have made gaps visible sooner.
+- **Mobile feature parity with web lagged behind.** Several web features (e.g., full forum filtering, profile editing) were not fully mirrored in the mobile app close to the deadline. A shared feature backlog tracked per platform from the start would have made gaps visible sooner.
 - **Deployment environment should have been validated earlier.** Final deployment issues (Firebase credential mounting, Nginx TLS config, environment variable propagation) surfaced close to the deadline and created unnecessary pressure.
 - **More structured inter-subgroup syncs.** Async communication via GitHub Issues and PRs worked reasonably well but occasional misalignments — especially around API response shapes — suggest that weekly cross-subgroup standups would have helped.
 - **Test coverage planning was reactive.** Most tests were written after features were complete. A test-first or test-alongside approach, especially for the help request flow, would have caught edge cases (e.g., status transition guards, notification fallback behavior) earlier.

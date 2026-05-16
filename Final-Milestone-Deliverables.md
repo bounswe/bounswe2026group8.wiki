@@ -36,22 +36,29 @@
 ### Executive Summary
 
 1. **Project Status Summary:**  
-   The project reached its final milestone with the main web, backend, and mobile components implemented. The system provides core disaster-preparedness features such as user authentication, forum posts, help requests, help offers, expert/general user distinction, and offline-oriented mobile access.
+   The project reached its final milestone with all three platform components — web application, backend API, and Android mobile app — implemented and deployed. The system delivers core disaster-preparedness features: hub-scoped user authentication, a community forum with voting and moderation, an expert-matched help request workflow with FCM push notifications, help offer management, an offline mesh communication channel, a badge system, and multilingual (TR/EN) support. The backend serves a live PostgreSQL database at the production URL and the Android APK is publicly released as v1.0.
 
 2. **Deliverable Status:**  
-   The final deliverables include the deployed web application, backend API, mobile APK release, final SRS, design diagrams, test reports, and project documentation.
+   All planned deliverables were completed:
+   - Deployed web application (React + Nginx, production URL)
+   - Deployed backend REST API (Django/DRF, OpenAPI 3.1 schema at `/api/docs/`)
+   - Android APK — [GitHub Release v1.0](https://github.com/bounswe/bounswe2026group8/releases/tag/v1.0)
+   - Final SRS (updated to reflect implemented features)
+   - Architecture and UML design diagrams
+   - Automated test suite: 38 backend suites, 4 Android unit suites, frontend RTL + Playwright E2E
+   - Project documentation: READMEs, wiki pages, credentials PDF
 
 3. **Final Release Notes:**  
-   The final release includes authentication flows, forum functionality, help request and help offer workflows, notification-related features, localization improvements, and mobile support for key emergency hub features.
+   Release v1.0 covers: JWT-based authentication with role distinction (standard / expert / staff / admin), forum posts with types (information, question, urgent), voting, reposting, and staff moderation; help requests with expert-category matching, FCM notification routing, image upload, status lifecycle (open → expert responding → resolved), and help offers; push notifications via Firebase; Turkish/English localization on both web and mobile; offline Bluetooth mesh messaging; gathering point display; and a badge/achievement system.
 
 4. **Process Improvements:**  
-   Throughout the project, the team improved its Git workflow, issue/PR tracking, subgroup coordination, documentation quality, and testing practices.
+   Compared to earlier milestones, the team adopted more consistent practices in the final sprint: all features went through PR review before merging to `develop`, CI runs (lint, unit tests, E2E) were required to pass before merge, and cross-subgroup API contract changes were communicated via GitHub Issues rather than discovered at integration time. Documentation — READMEs, wiki, and inline API descriptions — was treated as a deliverable rather than an afterthought.
 
 5. **Final Milestone Demo Reflections:**  
-   The demo showed that the main user flows are functional across the project components. It also helped the team identify areas that could be polished further, especially in UI consistency, mobile feature completeness, and final deployment stability.
+   The demo received strongly positive feedback from the instructor, TAs, and guest attendees. The offline mesh scenario in particular was highlighted as one of the most impactful features of the project. Full reflections — what went well, what would be done differently, and key lessons — are documented on the **[Final Demo Reflections](https://github.com/bounswe/bounswe2026group8/wiki/Final-Demo-Reflections)** wiki page.
 
 6. **What Could Have Been Done Differently:**  
-   The team could have started integration and cross-platform testing earlier. More frequent synchronization between backend, frontend, and mobile subgroups would also have reduced last-minute compatibility issues.
+   Cross-platform integration testing should have started earlier in the semester; late-stage API contract mismatches between backend and mobile consumed time close to the deadline. Mobile feature parity with the web also lagged — a shared per-platform feature backlog from the start would have made gaps visible sooner. More structured weekly cross-subgroup syncs (rather than async-only communication) would have reduced integration friction. See the [Final Demo Reflections](https://github.com/bounswe/bounswe2026group8/wiki/Final-Demo-Reflections) page for a full breakdown.
 
 ---
 
@@ -667,7 +674,7 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 
 #### Reflections
 
-- [Link to wiki page containing reflections]
+- [Final Demo Reflections](https://github.com/bounswe/bounswe2026group8/wiki/Final-Demo-Reflections)
 
 ---
 

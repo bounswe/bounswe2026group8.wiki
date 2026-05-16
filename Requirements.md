@@ -62,6 +62,11 @@
     - 1.1.4.14 The system shall allow users to browse help offers filtered by category.
     - 1.1.4.15 The system shall allow the author of a help offer to delete it.
     - 1.1.4.16 The system shall send push notifications to experts in the same hub when a new help request is created.
+    - 1.1.4.17 The system shall allow an expert user to take on a help request if the request category matches the expert's approved expertise fields.
+    - 1.1.4.18 The system shall allow the assigned expert to release a help request they have previously taken on.
+    - 1.1.4.19 The system shall visibly indicate when a help request has an assigned expert or is being handled by an expert.
+    - 1.1.4.20 The system shall allow the author of a help request to mark the request as resolved regardless of whether an expert is currently assigned.
+    - 1.1.4.21 The system shall count a help request as completed expert help only if it is resolved while an expert is assigned to that request.
 
 
 - 1.1.5 Profile Preferences
@@ -98,6 +103,13 @@
     - 1.1.9.5 The system shall allow admins to list, search, and filter user accounts; change any user's staff role between None, Moderator, Verification Coordinator, and Admin; and suspend or reactivate any account with a required reason. Suspended accounts shall not be able to authenticate until reactivated.
     - 1.1.9.6 The system shall allow admins to list, create, rename, and delete hubs; deletion shall require an explicit confirmation as a safeguard.
     - 1.1.9.7 The system shall record every privileged staff action — moderation actions, verification decisions, staff-role changes, account suspensions/reactivations, and hub create/rename/delete — and shall allow admins to view this log filtered by action and target type; entries shall not be editable or deletable from any client.
+
+- 1.1.10 Rewards and Badges
+
+    - 1.1.10.1 The system shall track user contribution activity for reward purposes, including forum posts, comments, and completed expert help requests.
+    - 1.1.10.2 The system shall award contribution-based badges when users reach predefined thresholds for posts and comments.
+    - 1.1.10.3 The system shall award help-related badges to expert users when they complete predefined numbers of assigned help requests.
+    - 1.1.10.4 The system shall display earned badges and reward-related contribution information in the user profile.
 
 ***
 

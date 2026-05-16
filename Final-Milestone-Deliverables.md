@@ -1096,7 +1096,6 @@ Helped creating the narrative and flow of the both presentations. Also took role
 - Contributed to the design and implementation of the **Expert Help Request Take-On Flow** and its integration with the **Reward & Badge System**.
 - Responsible for several additional **Android mobile features and UI integrations**, including the **My Posts** section, help request interactions, reward/badge-related screens, and user-facing navigation improvements.
 - Contributed to project documentation, especially the **Data Strategy** section and acceptance-test-related planning work.
-- Participated in pull request reviews across frontend, backend, mobile, testing, and documentation work.
 
 #### Main Contributions
 - Implemented **mobile language support and localization coverage**, ensuring that major Android screens and user-facing labels were available in multiple supported languages and aligned with the web-side language support.
@@ -1128,75 +1127,40 @@ Helped creating the narrative and flow of the both presentations. Also took role
 #### Pull Requests
 
 ##### Authored PRs
-
-- **PR [#84](https://github.com/bounswe/bounswe2026group8/pull/84): Integrate login frontend and backend changes into authentication branch**  
-  Integrated the early authentication-related frontend and backend developments into the authentication branch, helping establish the initial sign-in flow.  
-  **Conflict Resolution:** Conflicts were handled manually where necessary by reviewing the affected files and preserving the intended authentication behavior.
-
-- **PR [#99](https://github.com/bounswe/bounswe2026group8/pull/99): Integrate login frontend and backend changes into main branch**  
-  Merged the completed authentication integration work into the main development line, enabling the login flow to become part of the shared project baseline.  
-  **Conflict Resolution:** Conflicts were reviewed and resolved manually when encountered.
-
-- **PR [#136](https://github.com/bounswe/bounswe2026group8/pull/136): Migrate authentication to JWT and add Android mobile app**  
-  Migrated the authentication mechanism from DRF token authentication to JWT-based authentication and introduced the initial Android mobile app structure with login-related functionality.  
-  **Conflict Resolution:** Resolved integration conflicts by manually examining authentication and mobile configuration changes.
-
-- **PR [#140](https://github.com/bounswe/bounswe2026group8/pull/140): Add mobile landing offline entry and web password visibility toggle**  
-  Added an offline emergency information entry point to the Android landing page and implemented a password visibility toggle on the web authentication interface to improve usability.  
-  **Conflict Resolution:** No major conflict, minor integration adjustments were handled as needed.
-
 - **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage**  
   Implemented the Android-side language support and expanded localization coverage across the mobile app, ensuring that major screens and labels used language resources consistently.  
-  **Conflict Resolution:** Resolved conflicts manually while keeping mobile resource files and UI integrations aligned with the latest develop branch.
-
 - **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system**  
   Implemented the expert take-on and release workflow for help requests, added corresponding request-assignment behavior, and integrated this flow with the badge/reward logic.  
-  **Conflict Resolution:** Conflicts were resolved by carefully reviewing backend, frontend, and mobile changes together to maintain a consistent workflow.
-
+  **Conflict Resolution:** I resolved the small conflict that happened 
 - **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations**  
   Fixed inconsistencies in mobile translations related to badges and help request texts, aligning terminology with the wider application.  
-  **Conflict Resolution:** No significant conflict; translation and resource changes were adjusted directly.
-
 - **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section**  
   Added a “My Posts” section to the Android application so users can view their own forum posts more easily from the mobile interface.  
-  **Conflict Resolution:** Conflicts, if any, were handled manually by preserving the latest mobile navigation structure.
-
 - **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links**  
-  Implemented navigation to public user profiles and added links to assigned experts from relevant help request views, improving user transparency and navigation.  
-  **Conflict Resolution:** Resolved UI integration conflicts manually where necessary.
-
+  Took place on implementing navigation to public user profiles, fixed expertise area demonstration to other users in web
 - **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery**  
   Created the release PR that merged the completed Final Milestone work from `develop` into `main` for delivery.  
-  **Conflict Resolution:** Reviewed the branch state and handled the final integration process for the release merge.
 
 ##### Reviewed PRs
 
 - **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing**  
-  Reviewed the implementation of expert roles, expertise-category mapping, and category-based notification routing.
-
+  Reviewed the implementation of expert roles, expertise-category mapping, and category-based notification routing, and merged.
 - **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support**  
-  Reviewed the broader project-wide language support implementation.
-
+  Reviewed the broader project-wide language support implementation, and merged.
 - **PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Feature light mode**  
-  Reviewed the addition of light mode support for the user interface.
-
+  Reviewed the addition of light mode support for the user interface, and merged.
 - **PR [#336](https://github.com/bounswe/bounswe2026group8/pull/336): Hub catalog changed**  
-  Reviewed the update to the hub catalog structure and location-selection logic.
-
+  Reviewed the update to the hub catalog structure and location-selection logic, and merged.
 - **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android**  
-  Reviewed the fixes introduced to restore CI stability across frontend and mobile test suites.
-
+  Reviewed the fixes introduced to restore CI stability across frontend and mobile test suites, and merged.
 - **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation**  
-  Reviewed the expertise display and mobile expertise-creation fixes.
-
+  Reviewed the expertise display and mobile expertise-creation fixes, and merged.
 - **PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Web Tutorial Page**  
   Reviewed the added unit tests for the web tutorial page.
-
 - **PR [#356](https://github.com/bounswe/bounswe2026group8/pull/356): doc:update the readme for populating**  
-  Reviewed documentation updates related to data population instructions.
-
+  Reviewed documentation updates related to data population instructions, and merged.
 - **PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/apk brand**  
-  Reviewed the APK branding update.
+  Reviewed the APK branding update, and merged.
 
 #### AI Transparency & Documentation
 
@@ -1210,7 +1174,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 ##### Prompts
 
-- I do not have the complete history of the exact prompts used, since the tools and sessions were used interactively throughout development.
+- I really do not have the complete history of the exact prompts used, since the tools and sessions were used interactively throughout development.
 - In general, I used prompts to:
   - explain the current feature goal and project constraints,
   - request implementation plans before coding,
@@ -1225,7 +1189,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 #### Additional Information
 
-- None
+- This individual contribution section was prepared by mostly taking into consideration the work completed after the MVP.
 
 ---
 

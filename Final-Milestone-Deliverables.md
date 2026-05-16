@@ -1280,7 +1280,7 @@ This is the complete prompt I have provided OpenAI Codex while com-implementing 
 
 ---
 
-### 1. Role model
+###### 1. Role model
 
 The system will use a separate staff-role axis with these values:
 
@@ -1293,7 +1293,7 @@ These staff roles are independent from `STANDARD` and `EXPERT`.
 
 ---
 
-### 2. Scope decision
+###### 2. Scope decision
 
 Moderators are global.
 
@@ -1301,9 +1301,9 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 
 ---
 
-### 3. Permission matrix
+###### 3. Permission matrix
 
-#### 3.1 Forum permissions
+####### 3.1 Forum permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1314,7 +1314,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Manage pin/lock features | No feature implemented | No | No feature implemented |
 | Change forum global settings | No | No | Yes |
 
-#### 3.2 Help requests and offers permissions
+####### 3.2 Help requests and offers permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1323,7 +1323,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Delete any help comment for policy reasons | Yes | No | Yes |
 | Force help request status changes for moderation | Yes | No | Yes |
 
-#### 3.3 Accounts and role-management permissions
+####### 3.3 Accounts and role-management permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1333,7 +1333,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Manage `STANDARD` / `EXPERT` role values | No | No | Yes |
 | Manage Django operational flags (`is_staff`, `is_superuser`) through API | No | No | No |
 
-#### 3.4 Expertise certification permissions
+####### 3.4 Expertise certification permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1345,7 +1345,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 
 ---
 
-### 4. Verification Coordinator responsibilities
+###### 4. Verification Coordinator responsibilities
 
 The Verification Coordinator is responsible only for expertise-certification workflow.
 
@@ -1366,7 +1366,7 @@ Non-responsibilities:
 
 ---
 
-### 5. Data model plan
+###### 5. Data model plan
 
 A separate staff-role field will be added to `accounts.User`:
 
@@ -1383,7 +1383,7 @@ Certification workflow state will be represented explicitly:
 
 ---
 
-### 6. Backend authorization enforcement
+###### 6. Backend authorization enforcement
 
 Rules:
 
@@ -1394,7 +1394,7 @@ Rules:
 
 ---
 
-### 7. API plan
+###### 7. API plan
 
 The API surface will include dedicated endpoints for:
 
@@ -1408,7 +1408,7 @@ No pin/lock endpoint family will be added.
 
 ---
 
-### 8. Frontend and mobile plan
+###### 8. Frontend and mobile plan
 
 Web and mobile clients will read and enforce role-based UI from authenticated user data.
 
@@ -1421,7 +1421,7 @@ Client behavior:
 
 ---
 
-### Final authority split
+###### Final authority split
 
 - **Moderator:** Global content moderation for forum/help domains only.
 - **Verification Coordinator:** Expertise certification assessment only.
@@ -1429,7 +1429,7 @@ Client behavior:
 
 #### Individual Testing Efforts
 
-The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any effort to share. (Except testing the features locally but nothing to share about that)
+I have not contributed to testing process except the local tests I have conducted.
 
 #### Additional Information
 

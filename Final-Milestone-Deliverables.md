@@ -976,6 +976,105 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 ### 5.4 Mete Damar 
 
+#### Responsibilities
+
+- Fully responsible for implementing the complete Settings Page feature across web and mobile platforms.
+- Led the implementation of Light Mode feature to improve the application's user interface.
+- Implemented data population infrastructure for local Docker development environments.
+
+#### Main Contributions
+
+- Implemented a complete Settings Page for both web and mobile platforms.
+- Designed and implemented a complete Light Mode theme system for both web and mobile applications.
+- Implemented automated data population scripts for local Docker development environments and created realistic sample data including hubs, users, forum posts, help requests, and offers.
+- Contributed application logo implementation.
+
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#246](https://github.com/bounswe/bounswe2026group8/issues/246): Implement Settings Page
+    - Implemented a complete Settings Page feature for both web and mobile platforms, enabling users to manage notification preferences and privacy settings.
+
+- Issue [#247](https://github.com/bounswe/bounswe2026group8/issues/247): Implement Light Mode
+    - Designed and implemented a complete Light Mode theme system for both web and mobile applications, allowing users to toggle between Dark and Light interface themes.
+
+- Issue [#352](https://github.com/bounswe/bounswe2026group8/issues/352): Populate Local Docker Environment with Data
+    - Designed and implemented data population infrastructure for local Docker environments with realistic sample data (users, hubs, posts, help requests).
+
+
+##### Non-Code-Related
+
+
+- Issue [#328](https://github.com/bounswe/bounswe2026group8/issues/328): Create Weekly Meeting 11 Notes
+    - Documented weekly team meeting discussions, decisions, and action items during the final milestone phase.
+
+- Issue [#311](https://github.com/bounswe/bounswe2026group8/issues/311): Creating Final Demo Plan
+    - Contributed to planning and coordination of the final demo presentation for the project.
+
+- Issue [#267](https://github.com/bounswe/bounswe2026group8/issues/267): Create Requirements Review
+    - Contributed to creating and reviewing the requirements review documentation following the provided criteria.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#307](https://github.com/bounswe/bounswe2026group8/pull/307): Feat - Settings (Full-Stack Implementation)
+    - Implemented the complete Settings Page feature across backend (Django), frontend (React), and mobile (Android/Kotlin) platforms.
+    - Includes notification preferences, privacy settings, and user profile management.
+
+- PR [#330](https://github.com/bounswe/bounswe2026group8/pull/330): Fix - Translation of Settings Page
+    - Added Turkish, Chinese, and Spanish translation support for all Settings Page text and labels.
+    - Related to Issue [#329](https://github.com/bounswe/bounswe2026group8/issues/329)
+
+- PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Feature Light Mode
+    - Implemented Light Mode theme for both web (React) and mobile (Android) platforms.
+    - Provides users with the ability to toggle between Dark and Light interface themes.
+
+- PR [#353](https://github.com/bounswe/bounswe2026group8/pull/353): Bugfix - Local Populating for Docker
+    - Implemented data population scripts for local Docker environments with sample hubs, users, posts, and help requests.
+    - Related to Issue [#352](https://github.com/bounswe/bounswe2026group8/issues/352)
+
+- PR [#356](https://github.com/bounswe/bounswe2026group8/pull/356): Doc - Update README for Data Population
+    - Updated README documentation with comprehensive instructions for local Docker setup and data population.
+
+- PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/APK Brand
+    - Updated APK branding and configuration for mobile application releases.
+
+**Reviewed / Merged**
+
+- PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256): Devops - Add Local Docker Compose Setup with HTTP-only Nginx
+    - Reviewed and merged local Docker Compose configuration for development environments.
+
+- PR [#260](https://github.com/bounswe/bounswe2026group8/pull/260): Fix - Default Debug BASE_URL to Emulator Localhost
+    - Reviewed and merged bug fix for mobile debug build URL fallback configuration.
+
+- PR [#354](https://github.com/bounswe/bounswe2026group8/pull/354): Docs - API Documentation
+    - Reviewed and merged API documentation (Swagger UI) setup.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- **GitHub Copilot & Codex** — Used during implementation of complex features, particularly for generating boilerplate code for the Settings Page form components, theme system architecture, and data population scripts.
+- **ChatGPT** — Used primarily for documentation tasks, helping to structure and refine project documentation, meeting notes, and technical writeups.
+- All AI-generated code was thoroughly reviewed, tested, and refined before integration to ensure it met project standards and architecture.
+- AI was primarily used to accelerate development of repetitive tasks and provide architectural suggestions, while core business logic and design decisions were made independently.
+
+##### Prompts
+
+- I did't keep the chats record.
+
+#### Individual Testing Efforts
+
+- Tested all the feature using local development technics in mobile, backend and frontend.
+- Used all the implemented tests on my own contributions and the merged pr's to ensure the tests runs perfectly.
+
+#### Additional Information
+
+- I tried to contribute all of the decision phases for being efficient and sufficient on all of the requirements.
+
 ---
 
 ### 5.5 Asya Betül Keskin 

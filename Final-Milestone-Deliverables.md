@@ -574,7 +574,7 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 #### Compliance Summary
 
 - OpenAPI 3.1 (via drf-spectacular) — fully implemented
-- W3C WCAG 2.2 Level AA (ARIA / accessibility) — partially implemented (mobile)
+- W3C WCAG 2.2 Level AA (ARIA / accessibility) — partially implemented (web forms + mobile)
 - Schema.org `SpecialAnnouncement` + JSON-LD 1.1 — designed, not yet implemented
 - OASIS Common Alerting Protocol (CAP) v1.2 — designed, not yet implemented
 
@@ -597,10 +597,14 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 
 - **Evidence:** [Use of Standards wiki page](https://github.com/bounswe/bounswe2026group8/wiki/Use-of-Standards)
 - **Code:**
-  - [`mobile/app/src/main/res/layout/activity_image_lightbox.xml`](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_image_lightbox.xml): `android:contentDescription="Full size image"` for screen readers
+  - [`frontend/src/pages/SignInPage.jsx`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/SignInPage.jsx): `htmlFor`/`id` pairing on email and password fields; `aria-label` on the show/hide password toggle button
+  - [`frontend/src/pages/SignUpPage.jsx`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/SignUpPage.jsx): `htmlFor`/`id` on all registration fields (full name, email, password, confirm password, role, expertise, neighborhood); `aria-label` on password toggle buttons
+  - [`frontend/src/pages/PostCreatePage.jsx`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/PostCreatePage.jsx): `htmlFor`/`id` on title and content fields
+  - [`frontend/src/pages/HelpRequestCreatePage.jsx`](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/HelpRequestCreatePage.jsx): `htmlFor`/`id` on title, description, category, urgency, and location fields
+  - [`mobile/app/src/main/res/layout/activity_image_lightbox.xml`](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_image_lightbox.xml): `android:contentDescription="Full size image"` for TalkBack screen readers
   - [`mobile/app/src/main/res/layout/activity_map.xml`](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_map.xml): `android:contentDescription="@string/map_content_description"` on the map view
   - [`mobile/app/src/main/res/layout/item_post_card.xml`](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/item_post_card.xml): content descriptions on post image elements
-- **Reasoning:** In emergency contexts, accessibility is a reliability requirement — a user under stress or with a disability must be able to submit or read a help request as quickly as any other user. The Android `contentDescription` attributes allow TalkBack screen readers to announce image content meaningfully rather than reading out generic resource IDs. Full ARIA implementation on the web side remains in progress for future work.
+- **Reasoning:** In emergency contexts, accessibility is a reliability requirement — a user under stress or with a disability must be able to submit or read a help request as quickly as any other user. All critical web forms use explicit `htmlFor`/`id` label associations so that screen readers announce field purpose correctly and keyboard-only users can navigate without a pointer device. The Android `contentDescription` attributes serve the same role for TalkBack. Dynamic `aria-live` regions for urgent content updates and automated CI accessibility checks remain as future work.
 
 ---
 

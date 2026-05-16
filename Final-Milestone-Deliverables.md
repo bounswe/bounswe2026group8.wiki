@@ -1303,7 +1303,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 
 ###### 3. Permission matrix
 
-**3.1 Forum permissions**
+###### 3.1 Forum permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1314,7 +1314,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Manage pin/lock features | No feature implemented | No | No feature implemented |
 | Change forum global settings | No | No | Yes |
 
-**3.2 Help requests and offers permissions**
+###### 3.2 Help requests and offers permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1323,7 +1323,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Delete any help comment for policy reasons | Yes | No | Yes |
 | Force help request status changes for moderation | Yes | No | Yes |
 
-**3.3 Accounts and role-management permissions**
+###### 3.3 Accounts and role-management permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|
@@ -1333,7 +1333,7 @@ A moderator can moderate content across all hubs. No hub-scoped moderation logic
 | Manage `STANDARD` / `EXPERT` role values | No | No | Yes |
 | Manage Django operational flags (`is_staff`, `is_superuser`) through API | No | No | No |
 
-**3.4 Expertise certification permissions**
+###### 3.4 Expertise certification permissions
 
 | Permission | Moderator | Verification Coordinator | Admin |
 |------------|:---------:|:------------------------:|:-----:|

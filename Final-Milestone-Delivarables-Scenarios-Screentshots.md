@@ -9,7 +9,7 @@
 # SCENARIO 3
 
 ### 3.1) Offline Forum in mobile App (before starting the mesh)
-<img id="scenario3" width="250" src="https://github.com/user-attachments/assets/4d157bce-16c2-40a0-96b4-4556d7b8a282" />
+<img  width="250" src="https://github.com/user-attachments/assets/4d157bce-16c2-40a0-96b4-4556d7b8a282" />
 
 ### 3.2) Offline Forum in mobile App (afer starting the mesh)
 <img width="250" src="https://github.com/user-attachments/assets/30aaea4a-8f82-4aaf-93b9-08f0a1c2568d" />

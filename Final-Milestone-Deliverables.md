@@ -1091,7 +1091,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 #### Responsibilities
 
-- Primary owner of the **authentication flow** across backend, frontend, and mobile during the MVP phase, including registration, login, JWT-based authentication, and the initial mobile application structure.
+- Responsible for the **authentication flow** across backend, frontend, and mobile during the MVP phase, including registration, login, JWT-based authentication, and the initial mobile application structure.
 - Responsible for implementing **mobile language support and localization coverage**, enabling the Android application to support multiple languages consistently across user-facing screens.
 - Contributed to the design and implementation of the **Expert Help Request Take-On Flow** and its integration with the **Reward & Badge System**.
 - Responsible for several additional **Android mobile features and UI integrations**, including the **My Posts** section, help request interactions, reward/badge-related screens, and user-facing navigation improvements.

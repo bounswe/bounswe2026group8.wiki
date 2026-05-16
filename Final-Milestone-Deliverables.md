@@ -619,8 +619,8 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 | Backend API | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619022020) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950254344) |
 | Web Application | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618761464) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950222276) |
 | Mobile Unit Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618637078) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950207073) |
-| Mobile Instrumented (Espresso) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619754032) | [Link to XML report] |
-| E2E Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619028000) | [Link to XML report] |
+| Mobile Instrumented (Espresso) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619754032) | - |
+| E2E Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619028000) | - |
 
 > Backend and web HTML/XML reports are generated as GitHub Actions artifacts during CI runs. To regenerate locally:
 > - **Backend:** `cd backend && python manage.py test accounts forum help_requests --verbosity=2`

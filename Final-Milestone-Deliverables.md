@@ -68,7 +68,7 @@
 | Asya Betül Keskin | Mobile language support, expert help request take-on flow, badge system, authentication | [PR #265](https://github.com/bounswe/bounswe2026group8/pull/265), [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320) ; Issues [#237](https://github.com/bounswe/bounswe2026group8/issues/237), [#296](https://github.com/bounswe/bounswe2026group8/issues/296), [#319](https://github.com/bounswe/bounswe2026group8/issues/319) |
 | Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Barış Öksüz | Implemented the offline messaging and speech recognition | [#277](https://github.com/bounswe/bounswe2026group8/issues/277), [#312](https://github.com/bounswe/bounswe2026group8/issues/312) |
-| İrem Önen | RBAC logic based on defined staff roles, Admin Panel UI (Frontend Web and Mobile), Live API documentation | [#306](https://github.com/bounswe/bounswe2026group8/issues/306), [#354](https://github.com/bounswe/bounswe2026group8/issues/354) |
+| İrem Önen | RBAC logic based on defined staff roles, Admin Panel UI (Frontend Web and Mobile), Live API documentation | [PR #306](https://github.com/bounswe/bounswe2026group8/issues/306), [Issue #238](https://github.com/bounswe/bounswe2026group8/issues/238), [Issue #240](https://github.com/bounswe/bounswe2026group8/issues/240), [PR #354](https://github.com/bounswe/bounswe2026group8/issues/354) |
 
 ---
 
@@ -1263,10 +1263,6 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 - PR [#306](https://github.com/bounswe/bounswe2026group8/pull/306): feat: Implement Staff Roles
     - Implemented application-level staff roles to improve platform governance, content safety, and expert verification.
-
-**Reviewed / Merged**
-
-- None
 
 #### AI Transparency & Documentation
 

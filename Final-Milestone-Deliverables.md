@@ -45,7 +45,7 @@
    - Android APK — [GitHub Release v1.0](https://github.com/bounswe/bounswe2026group8/releases/tag/v1.0)
    - Final SRS (updated to reflect implemented features)
    - Architecture and UML design diagrams
-   - Automated test suite: 38 backend suites, 4 Android unit suites, frontend RTL + Playwright E2E
+   - Automated test suite
    - Project documentation: READMEs, wiki pages, credentials PDF
 
 3. **Final Release Notes:**  

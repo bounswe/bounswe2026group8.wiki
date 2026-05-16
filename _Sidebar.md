@@ -41,6 +41,9 @@
 * [MVP Report D1-D5](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report)
 * [MVP Report D6-D7](https://github.com/bounswe/bounswe2026group8/wiki/MVP-Report-D6‐D7)
 
+## Final Report
+* [Final Milestone Deliverables](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Deliverables)
+
 ## Glossary
 [Glossary](https://github.com/bounswe/bounswe2026group8/wiki/Glossary)
 

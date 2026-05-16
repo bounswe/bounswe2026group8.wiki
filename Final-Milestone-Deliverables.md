@@ -1092,8 +1092,9 @@ Helped creating the narrative and flow of the both presentations. Also took role
 #### Responsibilities
 
 - Primary owner of the **authentication flow** across backend, frontend, and mobile during the MVP phase, including registration, login, JWT-based authentication, and the initial mobile application structure.
-- Responsible for several **Android mobile features and UI integrations**, especially localization, help request interactions, reward/badge-related screens, and user-facing navigation improvements.
+- Responsible for implementing **mobile language support and localization coverage**, enabling the Android application to support multiple languages consistently across user-facing screens.
 - Contributed to the design and implementation of the **Expert Help Request Take-On Flow** and its integration with the **Reward & Badge System**.
+- Responsible for several additional **Android mobile features and UI integrations**, including the **My Posts** section, help request interactions, reward/badge-related screens, and user-facing navigation improvements.
 - Contributed to project documentation, especially the **Data Strategy** section and acceptance-test-related planning work.
 - Participated in pull request reviews across frontend, backend, mobile, testing, and documentation work.
 
@@ -1102,10 +1103,9 @@ Helped creating the narrative and flow of the both presentations. Also took role
 - Developed the **Expert Help Request Take-On Flow** together with the related assignment logic: experts can take on eligible help requests, release them when necessary, and the interface reflects whether an expert is actively responding.
 - Contributed to the **Reward & Badge System**, particularly by connecting the expert assignment/resolution workflow to the help-completion logic needed for badge progression and by integrating the corresponding user-facing features.
 - Added the **“My Posts” section on mobile**, allowing users to access their own forum contributions directly from the Android application.
-- Implemented **public profile navigation and assigned expert links**, improving user discovery and making expert/help-request relationships more visible through the interface.
+- Implemented **assigned expert links**, improving user discovery and making expert/help-request relationships more visible through the interface.
 - Fixed **mobile badge and help request translation inconsistencies**, aligning terminology and descriptions between web and mobile.
 - Prepared the **Data Strategy wiki section**, documenting the project’s test-data approach, data categories, scenario coverage, and validation considerations.
-- Helped finalize delivery by creating the release PR that merged `develop` into `main` for the **Final Milestone**.
 
 #### Significant Issues
 
@@ -1115,7 +1115,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
   The aim of this issue was to provide multilingual support across the application. My related work focused on completing the mobile side of the localization effort, introducing language-aware Android resources and ensuring that major mobile UI texts were properly supported across the selected languages.
 
 - **Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Reward & Badge System**  
-  This issue focused on motivating user participation through a badge and reward structure. I contributed to the implementation by working on the badge-related integration flow and ensuring that help-request completion logic could support reward tracking in a meaningful way, especially for experts who actively take on and complete requests.
+  This issue focused on introducing a reward and badge structure to encourage user participation. I contributed especially to the **mobile-side implementation and integration** of this system, including the presentation of badge-related information in the Android application and the alignment of the mobile experience with the overall reward logic of the platform.
 
 - **Issue [#319](https://github.com/bounswe/bounswe2026group8/issues/319): Implement Expert Take-On Flow for Help Requests**  
   The goal of this issue was to introduce a structured workflow where experts can actively take responsibility for help requests. I worked on the implementation of the take-on and release flow, the assignment logic, and the frontend/mobile user experience that shows whether an expert is responding to a request.

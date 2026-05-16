@@ -1131,7 +1131,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
   Implemented the Android-side language support and expanded localization coverage across the mobile app, ensuring that major screens and labels used language resources consistently.  
 - **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system**  
   Implemented the expert take-on and release workflow for help requests, added corresponding request-assignment behavior, and integrated this flow with the badge/reward logic.  
-  **Conflict Resolution:** I resolved the small conflict that happened 
+  **Conflict Resolution:** I resolved the minor conflict that occurred during the merge process.
 - **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations**  
   Fixed inconsistencies in mobile translations related to badges and help request texts, aligning terminology with the wider application.  
 - **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section**  
@@ -1172,9 +1172,15 @@ Helped creating the narrative and flow of the both presentations. Also took role
 2. **Codex**  
    I also used Codex separately for code-generation support, debugging assistance, and exploring implementation alternatives during development. I used it especially when working on cross-platform feature integrations and reviewing possible fixes, while manually verifying and adjusting the final code.
 
+3. **Copilot in VS Code**  
+   I used GitHub Copilot in VS Code on a smaller scale, mainly for quick code suggestions, minor debugging support, and improving local implementation details.
+
+4. **Cursor**  
+   I used Cursor occasionally for code exploration, small implementation suggestions, and reviewing possible solutions while working on project tasks.
+
 ##### Prompts
 
-- I really do not have the complete history of the exact prompts used, since the tools and sessions were used interactively throughout development.
+- I really do not have a proper history of the exact prompts used, since I used the tools and sessions interactively throughout development.
 - In general, I used prompts to:
   - explain the current feature goal and project constraints,
   - request implementation plans before coding,
@@ -1189,7 +1195,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 #### Additional Information
 
-- This individual contribution section was prepared by mostly taking into consideration the work completed after the MVP.
+- This individual contribution section was prepared by primarily taking into consideration the work completed after the MVP.
 
 ---
 

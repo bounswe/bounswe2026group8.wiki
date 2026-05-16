@@ -1157,6 +1157,7 @@ I have not taken part in the testing. I only tested my code with the written tes
 - In charge of the offline features.
 - Plan features and share them with the team so someone can take them on.
 - Responsible for devops.
+- Acted as co-leads of the team with Ahmet Erdem Bulut. We took the main roles in milestone planning, task distribution, deadline setting, and overall progress tracking throughout the project.
 
 #### Main Contributions
 
@@ -1166,7 +1167,7 @@ I have not taken part in the testing. I only tested my code with the written tes
 - Maintained the EC2 instance and the deployed code. Fixed it when it was down.
 - Worked on the deployed database by writing scripts for data population, data deletion etc.
 - Updated the hub system for both covering all over the world and covering small portions instead of big ones.
-- Acted as co-leads of the team with Ahmet Erdem Bulut. We took the main roles in milestone planning, task distribution, deadline setting, and overall progress tracking throughout the project.
+
 
 #### Significant Issues
 

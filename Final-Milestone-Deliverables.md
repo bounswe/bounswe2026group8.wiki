@@ -553,6 +553,7 @@ curl -X GET "https://emergencyhub.duckdns.org/api/api/badges/my-badges/" \
 |--------|-------------|-----------|
 | [Screen name, e.g., Help Request Detail] | [Link to component] | [Screenshot] |
 | [Screen name] | [Link to component] | [Screenshot] |
+| [Offline Messaging] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3) |
 | [Screen name] | [Link to component] | [Screenshot] |
 
 **Mobile Application**
@@ -561,6 +562,7 @@ curl -X GET "https://emergencyhub.duckdns.org/api/api/badges/my-badges/" \
 |--------|-------------|-----------|
 | [Screen name, e.g., Badge Progress Page] | [Link to file] | [Screenshot] |
 | [Screen name] | [Link to file] | [Screenshot] |
+| [Offline Messaging] | [Link to file] | [[Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3)] |
 | [Screen name] | [Link to file] | [Screenshot] |
 
 ---

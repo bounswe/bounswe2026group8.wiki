@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.StaffRoleAssignmentTests-20260512164309" tests="4" file="accounts/test_staff.py" time="4.142" timestamp="2026-05-12T16:43:54" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.StaffRoleAssignmentTests" name="test_admin_can_promote_to_moderator" time="0.944" timestamp="2026-05-12T16:43:50" file="accounts/test_staff.py" line="156"/>
+	<testcase classname="accounts.test_staff.StaffRoleAssignmentTests" name="test_admin_cannot_demote_self" time="0.950" timestamp="2026-05-12T16:43:51" file="accounts/test_staff.py" line="170"/>
+	<testcase classname="accounts.test_staff.StaffRoleAssignmentTests" name="test_cannot_remove_last_active_admin" time="1.308" timestamp="2026-05-12T16:43:53" file="accounts/test_staff.py" line="178"/>
+	<testcase classname="accounts.test_staff.StaffRoleAssignmentTests" name="test_non_admin_cannot_change_staff_role" time="0.940" timestamp="2026-05-12T16:43:54" file="accounts/test_staff.py" line="225"/>
+</testsuite>

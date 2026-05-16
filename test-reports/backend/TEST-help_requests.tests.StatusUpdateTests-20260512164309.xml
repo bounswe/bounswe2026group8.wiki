@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.StatusUpdateTests-20260512164309" tests="4" file="help_requests/tests.py" time="1.509" timestamp="2026-05-12T16:44:56" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.StatusUpdateTests" name="test_expert_comment_does_not_change_status" time="0.388" timestamp="2026-05-12T16:44:55" file="help_requests/tests.py" line="354">
+		<!--An expert commenting on an OPEN request does NOT change status.-->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.StatusUpdateTests" name="test_expert_comment_on_already_expert_responding" time="0.377" timestamp="2026-05-12T16:44:55" file="help_requests/tests.py" line="365">
+		<!--An expert commenting on an EXPERT_RESPONDING request keeps the same status.-->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.StatusUpdateTests" name="test_resolved_status_not_overwritten_by_expert_comment" time="0.373" timestamp="2026-05-12T16:44:56" file="help_requests/tests.py" line="378">
+		<!--
+        An expert commenting on a RESOLVED request does NOT revert the status.
+        This is a critical business rule — resolved means resolved.
+        -->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.StatusUpdateTests" name="test_standard_user_comment_does_not_change_status" time="0.371" timestamp="2026-05-12T16:44:56" file="help_requests/tests.py" line="343">
+		<!--A standard user commenting does NOT change the request status.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+</testsuite>

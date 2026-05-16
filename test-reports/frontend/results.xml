@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="145" failures="0" errors="0" time="6.925">
+  <testsuite name="resolveImageUrl" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:25" time="1.38" tests="27">
+    <testcase classname="resolveImageUrl prepends origin to relative paths starting with /" name="resolveImageUrl prepends origin to relative paths starting with /" time="0.007">
+    </testcase>
+    <testcase classname="resolveImageUrl returns absolute https urls unchanged" name="resolveImageUrl returns absolute https urls unchanged" time="0.001">
+    </testcase>
+    <testcase classname="resolveImageUrl returns absolute http urls unchanged" name="resolveImageUrl returns absolute http urls unchanged" time="0.001">
+    </testcase>
+    <testcase classname="resolveImageUrl returns null unchanged" name="resolveImageUrl returns null unchanged" time="0.001">
+    </testcase>
+    <testcase classname="resolveImageUrl returns undefined unchanged" name="resolveImageUrl returns undefined unchanged" time="0.001">
+    </testcase>
+    <testcase classname="login sends POST to /login with credentials" name="login sends POST to /login with credentials" time="0.004">
+    </testcase>
+    <testcase classname="login returns ok true on success" name="login returns ok true on success" time="0">
+    </testcase>
+    <testcase classname="login returns ok false on invalid credentials" name="login returns ok false on invalid credentials" time="0.001">
+    </testcase>
+    <testcase classname="register sends POST to /register" name="register sends POST to /register" time="0.002">
+    </testcase>
+    <testcase classname="register returns 400 for missing required fields" name="register returns 400 for missing required fields" time="0.001">
+    </testcase>
+    <testcase classname="logout sends POST to /logout with auth header" name="logout sends POST to /logout with auth header" time="0.002">
+    </testcase>
+    <testcase classname="getPosts sends GET to /forum/posts/" name="getPosts sends GET to /forum/posts/" time="0.001">
+    </testcase>
+    <testcase classname="getPosts appends forum_type query param when provided" name="getPosts appends forum_type query param when provided" time="0.003">
+    </testcase>
+    <testcase classname="getPosts appends hub query param when provided" name="getPosts appends hub query param when provided" time="0.001">
+    </testcase>
+    <testcase classname="vote sends POST to vote endpoint with vote_type UP" name="vote sends POST to vote endpoint with vote_type UP" time="0.001">
+    </testcase>
+    <testcase classname="vote sends POST with vote_type DOWN" name="vote sends POST with vote_type DOWN" time="0.001">
+    </testcase>
+    <testcase classname="reportPost sends POST to report endpoint with reason" name="reportPost sends POST to report endpoint with reason" time="0.001">
+    </testcase>
+    <testcase classname="repost sends POST to repost endpoint with hub id" name="repost sends POST to repost endpoint with hub id" time="0.001">
+    </testcase>
+    <testcase classname="repost sends empty body when no hub specified" name="repost sends empty body when no hub specified" time="0.001">
+    </testcase>
+    <testcase classname="getHelpRequests sends GET to /help-requests/" name="getHelpRequests sends GET to /help-requests/" time="0.001">
+    </testcase>
+    <testcase classname="getHelpRequests filters by category when provided" name="getHelpRequests filters by category when provided" time="0.001">
+    </testcase>
+    <testcase classname="getHelpRequests filters by hub_id when provided" name="getHelpRequests filters by hub_id when provided" time="0.001">
+    </testcase>
+    <testcase classname="createHelpRequest sends POST to /help-requests/ with payload" name="createHelpRequest sends POST to /help-requests/ with payload" time="0.001">
+    </testcase>
+    <testcase classname="getResources sends GET to /resources" name="getResources sends GET to /resources" time="0.001">
+    </testcase>
+    <testcase classname="createResource sends POST to /resources with payload" name="createResource sends POST to /resources with payload" time="0">
+    </testcase>
+    <testcase classname="getExpertiseFields sends GET to /expertise" name="getExpertiseFields sends GET to /expertise" time="0">
+    </testcase>
+    <testcase classname="createExpertiseField sends POST to /expertise with payload" name="createExpertiseField sends POST to /expertise with payload" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="PostDetailPage — rendering" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:25" time="2.627" tests="11">
+    <testcase classname="PostDetailPage — rendering renders post title and content" name="PostDetailPage — rendering renders post title and content" time="0.144">
+    </testcase>
+    <testcase classname="PostDetailPage — rendering shows empty comment state when no comments" name="PostDetailPage — rendering shows empty comment state when no comments" time="0.019">
+    </testcase>
+    <testcase classname="PostDetailPage — rendering renders comment list when comments exist" name="PostDetailPage — rendering renders comment list when comments exist" time="0.021">
+    </testcase>
+    <testcase classname="PostDetailPage — voting upvote increments count and adds vote-active class" name="PostDetailPage — voting upvote increments count and adds vote-active class" time="0.102">
+    </testcase>
+    <testcase classname="PostDetailPage — voting toggling same vote twice removes it" name="PostDetailPage — voting toggling same vote twice removes it" time="0.061">
+    </testcase>
+    <testcase classname="PostDetailPage — voting switching UP to DOWN adjusts both counts" name="PostDetailPage — voting switching UP to DOWN adjusts both counts" time="0.041">
+    </testcase>
+    <testcase classname="PostDetailPage — report modal report button not visible when user is the post author" name="PostDetailPage — report modal report button not visible when user is the post author" time="0.038">
+    </testcase>
+    <testcase classname="PostDetailPage — report modal report modal opens on Report button click" name="PostDetailPage — report modal report modal opens on Report button click" time="0.069">
+    </testcase>
+    <testcase classname="PostDetailPage — report modal report modal submits with selected reason" name="PostDetailPage — report modal report modal submits with selected reason" time="0.181">
+    </testcase>
+    <testcase classname="PostDetailPage — comments comment form is shown for authenticated user" name="PostDetailPage — comments comment form is shown for authenticated user" time="0.025">
+    </testcase>
+    <testcase classname="PostDetailPage — comments submitting a comment calls createComment and appends the text" name="PostDetailPage — comments submitting a comment calls createComment and appends the text" time="0.143">
+    </testcase>
+  </testsuite>
+  <testsuite name="SignInPage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:27" time="2.25" tests="9">
+    <testcase classname="SignInPage renders email and password inputs" name="SignInPage renders email and password inputs" time="0.084">
+    </testcase>
+    <testcase classname="SignInPage renders a sign in submit button" name="SignInPage renders a sign in submit button" time="0.093">
+    </testcase>
+    <testcase classname="SignInPage shows validation error when email is empty" name="SignInPage shows validation error when email is empty" time="0.076">
+    </testcase>
+    <testcase classname="SignInPage shows validation error when password is empty" name="SignInPage shows validation error when password is empty" time="0.181">
+    </testcase>
+    <testcase classname="SignInPage calls login API with trimmed email and password" name="SignInPage calls login API with trimmed email and password" time="0.294">
+    </testcase>
+    <testcase classname="SignInPage navigates to dashboard on successful login" name="SignInPage navigates to dashboard on successful login" time="0.274">
+    </testcase>
+    <testcase classname="SignInPage shows backend error message on failed login" name="SignInPage shows backend error message on failed login" time="0.224">
+    </testcase>
+    <testcase classname="SignInPage does not navigate on failed login" name="SignInPage does not navigate on failed login" time="0.256">
+    </testcase>
+    <testcase classname="SignInPage button shows submitting state during API call" name="SignInPage button shows submitting state during API call" time="0.256">
+    </testcase>
+  </testsuite>
+  <testsuite name="ProfilePage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:28" time="1.116" tests="10">
+    <testcase classname="ProfilePage renders user name and email" name="ProfilePage renders user name and email" time="0.065">
+    </testcase>
+    <testcase classname="ProfilePage renders Personal Information section" name="ProfilePage renders Personal Information section" time="0.038">
+    </testcase>
+    <testcase classname="ProfilePage shows bio placeholder when bio is empty" name="ProfilePage shows bio placeholder when bio is empty" time="0.039">
+    </testcase>
+    <testcase classname="ProfilePage shows bio text when profile returns a bio" name="ProfilePage shows bio text when profile returns a bio" time="0.035">
+    </testcase>
+    <testcase classname="ProfilePage Resources accordion header is always visible" name="ProfilePage Resources accordion header is always visible" time="0.085">
+    </testcase>
+    <testcase classname="ProfilePage shows empty resources message after opening accordion" name="ProfilePage shows empty resources message after opening accordion" time="0.094">
+    </testcase>
+    <testcase classname="ProfilePage shows resource name after opening accordion" name="ProfilePage shows resource name after opening accordion" time="0.08">
+    </testcase>
+    <testcase classname="ProfilePage expertise accordion is NOT rendered for standard user" name="ProfilePage expertise accordion is NOT rendered for standard user" time="0.056">
+    </testcase>
+    <testcase classname="ProfilePage expertise accordion IS rendered for expert user" name="ProfilePage expertise accordion IS rendered for expert user" time="0.076">
+    </testcase>
+    <testcase classname="ProfilePage resource add form appears after opening accordion and clicking Add Resource" name="ProfilePage resource add form appears after opening accordion and clicking Add Resource" time="0.14">
+    </testcase>
+  </testsuite>
+  <testsuite name="HelpRequestsPage — Requests tab" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:29" time="0.602" tests="8">
+    <testcase classname="HelpRequestsPage — Requests tab shows help requests loaded from API" name="HelpRequestsPage — Requests tab shows help requests loaded from API" time="0.042">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Requests tab shows Requests and Offers tab buttons" name="HelpRequestsPage — Requests tab shows Requests and Offers tab buttons" time="0.074">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Requests tab fetches requests filtered by category when filter button is clicked" name="HelpRequestsPage — Requests tab fetches requests filtered by category when filter button is clicked" time="0.058">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Requests tab shows OPEN status label on open request" name="HelpRequestsPage — Requests tab shows OPEN status label on open request" time="0.016">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Requests tab shows EXPERT_RESPONDING status label" name="HelpRequestsPage — Requests tab shows EXPERT_RESPONDING status label" time="0.015">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Requests tab shows urgency label on requests" name="HelpRequestsPage — Requests tab shows urgency label on requests" time="0.015">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Offers tab shows offers when switching to offers tab" name="HelpRequestsPage — Offers tab shows offers when switching to offers tab" time="0.059">
+    </testcase>
+    <testcase classname="HelpRequestsPage — Authorization shows + New Request button for authenticated user" name="HelpRequestsPage — Authorization shows + New Request button for authenticated user" time="0.036">
+    </testcase>
+  </testsuite>
+  <testsuite name="ForumPage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:29" time="0.724" tests="9">
+    <testcase classname="ForumPage renders post titles from API" name="ForumPage renders post titles from API" time="0.045">
+    </testcase>
+    <testcase classname="ForumPage shows no-global empty state when GLOBAL tab has no posts" name="ForumPage shows no-global empty state when GLOBAL tab has no posts" time="0.009">
+    </testcase>
+    <testcase classname="ForumPage shows select-hub empty state for STANDARD tab when user has no hub" name="ForumPage shows select-hub empty state for STANDARD tab when user has no hub" time="0.011">
+    </testcase>
+    <testcase classname="ForumPage calls getPosts with STANDARD forumType and hub id after tab switch" name="ForumPage calls getPosts with STANDARD forumType and hub id after tab switch" time="0.101">
+    </testcase>
+    <testcase classname="ForumPage upvote increments count and adds vote-active class" name="ForumPage upvote increments count and adds vote-active class" time="0.042">
+    </testcase>
+    <testcase classname="ForumPage toggling same vote twice removes it" name="ForumPage toggling same vote twice removes it" time="0.062">
+    </testcase>
+    <testcase classname="ForumPage switching UP to DOWN adjusts both counts" name="ForumPage switching UP to DOWN adjusts both counts" time="0.055">
+    </testcase>
+    <testcase classname="ForumPage shows + New Post button for authenticated user" name="ForumPage shows + New Post button for authenticated user" time="0.034">
+    </testcase>
+    <testcase classname="ForumPage hides + New Post button for unauthenticated user" name="ForumPage hides + New Post button for unauthenticated user" time="0.033">
+    </testcase>
+  </testsuite>
+  <testsuite name="staff users API" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="0.139" tests="16">
+    <testcase classname="staff users API listStaffUsers GETs /staff/users/ with optional filters" name="staff users API listStaffUsers GETs /staff/users/ with optional filters" time="0.009">
+    </testcase>
+    <testcase classname="staff users API updateStaffRole PATCHes the staff-role endpoint" name="staff users API updateStaffRole PATCHes the staff-role endpoint" time="0.001">
+    </testcase>
+    <testcase classname="staff users API updateAccountStatus PATCHes the status endpoint" name="staff users API updateAccountStatus PATCHes the status endpoint" time="0.001">
+    </testcase>
+    <testcase classname="staff hubs API listStaffHubs GETs /staff/hubs/" name="staff hubs API listStaffHubs GETs /staff/hubs/" time="0">
+    </testcase>
+    <testcase classname="staff hubs API createStaffHub POSTs name" name="staff hubs API createStaffHub POSTs name" time="0.001">
+    </testcase>
+    <testcase classname="staff hubs API updateStaffHub PATCHes the hub" name="staff hubs API updateStaffHub PATCHes the hub" time="0.001">
+    </testcase>
+    <testcase classname="staff hubs API deleteStaffHub sends DELETE with confirm flag" name="staff hubs API deleteStaffHub sends DELETE with confirm flag" time="0.001">
+    </testcase>
+    <testcase classname="staff audit log API listAuditLogs GETs /staff/audit-logs/ with filters" name="staff audit log API listAuditLogs GETs /staff/audit-logs/ with filters" time="0">
+    </testcase>
+    <testcase classname="forum moderation API listForumModerationPosts GETs /forum/moderation/posts/" name="forum moderation API listForumModerationPosts GETs /forum/moderation/posts/" time="0.001">
+    </testcase>
+    <testcase classname="forum moderation API moderateForumPost PATCHes with action and reason" name="forum moderation API moderateForumPost PATCHes with action and reason" time="0.001">
+    </testcase>
+    <testcase classname="forum moderation API moderationDeleteForumComment DELETEs with reason" name="forum moderation API moderationDeleteForumComment DELETEs with reason" time="0">
+    </testcase>
+    <testcase classname="help moderation API listHelpRequestModeration GETs the queue" name="help moderation API listHelpRequestModeration GETs the queue" time="0.001">
+    </testcase>
+    <testcase classname="help moderation API listHelpOfferModeration GETs the queue" name="help moderation API listHelpOfferModeration GETs the queue" time="0.001">
+    </testcase>
+    <testcase classname="help moderation API moderation deletes send DELETE with reason" name="help moderation API moderation deletes send DELETE with reason" time="0.002">
+    </testcase>
+    <testcase classname="expertise verification API listExpertiseVerifications GETs the queue" name="expertise verification API listExpertiseVerifications GETs the queue" time="0.001">
+    </testcase>
+    <testcase classname="expertise verification API decideExpertiseVerification PATCHes status and note" name="expertise verification API decideExpertiseVerification PATCHes status and note" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="SignUpPage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:25" time="4.79" tests="7">
+    <testcase classname="SignUpPage renders the registration form fields" name="SignUpPage renders the registration form fields" time="0.131">
+    </testcase>
+    <testcase classname="SignUpPage shows error when passwords do not match" name="SignUpPage shows error when passwords do not match" time="0.654">
+    </testcase>
+    <testcase classname="SignUpPage shows error when password is too short" name="SignUpPage shows error when password is too short" time="0.447">
+    </testcase>
+    <testcase classname="SignUpPage shows error when full name is empty" name="SignUpPage shows error when full name is empty" time="0.379">
+    </testcase>
+    <testcase classname="SignUpPage calls register API with correct payload" name="SignUpPage calls register API with correct payload" time="0.466">
+    </testcase>
+    <testcase classname="SignUpPage shows success message on successful registration" name="SignUpPage shows success message on successful registration" time="0.495">
+    </testcase>
+    <testcase classname="SignUpPage shows backend error on failed registration" name="SignUpPage shows backend error on failed registration" time="0.48">
+    </testcase>
+  </testsuite>
+  <testsuite name="AuthContext" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="0.35" tests="8">
+    <testcase classname="AuthContext starts unauthenticated when no token is stored" name="AuthContext starts unauthenticated when no token is stored" time="0.013">
+    </testcase>
+    <testcase classname="AuthContext loginUser sets authenticated state and stores token" name="AuthContext loginUser sets authenticated state and stores token" time="0.047">
+    </testcase>
+    <testcase classname="AuthContext loginUser stores user role correctly" name="AuthContext loginUser stores user role correctly" time="0.032">
+    </testcase>
+    <testcase classname="AuthContext logoutUser clears authenticated state and removes token" name="AuthContext logoutUser clears authenticated state and removes token" time="0.031">
+    </testcase>
+    <testcase classname="AuthContext restores session when valid token exists in localStorage" name="AuthContext restores session when valid token exists in localStorage" time="0.006">
+    </testcase>
+    <testcase classname="AuthContext clears invalid token and stays unauthenticated on 401" name="AuthContext clears invalid token and stays unauthenticated on 401" time="0.005">
+    </testcase>
+    <testcase classname="AuthContext keeps token but shows unauthenticated on network error (5xx)" name="AuthContext keeps token but shows unauthenticated on network error (5xx)" time="0.004">
+    </testcase>
+    <testcase classname="AuthContext loads hubs on mount" name="AuthContext loads hubs on mount" time="0.007">
+    </testcase>
+  </testsuite>
+  <testsuite name="tutorialStorage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="0.173" tests="8">
+    <testcase classname="tutorialStorage returns empty collections when storage is empty" name="tutorialStorage returns empty collections when storage is empty" time="0.002">
+    </testcase>
+    <testcase classname="tutorialStorage falls back safely when stored tutorial data is malformed" name="tutorialStorage falls back safely when stored tutorial data is malformed" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage saves new posts before existing posts with generated local ids" name="tutorialStorage saves new posts before existing posts with generated local ids" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage saves, updates, and deletes tutorial help requests" name="tutorialStorage saves, updates, and deletes tutorial help requests" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage returns undefined when updating a missing help request but preserves storage" name="tutorialStorage returns undefined when updating a missing help request but preserves storage" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage adds newest post comments first and keeps comments grouped by post id" name="tutorialStorage adds newest post comments first and keeps comments grouped by post id" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage increments tutorial post votes independently by type" name="tutorialStorage increments tutorial post votes independently by type" time="0.001">
+    </testcase>
+    <testcase classname="tutorialStorage adds newest help comments first and keeps comments grouped by request id" name="tutorialStorage adds newest help comments first and keeps comments grouped by request id" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="useTutorialGuide" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="0.469" tests="6">
+    <testcase classname="useTutorialGuide starts on the first step when the guide has not been seen" name="useTutorialGuide starts on the first step when the guide has not been seen" time="0.023">
+    </testcase>
+    <testcase classname="useTutorialGuide moves forward and backward through guide steps" name="useTutorialGuide moves forward and backward through guide steps" time="0.118">
+    </testcase>
+    <testcase classname="useTutorialGuide marks the guide as seen when skipped" name="useTutorialGuide marks the guide as seen when skipped" time="0.047">
+    </testcase>
+    <testcase classname="useTutorialGuide hides skip on the last step and stores completion on finish" name="useTutorialGuide hides skip on the last step and stores completion on finish" time="0.09">
+    </testcase>
+    <testcase classname="useTutorialGuide starts hidden when localStorage says the guide has already been seen" name="useTutorialGuide starts hidden when localStorage says the guide has already been seen" time="0.006">
+    </testcase>
+    <testcase classname="useTutorialGuide removes the seen flag and restarts the guide" name="useTutorialGuide removes the seen flag and restarts the guide" time="0.02">
+    </testcase>
+  </testsuite>
+  <testsuite name="StaffRoute" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:31" time="0.219" tests="5">
+    <testcase classname="StaffRoute redirects unauthenticated users to /signin" name="StaffRoute redirects unauthenticated users to /signin" time="0.026">
+    </testcase>
+    <testcase classname="StaffRoute shows access denied when staff role is insufficient" name="StaffRoute shows access denied when staff role is insufficient" time="0.004">
+    </testcase>
+    <testcase classname="StaffRoute admin always passes regardless of allowedStaffRoles" name="StaffRoute admin always passes regardless of allowedStaffRoles" time="0.006">
+    </testcase>
+    <testcase classname="StaffRoute moderator passes when allowedStaffRoles includes MODERATOR" name="StaffRoute moderator passes when allowedStaffRoles includes MODERATOR" time="0.004">
+    </testcase>
+    <testcase classname="StaffRoute verification coordinator is blocked from moderation-only routes" name="StaffRoute verification coordinator is blocked from moderation-only routes" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="HelpRequestCreatePage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="1.298" tests="6">
+    <testcase classname="HelpRequestCreatePage renders form fields" name="HelpRequestCreatePage renders form fields" time="0.053">
+    </testcase>
+    <testcase classname="HelpRequestCreatePage shows error when title is empty" name="HelpRequestCreatePage shows error when title is empty" time="0.094">
+    </testcase>
+    <testcase classname="HelpRequestCreatePage shows error when description is empty" name="HelpRequestCreatePage shows error when description is empty" time="0.206">
+    </testcase>
+    <testcase classname="HelpRequestCreatePage calls createHelpRequest with correct payload" name="HelpRequestCreatePage calls createHelpRequest with correct payload" time="0.256">
+    </testcase>
+    <testcase classname="HelpRequestCreatePage navigates to detail page on successful creation" name="HelpRequestCreatePage navigates to detail page on successful creation" time="0.208">
+    </testcase>
+    <testcase classname="HelpRequestCreatePage shows global error on failed creation" name="HelpRequestCreatePage shows global error on failed creation" time="0.224">
+    </testcase>
+  </testsuite>
+  <testsuite name="staffRoles helpers" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:31" time="0.103" tests="5">
+    <testcase classname="staffRoles helpers admin satisfies all elevated checks" name="staffRoles helpers admin satisfies all elevated checks" time="0.001">
+    </testcase>
+    <testcase classname="staffRoles helpers moderator can moderate but not verify" name="staffRoles helpers moderator can moderate but not verify" time="0.001">
+    </testcase>
+    <testcase classname="staffRoles helpers verification coordinator can verify but not moderate" name="staffRoles helpers verification coordinator can verify but not moderate" time="0.001">
+    </testcase>
+    <testcase classname="staffRoles helpers NONE / undefined is denied everywhere" name="staffRoles helpers NONE / undefined is denied everywhere" time="0.001">
+    </testcase>
+    <testcase classname="staffRoles helpers staffRoleLabel returns user-facing labels" name="staffRoles helpers staffRoleLabel returns user-facing labels" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="DashboardPage staff entry" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:31" time="0.253" tests="2">
+    <testcase classname="DashboardPage staff entry routes admins to the full staff dashboard instead of only user management" name="DashboardPage staff entry routes admins to the full staff dashboard instead of only user management" time="0.054">
+    </testcase>
+    <testcase classname="DashboardPage staff entry routes moderators to the full staff dashboard so both moderation tools are reachable" name="DashboardPage staff entry routes moderators to the full staff dashboard so both moderation tools are reachable" time="0.028">
+    </testcase>
+  </testsuite>
+  <testsuite name="StaffDashboardPage" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:31" time="0.138" tests="2">
+    <testcase classname="StaffDashboardPage shows admin, moderation, verification, and hub tools to admins" name="StaffDashboardPage shows admin, moderation, verification, and hub tools to admins" time="0.014">
+    </testcase>
+    <testcase classname="StaffDashboardPage does not show admin-only hub tools to moderators" name="StaffDashboardPage does not show admin-only hub tools to moderators" time="0.005">
+    </testcase>
+  </testsuite>
+  <testsuite name="PostCreatePageTutorial" errors="0" failures="0" skipped="0" timestamp="2026-05-12T16:43:30" time="1.454" tests="6">
+    <testcase classname="PostCreatePageTutorial renders the guided create-post scenario with default sample content" name="PostCreatePageTutorial renders the guided create-post scenario with default sample content" time="0.074">
+    </testcase>
+    <testcase classname="PostCreatePageTutorial advances the embedded guide and highlights the matching form field" name="PostCreatePageTutorial advances the embedded guide and highlights the matching form field" time="0.071">
+    </testcase>
+    <testcase classname="PostCreatePageTutorial validates required title and content before saving" name="PostCreatePageTutorial validates required title and content before saving" time="0.095">
+    </testcase>
+    <testcase classname="PostCreatePageTutorial clears field validation as the user fixes input" name="PostCreatePageTutorial clears field validation as the user fixes input" time="0.267">
+    </testcase>
+    <testcase classname="PostCreatePageTutorial saves a local tutorial post with trimmed content, images, and forum type" name="PostCreatePageTutorial saves a local tutorial post with trimmed content, images, and forum type" time="0.657">
+    </testcase>
+    <testcase classname="PostCreatePageTutorial navigates back to the tutorial forum from the header button" name="PostCreatePageTutorial navigates back to the tutorial forum from the header button" time="0.024">
+    </testcase>
+  </testsuite>
+</testsuites>

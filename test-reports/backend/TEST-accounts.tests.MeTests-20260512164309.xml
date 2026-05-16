@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.MeTests-20260512164309" tests="2" file="accounts/tests.py" time="0.379" timestamp="2026-05-12T16:44:02" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.MeTests" name="test_me_with_valid_token" time="0.186" timestamp="2026-05-12T16:44:02" file="accounts/tests.py" line="163">
+		<!--Authenticated user gets their profile data.-->
+	</testcase>
+	<testcase classname="accounts.tests.MeTests" name="test_me_without_token_returns_401" time="0.192" timestamp="2026-05-12T16:44:02" file="accounts/tests.py" line="173">
+		<!--Unauthenticated request to /me returns 401.-->
+	</testcase>
+</testsuite>

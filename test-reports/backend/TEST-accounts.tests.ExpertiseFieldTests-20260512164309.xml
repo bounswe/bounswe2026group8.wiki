@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.ExpertiseFieldTests-20260512164309" tests="8" file="accounts/tests.py" time="2.999" timestamp="2026-05-12T16:44:00" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_create_expertise_unauthenticated_returns_401" time="0.354" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="648">
+		<!--Unauthenticated request to create expertise returns 401.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expert_can_create_expertise_field" time="0.355" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="600">
+		<!--Expert user can add an expertise field linked to a category.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expert_can_delete_expertise_field" time="0.355" timestamp="2026-05-12T16:43:58" file="accounts/tests.py" line="623">
+		<!--Expert user can delete their own expertise field.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expert_can_list_own_expertise_fields" time="0.353" timestamp="2026-05-12T16:43:58" file="accounts/tests.py" line="613">
+		<!--Expert user can list their own expertise fields.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expertise_defaults_certification_level_to_beginner" time="0.353" timestamp="2026-05-12T16:43:58" file="accounts/tests.py" line="632">
+		<!--Omitting certification_level defaults to BEGINNER.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expertise_field_is_approved_defaults_to_true" time="0.353" timestamp="2026-05-12T16:43:59" file="accounts/tests.py" line="607">
+		<!--Newly created expertise fields are approved by default.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_expertise_fields_not_visible_across_users" time="0.527" timestamp="2026-05-12T16:43:59" file="accounts/tests.py" line="654">
+		<!--Expert can only see their own expertise fields, not other users'.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseFieldTests" name="test_standard_user_cannot_create_expertise_field" time="0.350" timestamp="2026-05-12T16:44:00" file="accounts/tests.py" line="641">
+		<!--Standard user is forbidden from creating expertise fields.-->
+	</testcase>
+</testsuite>

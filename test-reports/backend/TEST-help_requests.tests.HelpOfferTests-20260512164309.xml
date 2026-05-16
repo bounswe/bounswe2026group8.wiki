@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpOfferTests-20260512164309" tests="11" file="help_requests/tests.py" time="4.612" timestamp="2026-05-12T16:44:32" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_create_help_offer" time="0.407" timestamp="2026-05-12T16:44:28" file="help_requests/tests.py" line="402">
+		<!--Authenticated user can create a help offer.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_create_help_offer_as_expert" time="0.414" timestamp="2026-05-12T16:44:28" file="help_requests/tests.py" line="421">
+		<!--Expert users can also create offers.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_create_help_offer_unauthenticated" time="0.405" timestamp="2026-05-12T16:44:29" file="help_requests/tests.py" line="410">
+		<!--Unauthenticated offer creation returns 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_create_help_offer_without_hub" time="0.416" timestamp="2026-05-12T16:44:29" file="help_requests/tests.py" line="415">
+		<!--Hub is optional for offers.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_delete_help_offer_by_author" time="0.421" timestamp="2026-05-12T16:44:29" file="help_requests/tests.py" line="465">
+		<!--Author can delete their own offer.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_delete_help_offer_by_non_author" time="0.416" timestamp="2026-05-12T16:44:30" file="help_requests/tests.py" line="472">
+		<!--Non-author gets 403 when trying to delete an offer.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_delete_help_offer_unauthenticated" time="0.416" timestamp="2026-05-12T16:44:30" file="help_requests/tests.py" line="478">
+		<!--Unauthenticated offer delete returns 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_list_help_offers" time="0.436" timestamp="2026-05-12T16:44:31" file="help_requests/tests.py" line="429">
+		<!--GET /help-offers/ returns all offers.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_list_help_offers_filter_by_category" time="0.433" timestamp="2026-05-12T16:44:31" file="help_requests/tests.py" line="453">
+		<!--Filtering by category returns only matching offers.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_list_help_offers_filter_by_hub" time="0.439" timestamp="2026-05-12T16:44:32" file="help_requests/tests.py" line="444">
+		<!--Filtering by hub_id returns only offers for that hub.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpOfferTests" name="test_list_help_offers_unauthenticated" time="0.408" timestamp="2026-05-12T16:44:32" file="help_requests/tests.py" line="439">
+		<!--Unauthenticated offer list returns 401.-->
+	</testcase>
+</testsuite>

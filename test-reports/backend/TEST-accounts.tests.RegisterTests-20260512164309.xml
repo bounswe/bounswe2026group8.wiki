@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.RegisterTests-20260512164309" tests="8" file="accounts/tests.py" time="0.928" timestamp="2026-05-12T16:44:04" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.RegisterTests" name="test_password_is_hashed" time="0.190" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="86">
+		<!--Passwords must never be stored in plaintext.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_duplicate_email_rejected" time="0.184" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="61">
+		<!--Registering with an already-used email is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_expert_user" time="0.185" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="43">
+		<!--Expert user can register; expertise areas are added separately via /expertise.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_invalid_role_rejected" time="0.003" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="75">
+		<!--An invalid role value is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_missing_required_fields" time="0.002" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="81">
+		<!--Submitting an empty body is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_password_mismatch_rejected" time="0.003" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="68">
+		<!--Mismatched password and confirm_password is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_standard_user" time="0.181" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="35">
+		<!--Standard user can register without expertise_field.-->
+	</testcase>
+	<testcase classname="accounts.tests.RegisterTests" name="test_register_standard_user_without_optional_fields" time="0.181" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="56">
+		<!--Neighborhood field is optional for standard users.-->
+	</testcase>
+</testsuite>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bounswe2026group8.emergencyhub.ForumModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-05-12T16:42:51" hostname="runnervmeorf1" time="0.027">
+  <properties/>
+  <testcase name="standard author role is distinguishable" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.003"/>
+  <testcase name="post userVote is UP when user upvoted" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="upvote and downvote counts are independent" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="post with userHasReposted true cannot be reposted again" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="post userVote is null when user has not voted" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="upvote and downvote are distinct" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="global post type is valid" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="vote request with upvote type" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="post with userHasReposted false can be reposted" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="sending same vote type when already voted should toggle off" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="urgent post type is valid" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="create post defaults image urls to empty" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.01"/>
+  <testcase name="expert author role is distinguishable" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="standard post type is valid" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="post userVote is DOWN when user downvoted" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.001"/>
+  <testcase name="create post defaults hub to null" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.001"/>
+  <testcase name="vote request with downvote type" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="sending different vote type switches vote" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <testcase name="post without repost origin is not a repost" classname="com.bounswe2026group8.emergencyhub.ForumModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

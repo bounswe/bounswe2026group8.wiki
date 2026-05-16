@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpRequestTakeOnReleaseTests-20260512164309" tests="16" file="help_requests/tests.py" time="6.418" timestamp="2026-05-12T16:44:52" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_already_assigned_cannot_be_taken" time="0.570" timestamp="2026-05-12T16:44:46" file="help_requests/tests.py" line="1017">
+		<!--A second expert gets 409 when trying to take on an already-assigned request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_assigned_expert_can_release" time="0.394" timestamp="2026-05-12T16:44:47" file="help_requests/tests.py" line="1027">
+		<!--The assigned expert can release the request, returning it to OPEN.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_expert_comment_does_not_trigger_expert_responding_label" time="0.385" timestamp="2026-05-12T16:44:47" file="help_requests/tests.py" line="1135">
+		<!--An expert commenting does NOT set is_expert_responding to true.-->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_expert_with_matching_expertise_can_take_on" time="0.375" timestamp="2026-05-12T16:44:48" file="help_requests/tests.py" line="987">
+		<!--Expert with MEDICAL expertise can take on a MEDICAL request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_expert_without_matching_expertise_cannot_take_on" time="0.364" timestamp="2026-05-12T16:44:48" file="help_requests/tests.py" line="999">
+		<!--Expert with MEDICAL expertise cannot take on a SHELTER request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_is_expert_responding_false_when_not_assigned" time="0.368" timestamp="2026-05-12T16:44:48" file="help_requests/tests.py" line="1127">
+		<!--API response shows is_expert_responding=false when no expert is assigned.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_is_expert_responding_true_when_assigned" time="0.392" timestamp="2026-05-12T16:44:49" file="help_requests/tests.py" line="1118">
+		<!--API response shows is_expert_responding=true when an expert is assigned.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_non_assigned_expert_cannot_release" time="0.556" timestamp="2026-05-12T16:44:49" file="help_requests/tests.py" line="1040">
+		<!--An expert who is not assigned gets 403 on release.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_requester_can_resolve_with_assigned_expert" time="0.396" timestamp="2026-05-12T16:44:50" file="help_requests/tests.py" line="1069">
+		<!--Requester can mark a request as RESOLVED even when an expert is assigned.-->
+		<system-out><![CDATA[🎉 MISSION ACCOMPLISHED! expert@example.com resolved a request and reached Level 1 Responder!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_requester_can_resolve_without_assigned_expert" time="0.368" timestamp="2026-05-12T16:44:50" file="help_requests/tests.py" line="1081">
+		<!--Requester can resolve a request that has no assigned expert.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_requester_cannot_take_on_own_request" time="0.364" timestamp="2026-05-12T16:44:50" file="help_requests/tests.py" line="1008">
+		<!--Even an expert cannot take on a request they authored.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_resolved_keeps_assigned_expert" time="0.400" timestamp="2026-05-12T16:44:51" file="help_requests/tests.py" line="1092">
+		<!--After resolving, assigned_expert is preserved (not cleared).-->
+		<system-out><![CDATA[🎉 MISSION ACCOMPLISHED! expert@example.com resolved a request and reached Level 1 Responder!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_resolved_request_cannot_be_released" time="0.378" timestamp="2026-05-12T16:44:51" file="help_requests/tests.py" line="1059">
+		<!--A RESOLVED request rejects release with 400.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_resolved_request_cannot_be_taken_on" time="0.363" timestamp="2026-05-12T16:44:51" file="help_requests/tests.py" line="1050">
+		<!--A RESOLVED request rejects take-on with 400.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_resolved_without_expert_keeps_null" time="0.379" timestamp="2026-05-12T16:44:52" file="help_requests/tests.py" line="1106">
+		<!--Resolving with no assigned expert leaves assigned_expert as null.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestTakeOnReleaseTests" name="test_standard_user_cannot_take_on" time="0.364" timestamp="2026-05-12T16:44:52" file="help_requests/tests.py" line="976">
+		<!--Standard users are rejected with 403.-->
+	</testcase>
+</testsuite>

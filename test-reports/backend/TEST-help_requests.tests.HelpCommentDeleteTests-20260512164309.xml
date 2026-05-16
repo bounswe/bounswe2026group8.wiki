@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpCommentDeleteTests-20260512164309" tests="5" file="help_requests/tests.py" time="1.854" timestamp="2026-05-12T16:44:24" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpCommentDeleteTests" name="test_author_can_delete_own_comment" time="0.384" timestamp="2026-05-12T16:44:23" file="help_requests/tests.py" line="879">
+		<!--Comment author can delete their own comment — returns 204.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentDeleteTests" name="test_delete_decrements_comment_count" time="0.377" timestamp="2026-05-12T16:44:23" file="help_requests/tests.py" line="888">
+		<!--Deleting a comment decrements comment_count on the parent request.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentDeleteTests" name="test_delete_nonexistent_comment_returns_404" time="0.349" timestamp="2026-05-12T16:44:24" file="help_requests/tests.py" line="914">
+		<!--Deleting a comment that does not exist returns 404.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentDeleteTests" name="test_non_author_cannot_delete_comment" time="0.373" timestamp="2026-05-12T16:44:24" file="help_requests/tests.py" line="897">
+		<!--A user who did not write the comment gets 403.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentDeleteTests" name="test_unauthenticated_cannot_delete_comment" time="0.370" timestamp="2026-05-12T16:44:24" file="help_requests/tests.py" line="906">
+		<!--Unauthenticated request returns 401.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+</testsuite>

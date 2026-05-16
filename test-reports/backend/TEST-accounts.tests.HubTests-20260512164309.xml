@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.HubTests-20260512164309" tests="2" file="accounts/tests.py" time="0.010" timestamp="2026-05-12T16:44:00" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.HubTests" name="test_hub_has_name_and_slug" time="0.007" timestamp="2026-05-12T16:44:00" file="accounts/tests.py" line="216">
+		<!--Hub list returns name and slug fields.-->
+	</testcase>
+	<testcase classname="accounts.tests.HubTests" name="test_list_hubs_public" time="0.003" timestamp="2026-05-12T16:44:00" file="accounts/tests.py" line="210">
+		<!--Anyone can list hubs without authentication.-->
+	</testcase>
+</testsuite>

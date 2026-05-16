@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-05-12T16:42:51" hostname="runnervmeorf1" time="0.029">
+  <properties/>
+  <testcase name="production base url strips api prefix for media paths" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.027"/>
+  <testcase name="base url without trailing slash still works" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.0"/>
+  <testcase name="relative path gets base url prepended" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.001"/>
+  <testcase name="absolute https url is returned unchanged" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.0"/>
+  <testcase name="base url trailing slash is not duplicated" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.0"/>
+  <testcase name="absolute http url is returned unchanged" classname="com.bounswe2026group8.emergencyhub.util.ImageUrlResolverTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

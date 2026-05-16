@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.ForumModerationTests-20260512164309" tests="8" file="accounts/test_staff.py" time="7.336" timestamp="2026-05-12T16:43:32" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_admin_can_remove_post" time="0.905" timestamp="2026-05-12T16:43:25" file="accounts/test_staff.py" line="404">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_hidden_post_is_404_for_non_staff" time="1.093" timestamp="2026-05-12T16:43:26" file="accounts/test_staff.py" line="423">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_hide_requires_reason" time="0.881" timestamp="2026-05-12T16:43:27" file="accounts/test_staff.py" line="384">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_moderation_queue_lists_reported_or_hidden" time="0.903" timestamp="2026-05-12T16:43:28" file="accounts/test_staff.py" line="455">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_moderator_can_delete_any_comment" time="0.890" timestamp="2026-05-12T16:43:29" file="accounts/test_staff.py" line="443">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_moderator_can_hide_post" time="0.894" timestamp="2026-05-12T16:43:30" file="accounts/test_staff.py" line="371">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_non_staff_cannot_moderate" time="0.878" timestamp="2026-05-12T16:43:31" file="accounts/test_staff.py" line="414">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.ForumModerationTests" name="test_restore_does_not_require_reason" time="0.890" timestamp="2026-05-12T16:43:32" file="accounts/test_staff.py" line="392">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpRequestNotificationTests-20260512164309" tests="14" file="help_requests/tests.py" time="7.564" timestamp="2026-05-12T16:44:46" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_author_excluded_from_notification" time="0.552" timestamp="2026-05-12T16:44:39" file="help_requests/tests.py" line="521">
+		<!--The request author does not receive a notification, even if they are an expert.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_expertise_only_setting_skips_fallback_notification" time="0.540" timestamp="2026-05-12T16:44:39" file="help_requests/tests.py" line="615">
+		<!--Experts can opt out of fallback notifications outside their expertise.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_experts_in_other_hub_not_notified" time="0.719" timestamp="2026-05-12T16:44:40" file="help_requests/tests.py" line="544">
+		<!--Experts in a different hub do not receive a notification.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_fallback_notifies_all_hub_experts_when_no_match" time="0.537" timestamp="2026-05-12T16:44:41" file="help_requests/tests.py" line="681">
+		<!--When no matching expert exists, all hub experts are notified as fallback.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_fcm_failure_does_not_break_create" time="0.538" timestamp="2026-05-12T16:44:41" file="help_requests/tests.py" line="648">
+		<!--If FCM raises an exception, the help request is still created successfully.-->
+		<system-err><![CDATA[FCM help-request: failed to send multicast
+Traceback (most recent call last):
+  File "/home/runner/work/bounswe2026group8/bounswe2026group8/backend/help_requests/notifications.py", line 104, in _send_expert_multicast
+    response = messaging.send_each_for_multicast(message)
+  File "/opt/hostedtoolcache/Python/3.10.20/x64/lib/python3.10/unittest/mock.py", line 1114, in __call__
+    return self._mock_call(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.10.20/x64/lib/python3.10/unittest/mock.py", line 1118, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.10.20/x64/lib/python3.10/unittest/mock.py", line 1173, in _execute_mock_call
+    raise effect
+Exception: FCM unavailable
+]]></system-err>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_help_request_notifications_respect_opt_out" time="0.363" timestamp="2026-05-12T16:44:41" file="help_requests/tests.py" line="601">
+		<!--Experts who disable help request notifications are not notified.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_no_fcm_call_when_no_expert_tokens" time="0.369" timestamp="2026-05-12T16:44:42" file="help_requests/tests.py" line="591">
+		<!--If no experts have FCM tokens, send_each_for_multicast is not called.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_no_notification_without_hub" time="0.530" timestamp="2026-05-12T16:44:42" file="help_requests/tests.py" line="560">
+		<!--Help requests without a hub skip notifications entirely.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_notification_payload_contains_request_details" time="0.536" timestamp="2026-05-12T16:44:43" file="help_requests/tests.py" line="629">
+		<!--Notification data payload includes request_id, title, category, and urgency.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_notification_sent_to_hub_experts" time="0.715" timestamp="2026-05-12T16:44:44" file="help_requests/tests.py" line="506">
+		<!--Experts in the same hub receive a notification when a help request is created.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_only_matching_expert_notified_primary" time="0.721" timestamp="2026-05-12T16:44:44" file="help_requests/tests.py" line="659">
+		<!--Only experts whose approved expertise matches the request category are notified.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_other_category_valid_for_help_request" time="0.358" timestamp="2026-05-12T16:44:45" file="help_requests/tests.py" line="721">
+		<!--Help request can be created with category OTHER.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_requester_notified_when_no_matching_expert" time="0.544" timestamp="2026-05-12T16:44:45" file="help_requests/tests.py" line="698">
+		<!--Requester receives an FCM notification when no matching expert is found.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestNotificationTests" name="test_standard_users_not_notified" time="0.542" timestamp="2026-05-12T16:44:46" file="help_requests/tests.py" line="571">
+		<!--Standard (non-expert) users with FCM tokens do not receive notifications.-->
+	</testcase>
+</testsuite>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpCommentTests-20260512164309" tests="8" file="help_requests/tests.py" time="2.966" timestamp="2026-05-12T16:44:27" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_comment_count_increments" time="0.395" timestamp="2026-05-12T16:44:25" file="help_requests/tests.py" line="317">
+		<!--comment_count on the parent request increments when a comment is created.-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_comment_includes_author_role" time="0.369" timestamp="2026-05-12T16:44:25" file="help_requests/tests.py" line="307">
+		<!--Comment response includes the author's role for expert badge display.-->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_create_comment" time="0.369" timestamp="2026-05-12T16:44:26" file="help_requests/tests.py" line="281">
+		<!--Authenticated user can create a comment on a help request.-->
+		<system-out><![CDATA[🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_create_comment_on_nonexistent_request" time="0.349" timestamp="2026-05-12T16:44:26" file="help_requests/tests.py" line="300">
+		<!--Commenting on a non-existent request returns 404.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_create_comment_unauthenticated" time="0.362" timestamp="2026-05-12T16:44:26" file="help_requests/tests.py" line="292">
+		<!--Unauthenticated comment creation returns 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_list_comments_empty" time="0.368" timestamp="2026-05-12T16:44:27" file="help_requests/tests.py" line="252">
+		<!--A fresh help request has no comments.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_list_comments_ordered_by_created_at" time="0.394" timestamp="2026-05-12T16:44:27" file="help_requests/tests.py" line="259">
+		<!--Comments are returned oldest-first (ascending created_at).-->
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+🎉 LEVEL UP! expert@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="help_requests.tests.HelpCommentTests" name="test_list_comments_unauthenticated" time="0.359" timestamp="2026-05-12T16:44:27" file="help_requests/tests.py" line="273">
+		<!--Unauthenticated comment list returns 401.-->
+	</testcase>
+</testsuite>

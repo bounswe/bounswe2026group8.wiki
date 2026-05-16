@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.StaffHubTests-20260512164309" tests="4" file="accounts/test_staff.py" time="3.532" timestamp="2026-05-12T16:43:49" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.StaffHubTests" name="test_admin_can_create_hub" time="0.895" timestamp="2026-05-12T16:43:47" file="accounts/test_staff.py" line="301"/>
+	<testcase classname="accounts.test_staff.StaffHubTests" name="test_admin_can_update_hub" time="0.878" timestamp="2026-05-12T16:43:48" file="accounts/test_staff.py" line="313"/>
+	<testcase classname="accounts.test_staff.StaffHubTests" name="test_hub_delete_requires_confirmation" time="0.884" timestamp="2026-05-12T16:43:49" file="accounts/test_staff.py" line="324"/>
+	<testcase classname="accounts.test_staff.StaffHubTests" name="test_non_admin_cannot_manage_hubs" time="0.875" timestamp="2026-05-12T16:43:49" file="accounts/test_staff.py" line="335"/>
+</testsuite>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.ImageUploadTests-20260512164309" tests="6" file="help_requests/tests.py" time="2.143" timestamp="2026-05-12T16:44:54" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_file_too_large_returns_400" time="0.380" timestamp="2026-05-12T16:44:53" file="help_requests/tests.py" line="840">
+		<!--400 when a file exceeds the 5 MB limit.-->
+	</testcase>
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_invalid_file_type_returns_400" time="0.355" timestamp="2026-05-12T16:44:53" file="help_requests/tests.py" line="831">
+		<!--400 when an unsupported MIME type is uploaded.-->
+	</testcase>
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_multiple_images" time="0.353" timestamp="2026-05-12T16:44:53" file="help_requests/tests.py" line="814">
+		<!--201 with a list of two URLs when two valid files are uploaded.-->
+	</testcase>
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_no_files_returns_400" time="0.352" timestamp="2026-05-12T16:44:54" file="help_requests/tests.py" line="826">
+		<!--400 when no files are provided.-->
+	</testcase>
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_single_image" time="0.352" timestamp="2026-05-12T16:44:54" file="help_requests/tests.py" line="802">
+		<!--201 with a list of one URL for a valid single-file upload.-->
+	</testcase>
+	<testcase classname="help_requests.tests.ImageUploadTests" name="test_upload_unauthenticated_returns_401" time="0.351" timestamp="2026-05-12T16:44:54" file="help_requests/tests.py" line="852">
+		<!--401 when no auth token is provided.-->
+	</testcase>
+</testsuite>

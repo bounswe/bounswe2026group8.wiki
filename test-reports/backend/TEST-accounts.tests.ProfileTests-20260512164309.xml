@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.ProfileTests-20260512164309" tests="3" file="accounts/tests.py" time="0.575" timestamp="2026-05-12T16:44:03" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.ProfileTests" name="test_get_profile" time="0.201" timestamp="2026-05-12T16:44:02" file="accounts/tests.py" line="262">
+		<!--GET /profile returns the user's extended profile.-->
+	</testcase>
+	<testcase classname="accounts.tests.ProfileTests" name="test_get_profile_unauthenticated_returns_401" time="0.185" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="273">
+		<!--Unauthenticated GET /profile returns 401.-->
+	</testcase>
+	<testcase classname="accounts.tests.ProfileTests" name="test_patch_profile_updates_bio" time="0.189" timestamp="2026-05-12T16:44:03" file="accounts/tests.py" line="267">
+		<!--PATCH /profile can update bio.-->
+	</testcase>
+</testsuite>

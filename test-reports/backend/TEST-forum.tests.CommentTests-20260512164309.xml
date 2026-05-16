@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="forum.tests.CommentTests-20260512164309" tests="5" file="forum/tests.py" time="1.952" timestamp="2026-05-12T16:44:10" failures="0" errors="0" skipped="0">
+	<testcase classname="forum.tests.CommentTests" name="test_comment_unauthenticated" time="0.421" timestamp="2026-05-12T16:44:08" file="forum/tests.py" line="180">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.CommentTests" name="test_create_comment" time="0.375" timestamp="2026-05-12T16:44:08" file="forum/tests.py" line="152">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.CommentTests" name="test_delete_other_user_comment_forbidden" time="0.377" timestamp="2026-05-12T16:44:09" file="forum/tests.py" line="173">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.CommentTests" name="test_delete_own_comment" time="0.380" timestamp="2026-05-12T16:44:09" file="forum/tests.py" line="165">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.CommentTests" name="test_list_comments" time="0.400" timestamp="2026-05-12T16:44:10" file="forum/tests.py" line="158">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! alice@example.com reached Level 1 for Commenter!
+🎉 LEVEL UP! bob@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+</testsuite>

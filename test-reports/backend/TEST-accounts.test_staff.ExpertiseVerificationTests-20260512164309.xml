@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.ExpertiseVerificationTests-20260512164309" tests="7" file="accounts/test_staff.py" time="6.199" timestamp="2026-05-12T16:43:24" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_editing_expertise_resets_to_pending" time="0.893" timestamp="2026-05-12T16:43:19" file="accounts/test_staff.py" line="620"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_only_verifier_or_admin_can_decide" time="0.879" timestamp="2026-05-12T16:43:20" file="accounts/test_staff.py" line="611"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_pending_default" time="0.878" timestamp="2026-05-12T16:43:21" file="accounts/test_staff.py" line="560"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_pending_queue" time="0.903" timestamp="2026-05-12T16:43:22" file="accounts/test_staff.py" line="644"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_rejection_requires_note" time="0.878" timestamp="2026-05-12T16:43:23" file="accounts/test_staff.py" line="584"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_reopen_clears_reviewer" time="0.883" timestamp="2026-05-12T16:43:23" file="accounts/test_staff.py" line="592"/>
+	<testcase classname="accounts.test_staff.ExpertiseVerificationTests" name="test_verifier_can_approve" time="0.884" timestamp="2026-05-12T16:43:24" file="accounts/test_staff.py" line="566"/>
+</testsuite>

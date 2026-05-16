@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="forum.tests.PostCRUDTests-20260512164309" tests="15" file="forum/tests.py" time="5.939" timestamp="2026-05-12T16:44:15" failures="0" errors="0" skipped="0">
+	<testcase classname="forum.tests.PostCRUDTests" name="test_create_global_post_no_hub" time="0.381" timestamp="2026-05-12T16:44:10" file="forum/tests.py" line="82">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_create_post" time="0.385" timestamp="2026-05-12T16:44:10" file="forum/tests.py" line="43">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_create_post_unauthenticated" time="0.373" timestamp="2026-05-12T16:44:11" file="forum/tests.py" line="49"/>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_create_standard_post_requires_hub" time="0.376" timestamp="2026-05-12T16:44:11" file="forum/tests.py" line="93"/>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_delete_post_by_author" time="0.410" timestamp="2026-05-12T16:44:11" file="forum/tests.py" line="130">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_delete_post_by_non_author_forbidden" time="0.391" timestamp="2026-05-12T16:44:12" file="forum/tests.py" line="136">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_get_post_detail" time="0.396" timestamp="2026-05-12T16:44:12" file="forum/tests.py" line="112">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_hidden_posts_excluded_from_list" time="0.394" timestamp="2026-05-12T16:44:13" file="forum/tests.py" line="141">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_list_global_posts_ignore_hub_filter" time="0.404" timestamp="2026-05-12T16:44:13" file="forum/tests.py" line="101">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_list_posts" time="0.410" timestamp="2026-05-12T16:44:13" file="forum/tests.py" line="53">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_list_posts_filtered_by_author" time="0.404" timestamp="2026-05-12T16:44:14" file="forum/tests.py" line="75">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_list_posts_filtered_by_forum_type" time="0.409" timestamp="2026-05-12T16:44:14" file="forum/tests.py" line="68">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_list_posts_filtered_by_hub" time="0.408" timestamp="2026-05-12T16:44:15" file="forum/tests.py" line="60">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_update_post_by_author" time="0.402" timestamp="2026-05-12T16:44:15" file="forum/tests.py" line="119">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.PostCRUDTests" name="test_update_post_by_non_author_forbidden" time="0.395" timestamp="2026-05-12T16:44:15" file="forum/tests.py" line="125">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+</testsuite>

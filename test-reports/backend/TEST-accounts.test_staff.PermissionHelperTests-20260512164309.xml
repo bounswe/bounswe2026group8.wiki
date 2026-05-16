@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.PermissionHelperTests-20260512164309" tests="5" file="accounts/test_staff.py" time="4.999" timestamp="2026-05-12T16:43:42" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.PermissionHelperTests" name="test_admin_helpers" time="0.991" timestamp="2026-05-12T16:43:38" file="accounts/test_staff.py" line="84"/>
+	<testcase classname="accounts.test_staff.PermissionHelperTests" name="test_inactive_user_loses_authority" time="1.002" timestamp="2026-05-12T16:43:39" file="accounts/test_staff.py" line="104"/>
+	<testcase classname="accounts.test_staff.PermissionHelperTests" name="test_moderator_helpers" time="0.999" timestamp="2026-05-12T16:43:40" file="accounts/test_staff.py" line="89"/>
+	<testcase classname="accounts.test_staff.PermissionHelperTests" name="test_standard_user_helpers" time="1.009" timestamp="2026-05-12T16:43:41" file="accounts/test_staff.py" line="99"/>
+	<testcase classname="accounts.test_staff.PermissionHelperTests" name="test_verifier_helpers" time="0.997" timestamp="2026-05-12T16:43:42" file="accounts/test_staff.py" line="94"/>
+</testsuite>

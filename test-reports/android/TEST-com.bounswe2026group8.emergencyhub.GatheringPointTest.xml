@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bounswe2026group8.emergencyhub.GatheringPointTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-05-12T16:42:51" hostname="runnervmeorf1" time="0.005">
+  <properties/>
+  <testcase name="valid type values are hospital" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="radius constant is 5km" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="two points with different coordinates are not equal" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="valid type values are shelter" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="creates gathering point with all fields" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.002"/>
+  <testcase name="region defaults to null when not provided" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="two points with same coordinates are equal" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="valid type values are fire station" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="valid type values are police" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <testcase name="region can be set explicitly" classname="com.bounswe2026group8.emergencyhub.GatheringPointTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

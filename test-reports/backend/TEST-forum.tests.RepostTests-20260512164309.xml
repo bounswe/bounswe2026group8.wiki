@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="forum.tests.RepostTests-20260512164309" tests="4" file="forum/tests.py" time="1.509" timestamp="2026-05-12T16:44:19" failures="0" errors="0" skipped="0">
+	<testcase classname="forum.tests.RepostTests" name="test_cannot_repost_own_post" time="0.378" timestamp="2026-05-12T16:44:17" file="forum/tests.py" line="269">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.RepostTests" name="test_cannot_repost_same_post_twice" time="0.386" timestamp="2026-05-12T16:44:18" file="forum/tests.py" line="274">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.RepostTests" name="test_repost_to_another_hub" time="0.382" timestamp="2026-05-12T16:44:18" file="forum/tests.py" line="262">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+🎉 LEVEL UP! bob@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+	<testcase classname="forum.tests.RepostTests" name="test_repost_unauthenticated" time="0.363" timestamp="2026-05-12T16:44:19" file="forum/tests.py" line="281">
+		<system-out><![CDATA[🎉 LEVEL UP! alice@example.com reached Forum Active Level 1!
+]]></system-out>
+	</testcase>
+</testsuite>

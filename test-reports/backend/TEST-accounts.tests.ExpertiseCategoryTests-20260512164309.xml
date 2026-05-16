@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.ExpertiseCategoryTests-20260512164309" tests="9" file="accounts/tests.py" time="0.014" timestamp="2026-05-12T16:43:57" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_all_seeded_categories_are_active" time="0.002" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="516"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_expertise_category_str" time="0.002" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="512"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_food_group_has_two_categories" time="0.001" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="504"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_inactive_category_excluded_from_serializer_queryset" time="0.003" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="520">
+		<!--An inactive category must not be selectable via the registration API.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_medical_group_has_five_categories" time="0.001" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="491">
+		<!--Five expertise areas map to the MEDICAL help-request category.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_other_group_has_one_category" time="0.001" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="508"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_predefined_categories_seeded" time="0.001" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="487">
+		<!--Migration must have seeded all 13 predefined categories.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_shelter_group_has_three_categories" time="0.001" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="496"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryTests" name="test_transport_group_has_two_categories" time="0.001" timestamp="2026-05-12T16:43:57" file="accounts/tests.py" line="500"/>
+</testsuite>

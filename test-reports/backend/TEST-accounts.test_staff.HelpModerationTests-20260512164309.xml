@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.test_staff.HelpModerationTests-20260512164309" tests="6" file="accounts/test_staff.py" time="5.477" timestamp="2026-05-12T16:43:37" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_help_moderation_queues" time="0.902" timestamp="2026-05-12T16:43:33" file="accounts/test_staff.py" line="531"/>
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_moderator_can_delete_help_comment" time="0.881" timestamp="2026-05-12T16:43:33" file="accounts/test_staff.py" line="509">
+		<system-out><![CDATA[🎉 LEVEL UP! standard@example.com reached Level 1 for Commenter!
+]]></system-out>
+	</testcase>
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_moderator_can_delete_help_offer" time="0.873" timestamp="2026-05-12T16:43:34" file="accounts/test_staff.py" line="499"/>
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_moderator_can_delete_help_request" time="0.878" timestamp="2026-05-12T16:43:35" file="accounts/test_staff.py" line="489"/>
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_non_staff_blocked_from_help_moderation_queue" time="0.882" timestamp="2026-05-12T16:43:36" file="accounts/test_staff.py" line="541"/>
+	<testcase classname="accounts.test_staff.HelpModerationTests" name="test_non_staff_cannot_delete_others_help_content" time="1.062" timestamp="2026-05-12T16:43:37" file="accounts/test_staff.py" line="523"/>
+</testsuite>

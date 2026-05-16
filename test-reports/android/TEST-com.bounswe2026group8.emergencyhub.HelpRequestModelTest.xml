@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-05-12T16:42:51" hostname="runnervmeorf1" time="0.01">
+  <properties/>
+  <testcase name="medical category is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.001"/>
+  <testcase name="resolved status is a known value" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="shelter category is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="expert responding status is a known value" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="low urgency is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="medium urgency is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="author role expert is distinguishable from standard" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="comment count is initialized from api response" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="create request defaults hub to null" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.001"/>
+  <testcase name="food category is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="open status is a known value" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="create request defaults image urls to empty list" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="high urgency is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="create request location fields are optional" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="transport category is valid" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <testcase name="create request with location fields" classname="com.bounswe2026group8.emergencyhub.HelpRequestModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

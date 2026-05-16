@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.LogoutTests-20260512164309" tests="2" file="accounts/tests.py" time="0.366" timestamp="2026-05-12T16:44:01" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.LogoutTests" name="test_logout_returns_success" time="0.191" timestamp="2026-05-12T16:44:01" file="accounts/tests.py" line="192">
+		<!--Logging out returns a success message.-->
+	</testcase>
+	<testcase classname="accounts.tests.LogoutTests" name="test_logout_without_token_returns_401" time="0.175" timestamp="2026-05-12T16:44:01" file="accounts/tests.py" line="199">
+		<!--Unauthenticated logout attempt returns 401.-->
+	</testcase>
+</testsuite>

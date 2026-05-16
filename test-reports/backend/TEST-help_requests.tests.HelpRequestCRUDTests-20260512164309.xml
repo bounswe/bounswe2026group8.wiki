@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="help_requests.tests.HelpRequestCRUDTests-20260512164309" tests="17" file="help_requests/tests.py" time="6.164" timestamp="2026-05-12T16:44:38" failures="0" errors="0" skipped="0">
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_create_help_request" time="0.378" timestamp="2026-05-12T16:44:32" file="help_requests/tests.py" line="103">
+		<!--Authenticated user can create a help request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_create_help_request_defaults_urgency_to_low" time="0.356" timestamp="2026-05-12T16:44:33" file="help_requests/tests.py" line="126">
+		<!--If urgency is not provided, it defaults to LOW.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_create_help_request_unauthenticated" time="0.347" timestamp="2026-05-12T16:44:33" file="help_requests/tests.py" line="115">
+		<!--Unauthenticated requests return 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_create_help_request_without_hub" time="0.356" timestamp="2026-05-12T16:44:33" file="help_requests/tests.py" line="120">
+		<!--Hub is optional — a request can be general.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_delete_help_request_by_author" time="0.362" timestamp="2026-05-12T16:44:34" file="help_requests/tests.py" line="226">
+		<!--Author can delete their own help request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_delete_help_request_by_non_author" time="0.358" timestamp="2026-05-12T16:44:34" file="help_requests/tests.py" line="233">
+		<!--Non-author gets 403 when trying to delete.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_delete_help_request_unauthenticated" time="0.357" timestamp="2026-05-12T16:44:35" file="help_requests/tests.py" line="239">
+		<!--Unauthenticated delete returns 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_get_help_request_detail" time="0.365" timestamp="2026-05-12T16:44:35" file="help_requests/tests.py" line="178">
+		<!--GET /help-requests/{id}/ returns full detail including location.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_get_help_request_detail_not_found" time="0.351" timestamp="2026-05-12T16:44:35" file="help_requests/tests.py" line="192">
+		<!--Requesting a non-existent ID returns 404.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_list_help_requests" time="0.379" timestamp="2026-05-12T16:44:36" file="help_requests/tests.py" line="140">
+		<!--GET /help-requests/ returns all help requests.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_list_help_requests_filter_by_category" time="0.373" timestamp="2026-05-12T16:44:36" file="help_requests/tests.py" line="162">
+		<!--Filtering by category returns only matching requests.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_list_help_requests_filter_by_hub" time="0.375" timestamp="2026-05-12T16:44:36" file="help_requests/tests.py" line="153">
+		<!--Filtering by hub_id returns only requests for that hub.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_list_help_requests_filter_category_case_insensitive" time="0.377" timestamp="2026-05-12T16:44:37" file="help_requests/tests.py" line="170">
+		<!--Category filter is case-insensitive (lowercase input works).-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_list_help_requests_unauthenticated" time="0.347" timestamp="2026-05-12T16:44:37" file="help_requests/tests.py" line="148">
+		<!--Unauthenticated list requests return 401.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_update_help_request_by_author" time="0.368" timestamp="2026-05-12T16:44:37" file="help_requests/tests.py" line="199">
+		<!--Author can update their own help request.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_update_help_request_by_non_author" time="0.358" timestamp="2026-05-12T16:44:38" file="help_requests/tests.py" line="208">
+		<!--Non-author gets 403 when trying to update.-->
+	</testcase>
+	<testcase classname="help_requests.tests.HelpRequestCRUDTests" name="test_update_help_request_unauthenticated" time="0.358" timestamp="2026-05-12T16:44:38" file="help_requests/tests.py" line="216">
+		<!--Unauthenticated update returns 401.-->
+	</testcase>
+</testsuite>

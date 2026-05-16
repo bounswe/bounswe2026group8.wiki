@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.ResourceTests-20260512164309" tests="7" file="accounts/tests.py" time="1.589" timestamp="2026-05-12T16:44:05" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.ResourceTests" name="test_create_resource" time="0.180" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="413">
+		<!--Authenticated user can create a resource.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_create_resource_missing_category_rejected" time="0.176" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="457">
+		<!--Resource without a category is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_create_resource_missing_name_rejected" time="0.176" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="450">
+		<!--Resource without a name is rejected.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_create_resource_unauthenticated_returns_401" time="0.175" timestamp="2026-05-12T16:44:04" file="accounts/tests.py" line="466">
+		<!--Unauthenticated request to create resource returns 401.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_delete_other_users_resource_returns_403" time="0.351" timestamp="2026-05-12T16:44:05" file="accounts/tests.py" line="472">
+		<!--User cannot delete another user's resource.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_delete_resource" time="0.179" timestamp="2026-05-12T16:44:05" file="accounts/tests.py" line="439">
+		<!--User can delete their own resource.-->
+	</testcase>
+	<testcase classname="accounts.tests.ResourceTests" name="test_list_resources_returns_own_resources" time="0.351" timestamp="2026-05-12T16:44:05" file="accounts/tests.py" line="420">
+		<!--GET /resources returns only the authenticated user's resources.-->
+	</testcase>
+</testsuite>

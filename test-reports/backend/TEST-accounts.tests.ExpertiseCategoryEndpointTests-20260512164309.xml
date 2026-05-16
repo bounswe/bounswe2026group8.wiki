@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="accounts.tests.ExpertiseCategoryEndpointTests-20260512164309" tests="4" file="accounts/tests.py" time="0.016" timestamp="2026-05-12T16:43:56" failures="0" errors="0" skipped="0">
+	<testcase classname="accounts.tests.ExpertiseCategoryEndpointTests" name="test_inactive_category_excluded" time="0.007" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="551"/>
+	<testcase classname="accounts.tests.ExpertiseCategoryEndpointTests" name="test_list_is_public" time="0.003" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="534">
+		<!--No authentication required.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseCategoryEndpointTests" name="test_response_shape" time="0.004" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="543">
+		<!--Each item has id, name, and help_request_category.-->
+	</testcase>
+	<testcase classname="accounts.tests.ExpertiseCategoryEndpointTests" name="test_returns_all_seeded_categories" time="0.002" timestamp="2026-05-12T16:43:56" file="accounts/tests.py" line="539"/>
+</testsuite>

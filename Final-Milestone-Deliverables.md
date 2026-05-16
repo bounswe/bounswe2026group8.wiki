@@ -1266,7 +1266,21 @@ Implemented application-level staff roles to improve platform governance, conten
 
 ##### Tool Summary
 
-- I have used AI to discover the capabilities of the frameworks we have used. I 
+- I have used AI to discover the capabilities of the frameworks we have used. I have had hands-on experience with React however have not had any experience with Django or Kotlin before. AI helped me use these frameworks to their fullest extent.
+
+- I have 
+
+##### Prompts
+
+- I really do not have the prompts I used.
+
+#### Individual Testing Efforts
+
+The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any effort to share. (Except testing the features locally but nothing to share about that)
+
+#### Additional Information
+
+- [Additional notes, if any]
 
 ---
 

@@ -1220,15 +1220,8 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 #### Individual Testing Efforts
 
-- I manually tested the features I implemented across the relevant platforms, especially:
-  - the JWT-based authentication flow,
-  - Android mobile navigation and login-related behavior,
-  - multi-language UI behavior on mobile,
-  - the expert help request take-on/release flow,
-  - badge and help request translation correctness,
-  - the “My Posts” mobile section,
-  - public profile navigation and assigned expert links.
-- I also reviewed pull requests that included testing, CI, and feature integration work, which required checking whether the introduced changes were compatible with existing project behavior.
+- Wrote unit tests for the help request take-on flow for experts (commit [4e4e8e4](https://github.com/bounswe/bounswe2026group8/commit/4e4e8e42c3544daef568761a584a2ccbeccbb88e))
+- Tested features locally
 
 #### Additional Information
 

@@ -68,7 +68,7 @@
 | Asya Betül Keskin | Mobile language support, expert help request take-on flow, badge system, authentication | [PR #265](https://github.com/bounswe/bounswe2026group8/pull/265), [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320) ; Issues [#237](https://github.com/bounswe/bounswe2026group8/issues/237), [#296](https://github.com/bounswe/bounswe2026group8/issues/296), [#319](https://github.com/bounswe/bounswe2026group8/issues/319) |
 | Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Barış Öksüz | Implemented the offline messaging and speech recognition | [#277](https://github.com/bounswe/bounswe2026group8/issues/277), [#312](https://github.com/bounswe/bounswe2026group8/issues/312) |
-| İrem Önen | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| İrem Önen | RBAC logic based on defined staff roles, Admin Panel UI (Frontend Web and Mobile), Live API documentation | [#306](https://github.com/bounswe/bounswe2026group8/issues/306), [#354](https://github.com/bounswe/bounswe2026group8/issues/354) |
 
 ---
 
@@ -1221,6 +1221,12 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 - Created the live API documentation. Documented all endpoints and ensured that the documentation is consistent with the Final SRS.
 
+- Actively took part in preparing the documents that showcase the project's progress and contribute to organization and planning: 
+    - [Git Contribution Guidelines](https://github.com/bounswe/bounswe2026group8/issues/70)
+    - [PR Template](https://github.com/bounswe/bounswe2026group8/issues/76)
+    - [Weekly Meeting 3 Notes](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-3-(03.03.2026)) and [Weekly Meeting 10 Notes](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-10-(29.04.2026))
+    - [Customer Meeting 3 Questions](https://github.com/bounswe/bounswe2026group8/wiki/Customer-Meeting-3-Questions)
+
 #### Significant Issues (Top 3 per category)
 
 ##### Code-Related
@@ -1275,7 +1281,7 @@ Helped creating the narrative and flow of the both presentations. Also took role
 This is the complete prompt I have provided OpenAI Codex while com-implementing application's staff role logic.
 
 """
-This document defines the final application-level authorization plan for Admin, Moderator, and Verification Coordinator roles in the Neighborhood Emergency Preparedness Hub.
+This document defines the final application-level authorization plan for Admin, Moderator, and Verification Coordinator roles in the Neighborhood Emergency Preparedness Hub. Please modify the necessary files in order to realize the plans in this document.
 
 `User.role` remains dedicated to community identity (`STANDARD` / `EXPERT`). Staff authorization is managed separately.
 

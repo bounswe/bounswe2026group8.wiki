@@ -1199,6 +1199,90 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 ---
 
+### 5.6 İrem Önen
+
+#### Responsibilities
+
+- Planning the content of user profile section for different user types (expert and standard), and co-implementing it.
+
+- Planning app's staff role system, and co-implementing it.
+
+- Creating live API documentation
+
+#### Main Contributions
+
+- Discussed and decided on the specifics of admin, moderator, and verification coordinator roles
+
+- Implemented backend logic for role-based access control (RBAC) based on the defined roles and permissions.
+
+- Implemented the admin panel interface to manage users, content, and system-level actions on both frontend and mobile.
+
+- Implemented role-based filtering in the forum to allow users to view content based on the creator’s user type. The filtering options include All, Experts, and Standard Users, and are applied consistently across backend, web UI, and mobile.
+
+- Created the live API documentation. Documented all endpoints and ensured that the documentation is consistent with the Final SRS.
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/238): App's Staff Roles
+    - Planned the administration system, including hierarchy levels, roles, and permission structure for the application.
+
+- Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/295): RBAC Logic based on Defined Staff Roles
+    - Implemented backend logic for role-based access control (RBAC) based on the defined staff roles (admin, moderator, and verification coordinator) and permissions.
+
+- Issue [#335](https://github.com/bounswe/bounswe2026group8/issues/349): Live API Documentation
+    - Documented all endpoints and ensured that the documentation is consistent with the Final SRS.
+
+##### Non-Code-Related
+
+- Issue [#70](https://github.com/bounswe/bounswe2026group8/issues/70): Git Contribution Guidelines
+    - Listed the rules and naming convention for git contributions in a wiki page which helped during the development and prevented mistakes and confusions.
+
+- Issue [#76](https://github.com/bounswe/bounswe2026group8/issues/76): Customer Meeting 3 Questions
+    - Organized the questions that were going to be directed to the customer during customer meeting 3, and created a wiki page listing them. Custom 
+
+- Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): Staff Roles Specifics Documentation
+    - Created a wiki page that introduces the specifics of admin, moderator, and verification coordinator roles
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#354](https://github.com/bounswe/bounswe2026group8/pull/354):
+
+**Reviewed / Merged**
+
+- PR [#327](https://github.com/bounswe/bounswe2026group8/pull/327):
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- Task planning was done by myself throughout the project. AI tools were used during implementation and while reviewing my teammates’ code. All AI-generated changes were carefully reviewed before being accepted.
+
+- Instead of directly accepting AI-generated outputs, I mainly used AI through discussions and by critically evaluating and arguing about the produced solutions.
+
+##### Prompts
+
+[Drive Link](https://drive.google.com/drive/folders/1PnsMx7booJz1zw7ihIKXVFuSE79RBEtw?usp=sharing). This isn’t all of the prompts, just a few examples to give an idea of how Codex is used.
+
+#### Individual Testing Efforts
+
+- Wrote unit tests for the Tutorial web page [#349](https://github.com/bounswe/bounswe2026group8/issues/349) .
+
+#### Additional Information
+
+I became familiar with integrating AI-assisted development tools directly into coding environments such as Visual Studio Code relatively late in the project timeline (around May 1st). Before that, I had experience using AI tools mainly through chat-based interfaces in web browsers rather than integrated development workflows.
+
+Although I actively participated in planning and coordination activities throughout the project, my implementation contribution level was relatively lower compared to my teammates during the earlier stages.
+
+Before starting to use AI-assisted tools such as CODEX within VS Code, I mainly focused on reviewing and understanding the code written by my teammates. Since this project was relatively large in scale, I was initially hesitant to make direct changes or implement major features on my own.
+
+After becoming more comfortable with integrated AI-assisted development workflows, I was able to contribute more actively to implementation tasks. This explains the noticeable increase in my code production during the later stages of the project compared to earlier periods.
+
+---
+
 ## 6. Final Software Release & Setup
 
 ### Release Information

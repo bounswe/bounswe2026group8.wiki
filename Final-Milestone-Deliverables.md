@@ -551,19 +551,19 @@ curl -X GET "https://emergencyhub.duckdns.org/api/api/badges/my-badges/" \
 
 | Screen | Link to Code | Screenshot |
 |--------|-------------|-----------|
-| [Help Request Creation] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-1) |
-| [Help Request Assignment] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-2) |
-| [Offline Messaging] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3) |
-| [Badge System] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-4)] |
+| [Help Request Creation] | [Help Request](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/HelpRequestCreatePage.jsx) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-1) |
+| [Help Request Assignment] | [Help Request Detail](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/HelpRequestDetailPage.jsx) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-2) |
+| [Offline Messaging] | [Offline Message](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/OfflineMessagesPage.jsx) & [Offline Message Detail](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/OfflineMessageDetailPage.jsx) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3) |
+| [Badge System] | [Badge System](https://github.com/bounswe/bounswe2026group8/blob/main/frontend/src/pages/MyBadgesPage.jsx) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-4)] |
 
 **Mobile Application**
 
 | Screen | Link to Code | Screenshot |
 |--------|-------------|-----------|
-| [Help Request Creation] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-1) |
-| [Help Request Assignment] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-2) |
-| [Offline Messaging] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3) |
-| [Badge System] | [Link to component] | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-4)] |
+| [Help Request Creation] | [XML File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_create_help_request.xml) & [KT File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/java/com/bounswe2026group8/emergencyhub/ui/CreateHelpRequestActivity.kt) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-1) |
+| [Help Request Assignment] | [XML File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_help_request_detail.xml) & [KT File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/java/com/bounswe2026group8/emergencyhub/ui/HelpRequestDetailActivity.kt) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-2) |
+| [Offline Messaging] | [XML File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_mesh.xml) & [KT File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/java/com/bounswe2026group8/emergencyhub/mesh/ui/MeshActivity.kt) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-3) |
+| [Badge System] | [XML File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/res/layout/activity_my_badges.xml) & [KT File](https://github.com/bounswe/bounswe2026group8/blob/main/mobile/app/src/main/java/com/bounswe2026group8/emergencyhub/ui/MyBadgesActivity.kt) | [Screenshot](https://github.com/bounswe/bounswe2026group8/wiki/Final-Milestone-Delivarables-Scenarios-Screentshots#scenario-4)] |
 
 ---
 

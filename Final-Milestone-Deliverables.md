@@ -1485,25 +1485,25 @@ I have not contributed to testing process except the local tests I have conducte
 
 **Code-Related**
 
-* Issue [#240](https://github.com/bounswe/bounswe2026group8/issues/240): Admin Panel UI**
+* Issue [#240](https://github.com/bounswe/bounswe2026group8/issues/240): **Admin Panel UI**
 Developed the comprehensive interfaces across platforms required for staff to actively manage users, moderate platform content, and execute system actions.
-* Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/241): RBAC Logic based on Defined Staff Roles**
+* Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/241): **RBAC Logic based on Defined Staff Roles**
 Constructed the backend security infrastructure to support the newly defined Admin, Moderator, and Verification Coordinator hierarchies.
-* Issue [#326](https://github.com/bounswe/bounswe2026group8/issues/326): Forum Filtering**
+* Issue [#326](https://github.com/bounswe/bounswe2026group8/issues/326): **Forum Filtering**
 Implemented logic that allows users to filter the forum posts based on the user type of the author.
 
 **Non-Code-Related**
 
-* Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/236): App's Staff Roles**
+* Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/236): **App's Staff Roles**
 Designed the foundational administration architecture, outlining the hierarchy levels, required roles, and the overall permission structure for the application.
-* Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): Staff Roles Specifics Documentation**
+* Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): **Staff Roles Specifics Documentation**
 Drafted an in-depth wiki page explicitly defining the duties, technical limits, and specifications of the Admin, Moderator, and Verification Coordinator roles.
 
 ### **Pull Requests (Created / Owned)**
 
-* PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): feat: Forum Filtering** 
+* PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): **feat: Forum Filtering** 
 - Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
-* PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): feat: Implement Staff Roles** 
+* PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): **feat: Implement Staff Roles** 
 - Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
 
 #### AI Transparency & Documentation

@@ -37,7 +37,8 @@
 
 # SCENARIO 4
 
-### 4.1) 
+### 4.1) After Dr. Sarah solved the problem, our user can mark the request as resolved
+<img width="250" src="https://github.com/user-attachments/assets/9dced7ad-febb-49e1-92e6-d8fbcbd5fd69" />
 
-
-
+### 4.2) Dr. Sarah can see her badges in the profile page
+<img width="624" height="170" alt="Ekran görüntüsü 2026-05-16 183939" src="https://github.com/user-attachments/assets/c13f2c88-52f3-415a-9a72-184533b0d2ff" />

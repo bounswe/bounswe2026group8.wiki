@@ -1203,17 +1203,17 @@ Helped creating the narrative and flow of the both presentations. Also took role
 
 #### Responsibilities
 
-- Planning the content of user profile section for different user types (expert and standard), and co-implementing it.
+- Developing a comprehensive user profile system, designing distinct features, data structures, and UI components designed to differentiate between "Expert" and "Standard" user types.
 
-- Planning app's staff role system, and co-implementing it.
+- Planning and co-implementing a multi-tier staff role system, defining the hierarchy and access control mechanisms required for secure application administration.
 
-- Creating live API documentation
+- Creating the project's live, interactive API documentation, ensuring strict alignment with the changes in system architecture
 
 #### Main Contributions
 
 - Discussed and decided on the specifics of admin, moderator, and verification coordinator roles
 
-- Implemented backend logic for role-based access control (RBAC) based on the defined roles and permissions.
+- Implemented backend logic for role-based access control (RBAC) based on the defined roles and permissions, ensuring users can only access endpoints and perform actions permitted by their assigned roles.
 
 - Implemented the admin panel interface to manage users, content, and system-level actions on both frontend and mobile.
 
@@ -1250,17 +1250,17 @@ Helped creating the narrative and flow of the both presentations. Also took role
 **Created / Owned**
 
 - PR [#354](https://github.com/bounswe/bounswe2026group8/pull/354): docs: api documentation
-Set up API documentation page (Swagger UI)
+    - Set up API documentation page (Swagger UI)
 
 - PR [#327](https://github.com/bounswe/bounswe2026group8/pull/327): feat: Forum Filtering
-Implemented role-based filtering in the forum to allow users to view content based on the creator’s user type. The filtering options include All, Experts, and Standard Users, and are applied consistently across backend, web UI, and mobile.
+    - Implemented role-based filtering in the forum to allow users to view content based on the creator’s user type. The filtering options include All, Experts, and Standard Users, and are applied consistently across backend, web UI, and mobile.
 
 - PR [#306](https://github.com/bounswe/bounswe2026group8/pull/306): feat: Implement Staff Roles
-Implemented application-level staff roles to improve platform governance, content safety, and expert verification.
+    - Implemented application-level staff roles to improve platform governance, content safety, and expert verification.
 
 **Reviewed / Merged**
 
--
+- None
 
 #### AI Transparency & Documentation
 
@@ -1274,7 +1274,8 @@ Implemented application-level staff roles to improve platform governance, conten
 
 This is the complete prompt I have provided OpenAI Codex while com-implementing application's staff role logic.
 
-"This document defines the final application-level authorization plan for Admin, Moderator, and Verification Coordinator roles in the Neighborhood Emergency Preparedness Hub.
+"""
+This document defines the final application-level authorization plan for Admin, Moderator, and Verification Coordinator roles in the Neighborhood Emergency Preparedness Hub.
 
 `User.role` remains dedicated to community identity (`STANDARD` / `EXPERT`). Staff authorization is managed separately.
 
@@ -1426,6 +1427,8 @@ Client behavior:
 - **Moderator:** Global content moderation for forum/help domains only.
 - **Verification Coordinator:** Expertise certification assessment only.
 - **Admin:** Full authority across moderation, verification, user lifecycle, and staff-role governance.
+
+"""
 
 #### Individual Testing Efforts
 

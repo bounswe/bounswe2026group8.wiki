@@ -116,6 +116,11 @@
   - 1.1.4.14: Users can browse help offers filtered by category.
   - 1.1.4.15: Help offer authors can delete their own offers.
   - 1.1.4.16: Push notification support for new help requests is implemented using FCM targeting experts in the relevant hub.
+  - 1.1.4.17: Expert users can take on help requests whose categories match their approved expertise fields.
+  - 1.1.4.18: Assigned experts can release help requests they have previously taken on.
+  - 1.1.4.19: Help request interfaces indicate when a request has an assigned expert or is being handled by an expert.
+  - 1.1.4.20: Help request authors can mark their requests as resolved even when an expert assignment exists.
+  - 1.1.4.21: Completed expert-help contributions are counted only when a request is resolved while an expert is assigned.
   - 1.1.5.1: Users can set their availability status.
   - 1.1.5.2: Users can set their phone number.
   - 1.1.5.3: Users can set their blood type.
@@ -137,6 +142,10 @@
   - 1.1.9.5: Admins can manage user accounts, staff roles, suspensions, and reactivations.
   - 1.1.9.6: Admins can list, create, rename, and delete hubs, with explicit confirmation required for deletion.
   - 1.1.9.7: Privileged staff actions are recorded in an audit log, and admins can view the log using action and target-type filters.
+  - 1.1.10.1: The system tracks contribution activity such as forum posts, comments, and completed assigned help requests for reward purposes.
+  - 1.1.10.2: Users receive contribution-based badges when they reach predefined post and comment milestones.
+  - 1.1.10.3: Expert users receive help-related badges when they complete predefined numbers of assigned help requests.
+  - 1.1.10.4: Earned badges and contribution-related reward information are displayed in the user profile.
   - 1.2.1: User data is stored through the backend database and protected through authentication and authorization mechanisms.
   - 1.2.2: Offline access to critical hub/emergency data is partially supported through mobile offline features.
   - 2.3.1: Offline-created mesh messages/posts are stored locally and synchronized when connectivity returns.

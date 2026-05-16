@@ -668,7 +668,7 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 ## 5. Individual Contributions
 
 ### 5.1 Barış Öksüz
-
+* Everything below applies to the period after the MVP presentation.
 #### Responsibilities
 
 - In charge of the offline features.

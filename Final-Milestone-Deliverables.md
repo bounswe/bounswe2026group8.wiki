@@ -1502,9 +1502,9 @@ Drafted an in-depth wiki page explicitly defining the duties, technical limits, 
 ### **Pull Requests (Created / Owned)**
 
 * PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): **feat: Forum Filtering** 
-- Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
+- - Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
 * PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): **feat: Implement Staff Roles** 
-- Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
+- - Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
 
 #### AI Transparency & Documentation
 

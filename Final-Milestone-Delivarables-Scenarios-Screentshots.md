@@ -14,11 +14,11 @@
 ### 2.1) A help request can be taken by expert 
 <img width="931" height="247" src="https://github.com/user-attachments/assets/f27ca85d-9eee-4e3a-9359-04ccd9282eaa" />
 
-### 2.2) The request being assigned to an expert also visible by the owner of the request
+### 2.2) Now the request is assigned to Dr.Sarah Tabip
+<img width="867" height="286" alt="Ekran görüntüsü 2026-05-16 183422" src="https://github.com/user-attachments/assets/f509f245-8c2f-4161-84bc-d54cf248bce2" />
 
-
-### 2.3) 
-
+### 2.3) The request being assigned to an expert also visible by the owner of the request
+<img width="250" src="https://github.com/user-attachments/assets/b2a403d1-e016-4746-b28e-05e4c77a7950" />
 
 
 # SCENARIO 3
@@ -36,3 +36,8 @@
 <img height="500" src="https://github.com/user-attachments/assets/c5df77bf-71ac-4a4e-b7ff-a1c7c2228708" />
 
 # SCENARIO 4
+
+### 4.1) 
+
+
+

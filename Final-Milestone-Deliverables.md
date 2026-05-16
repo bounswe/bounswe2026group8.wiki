@@ -1639,6 +1639,8 @@ I have not contributed to testing process except the local tests I have conducte
 - **Release Tag:** `final-milestone`
 - **Release Link:** [[Link to GitHub Release](https://github.com/bounswe/bounswe2026group8/releases/tag/final-milestone)]
 - **Live Deployment:** [[Link to deployed web application](https://emergencyhub.duckdns.org)]
+- **README Instructions:** [[Link to README.md](https://github.com/bounswe/bounswe2026group8/blob/main/README.md)]
+- **Docker Setup:** [[Link to docker-compose.yml](https://github.com/bounswe/bounswe2026group8/blob/main/docker-compose.yml)]
 - **Mobile APK:** [[Link to APK file / GitHub Release asset](https://github.com/bounswe/bounswe2026group8/releases/download/final-milestone/emergency-hub.apk)]
 
 ---

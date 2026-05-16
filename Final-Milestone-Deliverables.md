@@ -614,15 +614,13 @@ For a full rationale of why each standard was chosen, see the [Use of Standards]
 
 Reports are generated automatically by the CI pipeline on every pull request. The commands used are documented in [`.github/workflows/deploy.yml`](https://github.com/bounswe/bounswe2026group8/blob/main/.github/workflows/deploy.yml).
 
-All XML report files are committed permanently to this wiki. See the full index: **[Test-Reports](https://github.com/bounswe/bounswe2026group8/wiki/Test-Reports)** (38 backend suites, 4 Android unit suites, 1 frontend suite).
-
-| Layer | HTML Report | XML Reports |
-|-------|------------|-------------|
-| Backend API (38 suites) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619022020) | [All 38 XML files](https://github.com/bounswe/bounswe2026group8/wiki/Test-Reports#backend-api-38-files) |
-| Web Application | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618761464) | [results.xml](https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group8/test-reports/frontend/results.xml) |
-| Mobile Unit Tests (4 suites) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618637078) | [All 4 XML files](https://github.com/bounswe/bounswe2026group8/wiki/Test-Reports#android-unit-tests-4-files) |
-| Mobile Instrumented (Espresso) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619754032) | — |
-| E2E Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619028000) | — |
+| Layer | HTML Report | XML Report |
+|-------|------------|-----------|
+| Backend API | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619022020) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950254344) |
+| Web Application | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618761464) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950222276) |
+| Mobile Unit Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75618637078) | [Link to XML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/artifacts/6950207073) |
+| Mobile Instrumented (Espresso) | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619754032) | [Link to XML report] |
+| E2E Tests | [Link to HTML report](https://github.com/bounswe/bounswe2026group8/actions/runs/25748446351/job/75619028000) | [Link to XML report] |
 
 > Backend and web HTML/XML reports are generated as GitHub Actions artifacts during CI runs. To regenerate locally:
 > - **Backend:** `cd backend && python manage.py test accounts forum help_requests --verbosity=2`

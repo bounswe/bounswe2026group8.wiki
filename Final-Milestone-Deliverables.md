@@ -705,6 +705,7 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 - Maintained the EC2 instance and the deployed code. Fixed it when it was down.
 - Worked on the deployed database by writing scripts for data population, data deletion etc.
 - Updated the hub system for both covering all over the world and covering small portions instead of big ones.
+- Acted as co-leads of the team with Ahmet Erdem Bulut. We took the main roles in milestone planning, task distribution, deadline setting, and overall progress tracking throughout the project.
 
 #### Significant Issues
 
@@ -823,7 +824,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 #### Additional Information
 
-- [Additional notes, if any]
+- Throughout the project, Ahmet Erdem Bulut and I effectively acted as co-leads. We jointly took ownership of milestone planning, task distribution, deadline setting, and progress tracking for the team.
 
 ---
 
@@ -835,6 +836,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 - Responsible for the expert role system: expertise category modeling, category-based FCM notification routing, and expertise-match filtering.
 - Responsible for setting up and maintaining the CI testing pipeline (GitHub Actions), including Playwright E2E, Espresso instrumented, and React Testing Library test infrastructure.
 - Responsible for the local Docker Compose development environment.
+- Acted as co-leads of the team with Barış Öksüz. We took the main roles in milestone planning, task distribution, deadline setting, meeting organization including instructor and TA communications, and overall progress tracking throughout the project.
 
 #### Main Contributions
 
@@ -919,8 +921,8 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 #### Additional Information
 
-- [Additional notes, if any]
-
+- The contributions documented in this section primarily reflect work completed after the MVP milestone.
+- Throughout the project, Barış Öksüz and I effectively acted as co-leads. We jointly took ownership of milestone planning, task distribution, deadline setting, meeting organization, and progress tracking for the team.
 
 ---
 

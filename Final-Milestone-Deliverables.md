@@ -992,7 +992,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 #### Individual Testing Efforts
 
-- Wrote unit tests for the Tutorial web page.
+- Wrote unit tests for the Tutorial web page [#349](https://github.com/bounswe/bounswe2026group8/issues/349) .
 
 #### Additional Information
 

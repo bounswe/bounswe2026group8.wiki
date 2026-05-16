@@ -689,7 +689,467 @@ Reports are generated automatically by the CI pipeline on every pull request. Th
 
 ## 5. Individual Contributions
 
-### 5.1 Barış Öksüz
+
+### 5.1 Ahmet Erdem Bulut 
+
+#### Responsibilities
+
+- Primary owner for the Help Requests and Help Offers feature across backend, frontend, and mobile.
+- Responsible for the expert role system: expertise category modeling, category-based FCM notification routing, and expertise-match filtering.
+- Responsible for setting up and maintaining the CI testing pipeline (GitHub Actions), including Playwright E2E, Espresso instrumented, and React Testing Library test infrastructure.
+- Responsible for the local Docker Compose development environment.
+- Acted as co-leads of the team with Barış Öksüz. We took the main roles in milestone planning, task distribution, deadline setting, meeting organization including instructor and TA communications, and overall progress tracking throughout the project.
+
+#### Main Contributions
+
+- Implemented the complete **expert role system with category-based notification routing** (PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262)): introduced the `ExpertiseCategory` model, replaced free-text expertise fields with structured FK references, added `GET /expertise-categories/` endpoint, implemented hub-scoped targeted FCM delivery to expertise-matched experts with a graceful fallback, and updated both the web and mobile UIs to reflect the new system.
+- Built the **full automated testing infrastructure** from scratch: Playwright E2E test suite (PRs [#302](https://github.com/bounswe/bounswe2026group8/pull/302), [#317](https://github.com/bounswe/bounswe2026group8/pull/317)), Espresso instrumented test suite (PRs [#303](https://github.com/bounswe/bounswe2026group8/pull/303), [#322](https://github.com/bounswe/bounswe2026group8/pull/322)), and React Testing Library frontend tests (PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314)); integrated all suites into the CI pipeline with dorny/test-reporter for clickable HTML reports on PRs.
+- Added **activity section to public profile** and fixed self-profile routing so users are redirected to their own editable profile rather than the read-only public view (commit [c0ef4bd](https://github.com/bounswe/bounswe2026group8/commit/c0ef4bd)).
+- Set up the **local Docker Compose environment** with HTTP-only Nginx and exposed backend port 8000 so the Android emulator can reach the backend without a live deployment (PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256)).
+- Updated all **README files** with complete step-by-step setup instructions covering web, backend, and mobile for both development and production, including data seeding and default credentials (PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346)).
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- **Issue [#243](https://github.com/bounswe/bounswe2026group8/issues/243): Implement Expert Role Model and Assignment** — Designed and implemented the `ExpertiseCategory` model with DB-seeded predefined categories, replaced the old free-text `ExpertiseField.field` with a FK, and updated all serializers, views, and migrations accordingly.
+- **Issue [#245](https://github.com/bounswe/bounswe2026group8/issues/245): Expertise-based expert notification routing** — Implemented the two-path FCM notification system: primary path sends to expertise-matched experts in the hub; fallback path notifies all hub experts and sends a `no_expert_available` notification to the requester when no matching expert has an FCM token.
+- **Issue [#293](https://github.com/bounswe/bounswe2026group8/issues/293): Write E2E Testing Scenarios in Playwright** — Implemented the full Playwright E2E test suite covering the acceptance scenarios defined in the test plan: registration, login, forum post creation, voting, help request creation/filtering, and profile management flows against the live full stack.
+
+##### Non-Code-Related
+
+- **Issue [#242](https://github.com/bounswe/bounswe2026group8/issues/242): Plan Expert Roles and Help Request Mapping** — Designed the expert role taxonomy (MEDICAL, SHELTER, TRANSPORT, FOOD, OTHER), defined the mapping between help request categories and expertise areas, and documented the assignment model before implementation began.
+- **Issue [#269](https://github.com/bounswe/bounswe2026group8/issues/269): Creating Acceptance Test Strategy** — Wrote the Acceptance Testing Strategy section covering how the team verifies the system meets user expectations from a stakeholder perspective, including test scenario structure and coverage criteria.
+- **Issue [#334](https://github.com/bounswe/bounswe2026group8/issues/334): Update README with full setup, seeding, and default credentials** — Wrote complete, reviewer-ready setup instructions covering Docker Compose, environment variables, data seeding commands, and default credentials for all three platforms.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- **PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256): devops: add local Docker Compose setup with HTTP-only Nginx** — Local Nginx config exposing backend port 8000 for Android emulator access without production SSL. 
+**Conflict Resolution:** No conflict.
+- **PR [#260](https://github.com/bounswe/bounswe2026group8/pull/260): fix: default debug BASE_URL to emulator localhost** — Mobile debug build now points to the local emulator by default instead of production. 
+**Conflict Resolution:** No conflict.
+- **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing** — End-to-end expert role feature: ExpertiseCategory model, FCM routing, expertise-match filter, web and mobile UI. **Conflict Resolution:** Rebased onto `develop` and resolved the conflicts manually.
+- **PR [#302](https://github.com/bounswe/bounswe2026group8/pull/302): test: Add Playwright E2E test infrastructure** — Playwright setup, CI integration, and dorny/test-reporter wiring. **Conflict Resolution:** No conflict.
+- **PR [#303](https://github.com/bounswe/bounswe2026group8/pull/303): test: Add Espresso instrumented test infrastructure** — Espresso setup with API 34 emulator on ubuntu-22.04 and CI artifact upload. **Conflict Resolution:** No conflict.
+- **PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314): test: add RTL frontend tests for auth, forum, help requests, and profile pages** — React Testing Library unit tests for six core pages. **Conflict Resolution:** No conflict.
+- **PR [#315](https://github.com/bounswe/bounswe2026group8/pull/315): fix: resolve mobile build errors introduced by develop merge** — Fixed Kotlin compilation errors caused by conflicting changes from the develop merge. **Conflict Resolution:** No conflict.
+- **PR [#317](https://github.com/bounswe/bounswe2026group8/pull/317): test: add Playwright E2E tests for MVP acceptance scenarios** — TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request, and profile E2E scenarios. **Conflict Resolution:** No conflict.
+- **PR [#322](https://github.com/bounswe/bounswe2026group8/pull/322): test: add Espresso tests for forum, help request & profile flows** — Espresso instrumented tests for forum, help request, and profile activities. **Conflict Resolution:** No conflict.
+- **PR [#325](https://github.com/bounswe/bounswe2026group8/pull/325): fix: resolve all failing CI tests across backend, frontend, and Android** — Fixed backend xmlrunner output path, Vite server binding, and stale Android test selectors. **Conflict Resolution:** No conflict.
+- **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android** — Fixed Playwright selectors, duplicate Android string keys, and flaky Espresso assertions after hub-catalog merge. **Conflict Resolution:** No conflict.
+- **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation** — Fixed expertise display on web profile and resolved mobile expertise creation API key mismatch. **Conflict Resolution:** No conflict.
+- **PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346): docs: update all READMEs with complete setup** — Full setup documentation for web, backend, and mobile including seeding and default credentials. **Conflict Resolution:** No conflict.
+- **PR [#355](https://github.com/bounswe/bounswe2026group8/pull/355): ci: skip test jobs when merging to main** — Tests run on PRs; skipping redundant re-run on the merge commit to main saves CI time. **Conflict Resolution:** No conflict.
+
+**Reviewed / Merged**
+
+- **PR [#231](https://github.com/bounswe/bounswe2026group8/pull/231): Refactor Mobile Code by Extracting Shared Utility Functions** — Reviewed and merged.
+- **PR [#261](https://github.com/bounswe/bounswe2026group8/pull/261): Develop to Main Merge** — Reviewed and merged.
+- **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support** — Reviewed and merged.
+- **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage** — Reviewed and merged.
+- **PR [#277](https://github.com/bounswe/bounswe2026group8/pull/277): Implement Offline BLE Mesh Forum with Server Archive** — Reviewed and merged.
+- **PR [#306](https://github.com/bounswe/bounswe2026group8/pull/306): Implement Staff Roles** — Reviewed and merged.
+- **PR [#307](https://github.com/bounswe/bounswe2026group8/pull/307): feat: settings** — Reviewed and merged.
+- **PR [#309](https://github.com/bounswe/bounswe2026group8/pull/309): Fix BLE Write Race Condition and Serialize GATT Operations** — Reviewed and merged.
+- **PR [#312](https://github.com/bounswe/bounswe2026group8/pull/312): Add Speech Recognition Support for Forum and Help Requests** — Reviewed and merged.
+- **PR [#318](https://github.com/bounswe/bounswe2026group8/pull/318): feature: sos button added for offline forum** — Reviewed and merged.
+- **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system** — Reviewed and merged.
+- **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations** — Reviewed and merged.
+- **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section** — Reviewed and merged.
+- **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links** — Reviewed and merged.
+- **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery** — Reviewed and merged.
+- **PR [#357](https://github.com/bounswe/bounswe2026group8/pull/357): deploy.yml changed** — Reviewed and merged.
+- **PR [#361](https://github.com/bounswe/bounswe2026group8/pull/361): api-docs-fix** — Reviewed and merged.
+- **PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/apk brand — Add App Logo for APK** — Reviewed and merged.
+- **PR [#362](https://github.com/bounswe/bounswe2026group8/pull/362): api docs fixed** — Reviewed and merged.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+  1. **Claude Code** — Used throughout the project for planning the tasks and after planning make it implement the planned tasks in order. I reviewed everything it implemented and never committed anything without reviewing. I also used it for reviewing some PRs of other group members.
+
+##### Prompts
+
+- I don't have the full history of the prompts since Claude Code autocompacts long sessions.
+
+#### Individual Testing Efforts
+
+1. **Playwright E2E infrastructure and test suite** ([PR #302](https://github.com/bounswe/bounswe2026group8/pull/302), [PR #317](https://github.com/bounswe/bounswe2026group8/pull/317)): Set up Playwright from scratch (configuration, CI integration, dorny/test-reporter), then wrote TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request creation/filtering, and profile update flows.
+2. **Espresso instrumented test infrastructure and test suite** ([PR #303](https://github.com/bounswe/bounswe2026group8/pull/303), [PR #322](https://github.com/bounswe/bounswe2026group8/pull/322)): Configured Espresso with API 34 emulator in CI, wrote `SignInActivityTest`, `DashboardActivityTest`, `ForumActivityTest`, `PostDetailActivityTest`, `HelpRequestListActivityTest`, `HelpRequestDetailActivityTest`, and `ProfileActivityTest`.
+3. **React Testing Library frontend tests** ([PR #314](https://github.com/bounswe/bounswe2026group8/pull/314)): Wrote unit tests for `SignInPage`, `SignUpPage`, `ForumPage`, `PostDetailPage`, `HelpRequestsPage`, `HelpRequestCreatePage`, and `ProfilePage` covering render correctness, form submission, API mocking, and routing behavior.
+
+#### Additional Information
+
+- The contributions documented in this section primarily reflect work completed after the MVP milestone.
+- Throughout the project, Barış Öksüz and I effectively acted as co-leads. We jointly took ownership of milestone planning, task distribution, deadline setting, meeting organization, and progress tracking for the team.
+
+---
+
+### 5.2 Ahmet Hamza Çakmak 
+
+#### Responsibilities
+
+- Fully responsible for the Tutorial Page feature.
+
+- Contributed to project coordination by documenting meetings, customer feedback, and planning discussions throughout the project.
+
+#### Main Contributions
+
+- Implemented the Tutorial Page for both web and mobile platforms, including support for all languages available in the application.
+
+- Implemented the tutorial flow allowing new users to experience and understand the application to some extent without requiring sign-in.
+
+- Worked on several UI/UX improvements, especially fixing overlapping interface elements and improving consistency across subpages.
+
+- Added unit tests for the Tutorial web page to improve reliability and maintainability.
+
+- Designed candidate application logos/icons.
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#294](https://github.com/bounswe/bounswe2026group8/issues/294): UI & UX Improvements
+    - Unified the position and styling of the back button across subpages and fixed the superposition issue between the language selection bar and the hub selection bar.
+
+- Issue [#295](https://github.com/bounswe/bounswe2026group8/issues/295): Tutorial Page for New Users
+    - Implemented a tutorial system allowing new users to use and explore the application to some extent without signing in.
+
+- Issue [#349](https://github.com/bounswe/bounswe2026group8/issues/349): Adding Unit Tests for Tutorial Web Page
+    - Added unit tests for the Tutorial web page to improve reliability and maintainability.
+
+##### Non-Code-Related
+
+- Issue [#255](https://github.com/bounswe/bounswe2026group8/issues/255): Customer Meeting 2 Notes
+    - Documented and summarized the customer meeting after the MVP milestone. The meeting was important for shaping the roadmap from the MVP milestone to the Final Milestone.
+
+- Issue [#275](https://github.com/bounswe/bounswe2026group8/issues/275): Customer Meeting 3 Notes
+    - Documented the final customer meeting before the Final Milestone, clarifying which features should be prioritized and which features should be omitted in order to focus on critical implementations.
+
+- Issue [#363](https://github.com/bounswe/bounswe2026group8/issues/363): Final Demo Presentation Notes
+    - As the customer observer during the Final Demo presentation, observed the impressions and feedback of the instructor, teaching assistants, and guests, then shared the observations with the team.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI-UX Improvement
+    - Implemented multiple UI/UX improvements across the application, including layout consistency and overlap fixes.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial Feature for Both Mobile and Web
+    - Implemented the Tutorial feature for both mobile and web platforms, enabling new users to explore the application without signing in. Added multilingual support for all supported application languages.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Tutorial Web Page
+    - Added unit tests for the Tutorial web page to improve stability and ensure correct functionality.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+**Reviewed / Merged**
+
+- PR [#327](https://github.com/bounswe/bounswe2026group8/pull/327): Forum Filtering
+    - Reviewed and merged the forum filtering feature implementation.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#330](https://github.com/bounswe/bounswe2026group8/pull/330): Translation for Settings Page
+    - Reviewed and merged translation support improvements for the settings page.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Light Mode Feature
+    - Reviewed and merged the Light Mode feature implementation.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+- PR [#353](https://github.com/bounswe/bounswe2026group8/pull/353): Populating the Local Docker Environment with Realistic Sample Data
+    - Reviewed and merged improvements for populating the local Docker environment with realistic sample data for development and testing purposes.
+    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- Task planning was done by myself throughout the project. AI tools were used during implementation and while reviewing my teammates’ code. All AI-generated changes were carefully reviewed before being accepted.
+
+- Instead of directly accepting AI-generated outputs, I mainly used AI through discussions and by critically evaluating and arguing about the produced solutions.
+
+##### Prompts
+
+[Drive Link](https://drive.google.com/drive/folders/1PnsMx7booJz1zw7ihIKXVFuSE79RBEtw?usp=sharing). This isn’t all of the prompts, just a few examples to give an idea of how Codex is used.
+
+#### Individual Testing Efforts
+
+- Wrote unit tests for the Tutorial web page [#349](https://github.com/bounswe/bounswe2026group8/issues/349) .
+
+#### Additional Information
+
+I became familiar with integrating AI-assisted development tools directly into coding environments such as Visual Studio Code relatively late in the project timeline (around May 1st). Before that, I had experience using AI tools mainly through chat-based interfaces in web browsers rather than integrated development workflows.
+
+Although I actively participated in planning and coordination activities throughout the project, my implementation contribution level was relatively lower compared to my teammates during the earlier stages.
+
+Before starting to use AI-assisted tools such as CODEX within VS Code, I mainly focused on reviewing and understanding the code written by my teammates. Since this project was relatively large in scale, I was initially hesitant to make direct changes or implement major features on my own.
+
+After becoming more comfortable with integrated AI-assisted development workflows, I was able to contribute more actively to implementation tasks. This explains the noticeable increase in my code production during the later stages of the project compared to earlier periods.
+
+---
+
+
+### 5.3 Ahmet Cem Çalık 
+
+#### Responsibilities
+
+- Primary owner of the Badge feature across frontend and backend
+- Primary owner of the Language Support system across frontend and backend.
+- Responsible for creating the English and Turkish translations and naming of the buttons, layout and badges. Also created the Chinese and Spanish language .json files with AI translation tools.
+- Primary writer of offline information and emergency numbers pages and organization of the said informations on web and mobile.
+
+#### Main Contributions
+
+- Implemented the **language support, translation and i18n localization of the language support** on frontend and backend (PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263)).
+- Created the glossary page on the wiki page.
+- Created the **backbone, implementation and database integration of the badge system**. Integrated the badge system in the backend and frontend (PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320)).
+- Created the main structure of the **offline information system**. Fully implemented the said system on mobile (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
+- Implemented the emergency numbers page and all the necessities for storing the numbers in device storage (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
+
+#### Significant Issues (Top 3 per category)
+
+##### Code-Related
+
+- Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237): Language Support
+    - Implementing the language support on backend and frontend.
+- Issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92): Offline Features
+    - Creating the offline features pages aside from the map.
+- Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Badge System
+    - Creating the badge system on backend and frontend.
+
+##### Non-Code-Related
+
+- Issue [#31](https://github.com/bounswe/bounswe2026group8/issues/31): Glossary
+    - Created a dedicated Glossary page on the repository Wiki that defines key terms, definitions and terminology.
+
+#### Pull Requests
+
+**Created / Owned**
+
+- PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): Badge System
+    - Creating the web pages and layouts of badges appearing on the users own profile page and other users viewed profile pages.
+    - Creating the web page of the users acquired badges.
+    - Implementing the backend logic for only top 3 leveled badges to appear on the profile. Also implementing the badge acquiring logic in the backend.
+    - Creating the database and migrations for badges.
+- PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Language Support
+    - Integrated the i18n language localization for the web pages.
+    - Created the language .json files for English, Turkish, Spanish and Chinese.
+    - Implemented the functionalities for changing languages across all web pages via a button that persist regardless of the open page.
+- PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210): Offline Pages
+    - Created the text and images to be displayed on First Aid information pages. Also created the pages for these on mobile.
+    - Implemented the emergency numbers page on mobile. Also implemented the local database access and storage for emergency numbers.
+
+**Reviewed / Merged**
+
+- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI/UX
+    - Reviewed and merged the PR for organizing the web pages layouts.
+- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial
+    - Reviewed and merged the PR for the tutorial feature.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- I have only used the Gemini web page for helping on coding. No integrated agents or automated code editing tools were used and all the generated code of the AI was read carefully before being used.
+
+##### Prompts
+
+- Sadly I don't keep the chats on the web page to keep everything clean.
+
+#### Individual Testing Efforts
+
+- Testing was done by Ahmet Erdem Bulut. Aside from local testing I don't have much to share.
+
+#### Additional Information
+
+Took the notes for [Weekly Meeting 8](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-8-(06.04.2026)), although did not create a dedicated issue for it. Also created the lab reports [9](https://github.com/bounswe/bounswe2026group8/wiki/Lab-9-Report-%2830.04.2026%29) and [10](https://github.com/bounswe/bounswe2026group8/wiki/Lab-10-Report-%2807.05.2026%29).
+
+Helped creating the narrative and flow of the both presentations. Also took role of the main presenter/narrator in both demos.
+
+---
+
+### 5.4 Mete Damar 
+
+
+### 5.5 Asya Betül Keskin 
+
+#### Responsibilities
+
+- Responsible for the **authentication flow** across backend, frontend, and mobile during the MVP phase, including registration, login, JWT-based authentication, and the initial mobile application structure.
+- Responsible for implementing **mobile language support and localization coverage**, enabling the Android application to support multiple languages consistently across user-facing screens.
+- Contributed to the design and implementation of the **Expert Help Request Take-On Flow** and its integration with the **Reward & Badge System**.
+- Responsible for several additional **Android mobile features and UI integrations**, including the **My Posts** section, help request interactions, reward/badge-related screens, and user-facing navigation improvements.
+- Contributed to project documentation, especially the **Data Strategy** section and acceptance-test-related planning work.
+
+#### Main Contributions
+- Implemented **mobile language support and localization coverage**, ensuring that major Android screens and user-facing labels were available in multiple supported languages and aligned with the web-side language support.
+- Developed the **Expert Help Request Take-On Flow** together with the related assignment logic: experts can take on eligible help requests, release them when necessary, and the interface reflects whether an expert is actively responding.
+- Contributed to the **Reward & Badge System**, particularly by connecting the expert assignment/resolution workflow to the help-completion logic needed for badge progression and by integrating the corresponding user-facing features.
+- Added the **“My Posts” section on mobile**, allowing users to access their own forum contributions directly from the Android application.
+- Implemented **assigned expert links**, improving user discovery and making expert/help-request relationships more visible through the interface.
+- Fixed **mobile badge and help request translation inconsistencies**, aligning terminology and descriptions between web and mobile.
+- Prepared the **Data Strategy wiki section**, documenting the project’s test-data approach, data categories, scenario coverage, and validation considerations.
+
+#### Significant Issues
+
+##### Code-Related Issues
+
+- **Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237): Implementing Language Supports**  
+  The aim of this issue was to provide multilingual support across the application. My related work focused on completing the mobile side of the localization effort, introducing language-aware Android resources and ensuring that major mobile UI texts were properly supported across the selected languages.
+
+- **Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Reward & Badge System**  
+  This issue focused on introducing a reward and badge structure to encourage user participation. I contributed especially to the **mobile-side implementation and integration** of this system, including the presentation of badge-related information in the Android application and the alignment of the mobile experience with the overall reward logic of the platform.
+
+- **Issue [#319](https://github.com/bounswe/bounswe2026group8/issues/319): Implement Expert Take-On Flow for Help Requests**  
+  The goal of this issue was to introduce a structured workflow where experts can actively take responsibility for help requests. I worked on the implementation of the take-on and release flow, the assignment logic, and the frontend/mobile user experience that shows whether an expert is responding to a request.
+
+##### Non-Code-Related
+
+- **Issue [#274](https://github.com/bounswe/bounswe2026group8/issues/274): Preparing the Data Strategy wiki page**  
+  I prepared the Data Strategy documentation for the project. This section described how the team planned and structured synthetic/test data, which entities needed to be represented, how data should support realistic scenarios across platforms, and how consistency and validation would be handled.
+
+#### Pull Requests
+
+##### Authored PRs
+- **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage**  
+  Implemented the Android-side language support and expanded localization coverage across the mobile app, ensuring that major screens and labels used language resources consistently.  
+- **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system**  
+  Implemented the expert take-on and release workflow for help requests, added corresponding request-assignment behavior, and integrated this flow with the badge/reward logic.  
+  **Conflict Resolution:** I resolved the minor conflict that occurred during the merge process.
+- **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations**  
+  Fixed inconsistencies in mobile translations related to badges and help request texts, aligning terminology with the wider application.  
+- **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section**  
+  Added a “My Posts” section to the Android application so users can view their own forum posts more easily from the mobile interface.  
+- **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links**  
+  Took place on implementing navigation to public user profiles, fixed expertise area demonstration to other users in web
+- **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery**  
+  Created the release PR that merged the completed Final Milestone work from `develop` into `main` for delivery.  
+
+##### Reviewed PRs
+
+- **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing**  
+  Reviewed the implementation of expert roles, expertise-category mapping, and category-based notification routing, and merged.
+- **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support**  
+  Reviewed the broader project-wide language support implementation, and merged.
+- **PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Feature light mode**  
+  Reviewed the addition of light mode support for the user interface, and merged.
+- **PR [#336](https://github.com/bounswe/bounswe2026group8/pull/336): Hub catalog changed**  
+  Reviewed the update to the hub catalog structure and location-selection logic, and merged.
+- **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android**  
+  Reviewed the fixes introduced to restore CI stability across frontend and mobile test suites, and merged.
+- **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation**  
+  Reviewed the expertise display and mobile expertise-creation fixes, and merged.
+- **PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Web Tutorial Page**  
+  Reviewed the added unit tests for the web tutorial page.
+- **PR [#356](https://github.com/bounswe/bounswe2026group8/pull/356): doc:update the readme for populating**  
+  Reviewed documentation updates related to data population instructions, and merged.
+- **PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/apk brand**  
+  Reviewed the APK branding update, and merged.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+1. **Antigravity**  
+   I used Antigravity as an AI-assisted development environment throughout the project. Through Antigravity, I used models such as **Claude** and **Gemini** during planning, implementation, debugging, and code review. I mainly used it to break larger tasks into smaller steps, inspect the existing project structure, generate implementation starting points, and evaluate possible fixes. I reviewed and adapted the generated suggestions before incorporating them into the project.
+
+2. **Codex**  
+   I also used Codex separately for code-generation support, debugging assistance, and exploring implementation alternatives during development. I used it especially when working on cross-platform feature integrations and reviewing possible fixes, while manually verifying and adjusting the final code.
+
+3. **Copilot in VS Code**  
+   I used GitHub Copilot in VS Code on a smaller scale, mainly for quick code suggestions, minor debugging support, and improving local implementation details.
+
+4. **Cursor**  
+   I used Cursor occasionally for code exploration, small implementation suggestions, and reviewing possible solutions while working on project tasks.
+
+##### Prompts
+
+- I really do not have a proper history of the exact prompts used, since I used the tools and sessions interactively throughout development.
+- In general, I used prompts to:
+  - explain the current feature goal and project constraints,
+  - request implementation plans before coding,
+  - ask for small, reviewable code changes instead of large uncontrolled edits,
+  - request debugging help for integration problems,
+  - ask for reviews of whether an implementation matched the existing backend/frontend/mobile structure.
+
+#### Individual Testing Efforts
+
+- Wrote unit tests for the help request take-on flow for experts (commit [4e4e8e4](https://github.com/bounswe/bounswe2026group8/commit/4e4e8e42c3544daef568761a584a2ccbeccbb88e))
+- Tested features locally
+
+#### Additional Information
+
+- This individual contribution section was prepared by primarily taking into consideration the work completed after the MVP.
+
+---
+
+
+### 5.6 Ekin Menken 
+
+### **Responsibilities**
+
+* **User Profile Architecture & Implementation:** Architected and collaboratively developed a comprehensive user profile system, designing distinct features, data structures, and UI components tailored to differentiate between "Expert" and "Standard" user types.
+
+* **Platform Governance & Security Design:** Planned and co-implemented a multi-tier staff role system, defining the hierarchy and access control mechanisms required for secure application administration.
+
+### **Main Contributions**
+
+* **Defined Staff Role Specifications:** Strategized and finalized the precise permissions and operational scopes for three distinct administrative roles: Admin, Moderator, and Verification Coordinator.
+* **Engineered Role-Based Access Control (RBAC):** Implemented the core backend security logic to strictly enforce RBAC, ensuring users can only access endpoints and perform actions permitted by their assigned roles.
+* **Developed Admin Interfaces:** Built the cross-platform Admin Panel UI (Frontend Web and Mobile) to facilitate seamless user management, content moderation, and system-level administrative actions.
+* **Implemented Full-Stack Forum Filtering:** Engineered a cross-platform feature (Backend, Web UI, and Mobile) enabling users to filter forum content dynamically based on the creator’s role (e.g., viewing posts by "All," "Experts," or "Standard Users").
+
+### **Significant Issues**
+
+**Code-Related**
+
+* Issue [#240](https://github.com/bounswe/bounswe2026group8/issues/240): **Admin Panel UI**
+Developed the comprehensive interfaces across platforms required for staff to actively manage users, moderate platform content, and execute system actions.
+* Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/241): **RBAC Logic based on Defined Staff Roles**
+Constructed the backend security infrastructure to support the newly defined Admin, Moderator, and Verification Coordinator hierarchies.
+* Issue [#326](https://github.com/bounswe/bounswe2026group8/issues/326): **Forum Filtering**
+Implemented logic that allows users to filter the forum posts based on the user type of the author.
+
+**Non-Code-Related**
+
+* Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/236): **App's Staff Roles**
+Designed the foundational administration architecture, outlining the hierarchy levels, required roles, and the overall permission structure for the application.
+* Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): **Staff Roles Specifics Documentation**
+Drafted an in-depth wiki page explicitly defining the duties, technical limits, and specifications of the Admin, Moderator, and Verification Coordinator roles.
+
+### **Pull Requests (Created / Owned)**
+
+* PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): **feat: Forum Filtering** 
+  - Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
+* PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): **feat: Implement Staff Roles** 
+  - Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+1. **Cursor**
+
+- I used Cursor editor mainly for planning and debugging. I was unfamiliar with Kotlin, Cursor guided me in learning the libraries and packages.
+
+##### Prompts
+The prompt I used to plan the implementation process of staff roles:
+
+- I am going to implement admin and moderator roles for this project. I only want an implementation plan from you, clearly explain which role is going to have which permissions. 
+
+#### Individual Testing Efforts
+
+I have not taken part in the testing. I only tested my code with the written tests.
+
+---
+
+### 5.7 Barış Öksüz 
 * Everything below applies to the period after the MVP presentation.
 #### Responsibilities
 
@@ -828,402 +1288,7 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 ---
 
-### 5.2 Ahmet Erdem Bulut
-
-#### Responsibilities
-
-- Primary owner for the Help Requests and Help Offers feature across backend, frontend, and mobile.
-- Responsible for the expert role system: expertise category modeling, category-based FCM notification routing, and expertise-match filtering.
-- Responsible for setting up and maintaining the CI testing pipeline (GitHub Actions), including Playwright E2E, Espresso instrumented, and React Testing Library test infrastructure.
-- Responsible for the local Docker Compose development environment.
-- Acted as co-leads of the team with Barış Öksüz. We took the main roles in milestone planning, task distribution, deadline setting, meeting organization including instructor and TA communications, and overall progress tracking throughout the project.
-
-#### Main Contributions
-
-- Implemented the complete **expert role system with category-based notification routing** (PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262)): introduced the `ExpertiseCategory` model, replaced free-text expertise fields with structured FK references, added `GET /expertise-categories/` endpoint, implemented hub-scoped targeted FCM delivery to expertise-matched experts with a graceful fallback, and updated both the web and mobile UIs to reflect the new system.
-- Built the **full automated testing infrastructure** from scratch: Playwright E2E test suite (PRs [#302](https://github.com/bounswe/bounswe2026group8/pull/302), [#317](https://github.com/bounswe/bounswe2026group8/pull/317)), Espresso instrumented test suite (PRs [#303](https://github.com/bounswe/bounswe2026group8/pull/303), [#322](https://github.com/bounswe/bounswe2026group8/pull/322)), and React Testing Library frontend tests (PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314)); integrated all suites into the CI pipeline with dorny/test-reporter for clickable HTML reports on PRs.
-- Added **activity section to public profile** and fixed self-profile routing so users are redirected to their own editable profile rather than the read-only public view (commit [c0ef4bd](https://github.com/bounswe/bounswe2026group8/commit/c0ef4bd)).
-- Set up the **local Docker Compose environment** with HTTP-only Nginx and exposed backend port 8000 so the Android emulator can reach the backend without a live deployment (PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256)).
-- Updated all **README files** with complete step-by-step setup instructions covering web, backend, and mobile for both development and production, including data seeding and default credentials (PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346)).
-
-#### Significant Issues (Top 3 per category)
-
-##### Code-Related
-
-- **Issue [#243](https://github.com/bounswe/bounswe2026group8/issues/243): Implement Expert Role Model and Assignment** — Designed and implemented the `ExpertiseCategory` model with DB-seeded predefined categories, replaced the old free-text `ExpertiseField.field` with a FK, and updated all serializers, views, and migrations accordingly.
-- **Issue [#245](https://github.com/bounswe/bounswe2026group8/issues/245): Expertise-based expert notification routing** — Implemented the two-path FCM notification system: primary path sends to expertise-matched experts in the hub; fallback path notifies all hub experts and sends a `no_expert_available` notification to the requester when no matching expert has an FCM token.
-- **Issue [#293](https://github.com/bounswe/bounswe2026group8/issues/293): Write E2E Testing Scenarios in Playwright** — Implemented the full Playwright E2E test suite covering the acceptance scenarios defined in the test plan: registration, login, forum post creation, voting, help request creation/filtering, and profile management flows against the live full stack.
-
-##### Non-Code-Related
-
-- **Issue [#242](https://github.com/bounswe/bounswe2026group8/issues/242): Plan Expert Roles and Help Request Mapping** — Designed the expert role taxonomy (MEDICAL, SHELTER, TRANSPORT, FOOD, OTHER), defined the mapping between help request categories and expertise areas, and documented the assignment model before implementation began.
-- **Issue [#269](https://github.com/bounswe/bounswe2026group8/issues/269): Creating Acceptance Test Strategy** — Wrote the Acceptance Testing Strategy section covering how the team verifies the system meets user expectations from a stakeholder perspective, including test scenario structure and coverage criteria.
-- **Issue [#334](https://github.com/bounswe/bounswe2026group8/issues/334): Update README with full setup, seeding, and default credentials** — Wrote complete, reviewer-ready setup instructions covering Docker Compose, environment variables, data seeding commands, and default credentials for all three platforms.
-
-#### Pull Requests
-
-**Created / Owned**
-
-- **PR [#256](https://github.com/bounswe/bounswe2026group8/pull/256): devops: add local Docker Compose setup with HTTP-only Nginx** — Local Nginx config exposing backend port 8000 for Android emulator access without production SSL. 
-**Conflict Resolution:** No conflict.
-- **PR [#260](https://github.com/bounswe/bounswe2026group8/pull/260): fix: default debug BASE_URL to emulator localhost** — Mobile debug build now points to the local emulator by default instead of production. 
-**Conflict Resolution:** No conflict.
-- **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing** — End-to-end expert role feature: ExpertiseCategory model, FCM routing, expertise-match filter, web and mobile UI. **Conflict Resolution:** Rebased onto `develop` and resolved the conflicts manually.
-- **PR [#302](https://github.com/bounswe/bounswe2026group8/pull/302): test: Add Playwright E2E test infrastructure** — Playwright setup, CI integration, and dorny/test-reporter wiring. **Conflict Resolution:** No conflict.
-- **PR [#303](https://github.com/bounswe/bounswe2026group8/pull/303): test: Add Espresso instrumented test infrastructure** — Espresso setup with API 34 emulator on ubuntu-22.04 and CI artifact upload. **Conflict Resolution:** No conflict.
-- **PR [#314](https://github.com/bounswe/bounswe2026group8/pull/314): test: add RTL frontend tests for auth, forum, help requests, and profile pages** — React Testing Library unit tests for six core pages. **Conflict Resolution:** No conflict.
-- **PR [#315](https://github.com/bounswe/bounswe2026group8/pull/315): fix: resolve mobile build errors introduced by develop merge** — Fixed Kotlin compilation errors caused by conflicting changes from the develop merge. **Conflict Resolution:** No conflict.
-- **PR [#317](https://github.com/bounswe/bounswe2026group8/pull/317): test: add Playwright E2E tests for MVP acceptance scenarios** — TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request, and profile E2E scenarios. **Conflict Resolution:** No conflict.
-- **PR [#322](https://github.com/bounswe/bounswe2026group8/pull/322): test: add Espresso tests for forum, help request & profile flows** — Espresso instrumented tests for forum, help request, and profile activities. **Conflict Resolution:** No conflict.
-- **PR [#325](https://github.com/bounswe/bounswe2026group8/pull/325): fix: resolve all failing CI tests across backend, frontend, and Android** — Fixed backend xmlrunner output path, Vite server binding, and stale Android test selectors. **Conflict Resolution:** No conflict.
-- **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android** — Fixed Playwright selectors, duplicate Android string keys, and flaky Espresso assertions after hub-catalog merge. **Conflict Resolution:** No conflict.
-- **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation** — Fixed expertise display on web profile and resolved mobile expertise creation API key mismatch. **Conflict Resolution:** No conflict.
-- **PR [#346](https://github.com/bounswe/bounswe2026group8/pull/346): docs: update all READMEs with complete setup** — Full setup documentation for web, backend, and mobile including seeding and default credentials. **Conflict Resolution:** No conflict.
-- **PR [#355](https://github.com/bounswe/bounswe2026group8/pull/355): ci: skip test jobs when merging to main** — Tests run on PRs; skipping redundant re-run on the merge commit to main saves CI time. **Conflict Resolution:** No conflict.
-
-**Reviewed / Merged**
-
-- **PR [#231](https://github.com/bounswe/bounswe2026group8/pull/231): Refactor Mobile Code by Extracting Shared Utility Functions** — Reviewed and merged.
-- **PR [#261](https://github.com/bounswe/bounswe2026group8/pull/261): Develop to Main Merge** — Reviewed and merged.
-- **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support** — Reviewed and merged.
-- **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage** — Reviewed and merged.
-- **PR [#277](https://github.com/bounswe/bounswe2026group8/pull/277): Implement Offline BLE Mesh Forum with Server Archive** — Reviewed and merged.
-- **PR [#306](https://github.com/bounswe/bounswe2026group8/pull/306): Implement Staff Roles** — Reviewed and merged.
-- **PR [#307](https://github.com/bounswe/bounswe2026group8/pull/307): feat: settings** — Reviewed and merged.
-- **PR [#309](https://github.com/bounswe/bounswe2026group8/pull/309): Fix BLE Write Race Condition and Serialize GATT Operations** — Reviewed and merged.
-- **PR [#312](https://github.com/bounswe/bounswe2026group8/pull/312): Add Speech Recognition Support for Forum and Help Requests** — Reviewed and merged.
-- **PR [#318](https://github.com/bounswe/bounswe2026group8/pull/318): feature: sos button added for offline forum** — Reviewed and merged.
-- **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system** — Reviewed and merged.
-- **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations** — Reviewed and merged.
-- **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section** — Reviewed and merged.
-- **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links** — Reviewed and merged.
-- **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery** — Reviewed and merged.
-- **PR [#357](https://github.com/bounswe/bounswe2026group8/pull/357): deploy.yml changed** — Reviewed and merged.
-- **PR [#361](https://github.com/bounswe/bounswe2026group8/pull/361): api-docs-fix** — Reviewed and merged.
-- **PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/apk brand — Add App Logo for APK** — Reviewed and merged.
-- **PR [#362](https://github.com/bounswe/bounswe2026group8/pull/362): api docs fixed** — Reviewed and merged.
-
-#### AI Transparency & Documentation
-
-##### Tool Summary
-
-  1. **Claude Code** — Used throughout the project for planning the tasks and after planning make it implement the planned tasks in order. I reviewed everything it implemented and never committed anything without reviewing. I also used it for reviewing some PRs of other group members.
-
-##### Prompts
-
-- I don't have the full history of the prompts since Claude Code autocompacts long sessions.
-
-#### Individual Testing Efforts
-
-1. **Playwright E2E infrastructure and test suite** ([PR #302](https://github.com/bounswe/bounswe2026group8/pull/302), [PR #317](https://github.com/bounswe/bounswe2026group8/pull/317)): Set up Playwright from scratch (configuration, CI integration, dorny/test-reporter), then wrote TC-AUTH-001, TC-AUTH-002, TC-FORUM-001, TC-FORUM-002, help request creation/filtering, and profile update flows.
-2. **Espresso instrumented test infrastructure and test suite** ([PR #303](https://github.com/bounswe/bounswe2026group8/pull/303), [PR #322](https://github.com/bounswe/bounswe2026group8/pull/322)): Configured Espresso with API 34 emulator in CI, wrote `SignInActivityTest`, `DashboardActivityTest`, `ForumActivityTest`, `PostDetailActivityTest`, `HelpRequestListActivityTest`, `HelpRequestDetailActivityTest`, and `ProfileActivityTest`.
-3. **React Testing Library frontend tests** ([PR #314](https://github.com/bounswe/bounswe2026group8/pull/314)): Wrote unit tests for `SignInPage`, `SignUpPage`, `ForumPage`, `PostDetailPage`, `HelpRequestsPage`, `HelpRequestCreatePage`, and `ProfilePage` covering render correctness, form submission, API mocking, and routing behavior.
-
-#### Additional Information
-
-- The contributions documented in this section primarily reflect work completed after the MVP milestone.
-- Throughout the project, Barış Öksüz and I effectively acted as co-leads. We jointly took ownership of milestone planning, task distribution, deadline setting, meeting organization, and progress tracking for the team.
-
----
-
-### 5.3 Ahmet Hamza Çakmak
-
-#### Responsibilities
-
-- Fully responsible for the Tutorial Page feature.
-
-- Contributed to project coordination by documenting meetings, customer feedback, and planning discussions throughout the project.
-
-#### Main Contributions
-
-- Implemented the Tutorial Page for both web and mobile platforms, including support for all languages available in the application.
-
-- Implemented the tutorial flow allowing new users to experience and understand the application to some extent without requiring sign-in.
-
-- Worked on several UI/UX improvements, especially fixing overlapping interface elements and improving consistency across subpages.
-
-- Added unit tests for the Tutorial web page to improve reliability and maintainability.
-
-- Designed candidate application logos/icons.
-
-#### Significant Issues (Top 3 per category)
-
-##### Code-Related
-
-- Issue [#294](https://github.com/bounswe/bounswe2026group8/issues/294): UI & UX Improvements
-    - Unified the position and styling of the back button across subpages and fixed the superposition issue between the language selection bar and the hub selection bar.
-
-- Issue [#295](https://github.com/bounswe/bounswe2026group8/issues/295): Tutorial Page for New Users
-    - Implemented a tutorial system allowing new users to use and explore the application to some extent without signing in.
-
-- Issue [#349](https://github.com/bounswe/bounswe2026group8/issues/349): Adding Unit Tests for Tutorial Web Page
-    - Added unit tests for the Tutorial web page to improve reliability and maintainability.
-
-##### Non-Code-Related
-
-- Issue [#255](https://github.com/bounswe/bounswe2026group8/issues/255): Customer Meeting 2 Notes
-    - Documented and summarized the customer meeting after the MVP milestone. The meeting was important for shaping the roadmap from the MVP milestone to the Final Milestone.
-
-- Issue [#275](https://github.com/bounswe/bounswe2026group8/issues/275): Customer Meeting 3 Notes
-    - Documented the final customer meeting before the Final Milestone, clarifying which features should be prioritized and which features should be omitted in order to focus on critical implementations.
-
-- Issue [#363](https://github.com/bounswe/bounswe2026group8/issues/363): Final Demo Presentation Notes
-    - As the customer observer during the Final Demo presentation, observed the impressions and feedback of the instructor, teaching assistants, and guests, then shared the observations with the team.
-
-#### Pull Requests
-
-**Created / Owned**
-
-- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI-UX Improvement
-    - Implemented multiple UI/UX improvements across the application, including layout consistency and overlap fixes.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial Feature for Both Mobile and Web
-    - Implemented the Tutorial feature for both mobile and web platforms, enabling new users to explore the application without signing in. Added multilingual support for all supported application languages.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-- PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Tutorial Web Page
-    - Added unit tests for the Tutorial web page to improve stability and ensure correct functionality.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-**Reviewed / Merged**
-
-- PR [#327](https://github.com/bounswe/bounswe2026group8/pull/327): Forum Filtering
-    - Reviewed and merged the forum filtering feature implementation.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-- PR [#330](https://github.com/bounswe/bounswe2026group8/pull/330): Translation for Settings Page
-    - Reviewed and merged translation support improvements for the settings page.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-- PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Light Mode Feature
-    - Reviewed and merged the Light Mode feature implementation.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-- PR [#353](https://github.com/bounswe/bounswe2026group8/pull/353): Populating the Local Docker Environment with Realistic Sample Data
-    - Reviewed and merged improvements for populating the local Docker environment with realistic sample data for development and testing purposes.
-    - Conflict Resolution: Solved conflicts by reviewing the related code carefully and manually handling necessary parts when required.
-
-#### AI Transparency & Documentation
-
-##### Tool Summary
-
-- Task planning was done by myself throughout the project. AI tools were used during implementation and while reviewing my teammates’ code. All AI-generated changes were carefully reviewed before being accepted.
-
-- Instead of directly accepting AI-generated outputs, I mainly used AI through discussions and by critically evaluating and arguing about the produced solutions.
-
-##### Prompts
-
-[Drive Link](https://drive.google.com/drive/folders/1PnsMx7booJz1zw7ihIKXVFuSE79RBEtw?usp=sharing). This isn’t all of the prompts, just a few examples to give an idea of how Codex is used.
-
-#### Individual Testing Efforts
-
-- Wrote unit tests for the Tutorial web page [#349](https://github.com/bounswe/bounswe2026group8/issues/349) .
-
-#### Additional Information
-
-I became familiar with integrating AI-assisted development tools directly into coding environments such as Visual Studio Code relatively late in the project timeline (around May 1st). Before that, I had experience using AI tools mainly through chat-based interfaces in web browsers rather than integrated development workflows.
-
-Although I actively participated in planning and coordination activities throughout the project, my implementation contribution level was relatively lower compared to my teammates during the earlier stages.
-
-Before starting to use AI-assisted tools such as CODEX within VS Code, I mainly focused on reviewing and understanding the code written by my teammates. Since this project was relatively large in scale, I was initially hesitant to make direct changes or implement major features on my own.
-
-After becoming more comfortable with integrated AI-assisted development workflows, I was able to contribute more actively to implementation tasks. This explains the noticeable increase in my code production during the later stages of the project compared to earlier periods.
-
----
-
-### 5.4 Ahmet Cem Çalık
-
-#### Responsibilities
-
-- Primary owner of the Badge feature across frontend and backend
-- Primary owner of the Language Support system across frontend and backend.
-- Responsible for creating the English and Turkish translations and naming of the buttons, layout and badges. Also created the Chinese and Spanish language .json files with AI translation tools.
-- Primary writer of offline information and emergency numbers pages and organization of the said informations on web and mobile.
-
-#### Main Contributions
-
-- Implemented the **language support, translation and i18n localization of the language support** on frontend and backend (PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263)).
-- Created the glossary page on the wiki page.
-- Created the **backbone, implementation and database integration of the badge system**. Integrated the badge system in the backend and frontend (PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320)).
-- Created the main structure of the **offline information system**. Fully implemented the said system on mobile (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
-- Implemented the emergency numbers page and all the necessities for storing the numbers in device storage (PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210)).
-
-#### Significant Issues (Top 3 per category)
-
-##### Code-Related
-
-- Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237): Language Support
-    - Implementing the language support on backend and frontend.
-- Issue [#92](https://github.com/bounswe/bounswe2026group8/issues/92): Offline Features
-    - Creating the offline features pages aside from the map.
-- Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Badge System
-    - Creating the badge system on backend and frontend.
-
-##### Non-Code-Related
-
-- Issue [#31](https://github.com/bounswe/bounswe2026group8/issues/31): Glossary
-    - Created a dedicated Glossary page on the repository Wiki that defines key terms, definitions and terminology.
-
-#### Pull Requests
-
-**Created / Owned**
-
-- PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): Badge System
-    - Creating the web pages and layouts of badges appearing on the users own profile page and other users viewed profile pages.
-    - Creating the web page of the users acquired badges.
-    - Implementing the backend logic for only top 3 leveled badges to appear on the profile. Also implementing the badge acquiring logic in the backend.
-    - Creating the database and migrations for badges.
-- PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Language Support
-    - Integrated the i18n language localization for the web pages.
-    - Created the language .json files for English, Turkish, Spanish and Chinese.
-    - Implemented the functionalities for changing languages across all web pages via a button that persist regardless of the open page.
-- PR [#210](https://github.com/bounswe/bounswe2026group8/pull/210): Offline Pages
-    - Created the text and images to be displayed on First Aid information pages. Also created the pages for these on mobile.
-    - Implemented the emergency numbers page on mobile. Also implemented the local database access and storage for emergency numbers.
-
-**Reviewed / Merged**
-
-- PR [#308](https://github.com/bounswe/bounswe2026group8/pull/308): UI/UX
-    - Reviewed and merged the PR for organizing the web pages layouts.
-- PR [#313](https://github.com/bounswe/bounswe2026group8/pull/313): Tutorial
-    - Reviewed and merged the PR for the tutorial feature.
-
-#### AI Transparency & Documentation
-
-##### Tool Summary
-
-- I have only used the Gemini web page for helping on coding. No integrated agents or automated code editing tools were used and all the generated code of the AI was read carefully before being used.
-
-##### Prompts
-
-- Sadly I don't keep the chats on the web page to keep everything clean.
-
-#### Individual Testing Efforts
-
-- Testing was done by Ahmet Erdem Bulut. Aside from local testing I don't have much to share.
-
-#### Additional Information
-
-Took the notes for [Weekly Meeting 8](https://github.com/bounswe/bounswe2026group8/wiki/Weekly-Meeting-8-(06.04.2026)), although did not create a dedicated issue for it. Also created the lab reports [9](https://github.com/bounswe/bounswe2026group8/wiki/Lab-9-Report-%2830.04.2026%29) and [10](https://github.com/bounswe/bounswe2026group8/wiki/Lab-10-Report-%2807.05.2026%29).
-
-Helped creating the narrative and flow of the both presentations. Also took role of the main presenter/narrator in both demos.
-
----
-
-### 5.5 Asya Betül Keskin
-
-#### Responsibilities
-
-- Responsible for the **authentication flow** across backend, frontend, and mobile during the MVP phase, including registration, login, JWT-based authentication, and the initial mobile application structure.
-- Responsible for implementing **mobile language support and localization coverage**, enabling the Android application to support multiple languages consistently across user-facing screens.
-- Contributed to the design and implementation of the **Expert Help Request Take-On Flow** and its integration with the **Reward & Badge System**.
-- Responsible for several additional **Android mobile features and UI integrations**, including the **My Posts** section, help request interactions, reward/badge-related screens, and user-facing navigation improvements.
-- Contributed to project documentation, especially the **Data Strategy** section and acceptance-test-related planning work.
-
-#### Main Contributions
-- Implemented **mobile language support and localization coverage**, ensuring that major Android screens and user-facing labels were available in multiple supported languages and aligned with the web-side language support.
-- Developed the **Expert Help Request Take-On Flow** together with the related assignment logic: experts can take on eligible help requests, release them when necessary, and the interface reflects whether an expert is actively responding.
-- Contributed to the **Reward & Badge System**, particularly by connecting the expert assignment/resolution workflow to the help-completion logic needed for badge progression and by integrating the corresponding user-facing features.
-- Added the **“My Posts” section on mobile**, allowing users to access their own forum contributions directly from the Android application.
-- Implemented **assigned expert links**, improving user discovery and making expert/help-request relationships more visible through the interface.
-- Fixed **mobile badge and help request translation inconsistencies**, aligning terminology and descriptions between web and mobile.
-- Prepared the **Data Strategy wiki section**, documenting the project’s test-data approach, data categories, scenario coverage, and validation considerations.
-
-#### Significant Issues
-
-##### Code-Related Issues
-
-- **Issue [#237](https://github.com/bounswe/bounswe2026group8/issues/237): Implementing Language Supports**  
-  The aim of this issue was to provide multilingual support across the application. My related work focused on completing the mobile side of the localization effort, introducing language-aware Android resources and ensuring that major mobile UI texts were properly supported across the selected languages.
-
-- **Issue [#296](https://github.com/bounswe/bounswe2026group8/issues/296): Reward & Badge System**  
-  This issue focused on introducing a reward and badge structure to encourage user participation. I contributed especially to the **mobile-side implementation and integration** of this system, including the presentation of badge-related information in the Android application and the alignment of the mobile experience with the overall reward logic of the platform.
-
-- **Issue [#319](https://github.com/bounswe/bounswe2026group8/issues/319): Implement Expert Take-On Flow for Help Requests**  
-  The goal of this issue was to introduce a structured workflow where experts can actively take responsibility for help requests. I worked on the implementation of the take-on and release flow, the assignment logic, and the frontend/mobile user experience that shows whether an expert is responding to a request.
-
-##### Non-Code-Related
-
-- **Issue [#274](https://github.com/bounswe/bounswe2026group8/issues/274): Preparing the Data Strategy wiki page**  
-  I prepared the Data Strategy documentation for the project. This section described how the team planned and structured synthetic/test data, which entities needed to be represented, how data should support realistic scenarios across platforms, and how consistency and validation would be handled.
-
-#### Pull Requests
-
-##### Authored PRs
-- **PR [#265](https://github.com/bounswe/bounswe2026group8/pull/265): feat: add mobile language support and complete localization coverage**  
-  Implemented the Android-side language support and expanded localization coverage across the mobile app, ensuring that major screens and labels used language resources consistently.  
-- **PR [#320](https://github.com/bounswe/bounswe2026group8/pull/320): feat: add expert help request take-on flow and badge system**  
-  Implemented the expert take-on and release workflow for help requests, added corresponding request-assignment behavior, and integrated this flow with the badge/reward logic.  
-  **Conflict Resolution:** I resolved the minor conflict that occurred during the merge process.
-- **PR [#324](https://github.com/bounswe/bounswe2026group8/pull/324): fix: align mobile badge and help request translations**  
-  Fixed inconsistencies in mobile translations related to badges and help request texts, aligning terminology with the wider application.  
-- **PR [#343](https://github.com/bounswe/bounswe2026group8/pull/343): feat: add mobile my posts section**  
-  Added a “My Posts” section to the Android application so users can view their own forum posts more easily from the mobile interface.  
-- **PR [#347](https://github.com/bounswe/bounswe2026group8/pull/347): feat: add public profile navigation and assigned expert links**  
-  Took place on implementing navigation to public user profiles, fixed expertise area demonstration to other users in web
-- **PR [#350](https://github.com/bounswe/bounswe2026group8/pull/350): release: merge develop into main for final milestone delivery**  
-  Created the release PR that merged the completed Final Milestone work from `develop` into `main` for delivery.  
-
-##### Reviewed PRs
-
-- **PR [#262](https://github.com/bounswe/bounswe2026group8/pull/262): feat: expert role system with category-based notification routing**  
-  Reviewed the implementation of expert roles, expertise-category mapping, and category-based notification routing, and merged.
-- **PR [#263](https://github.com/bounswe/bounswe2026group8/pull/263): Feature/language support**  
-  Reviewed the broader project-wide language support implementation, and merged.
-- **PR [#331](https://github.com/bounswe/bounswe2026group8/pull/331): Feature light mode**  
-  Reviewed the addition of light mode support for the user interface, and merged.
-- **PR [#336](https://github.com/bounswe/bounswe2026group8/pull/336): Hub catalog changed**  
-  Reviewed the update to the hub catalog structure and location-selection logic, and merged.
-- **PR [#338](https://github.com/bounswe/bounswe2026group8/pull/338): fix: resolve all CI test failures across frontend and Android**  
-  Reviewed the fixes introduced to restore CI stability across frontend and mobile test suites, and merged.
-- **PR [#342](https://github.com/bounswe/bounswe2026group8/pull/342): fix: show expertise category name and fix mobile expertise creation**  
-  Reviewed the expertise display and mobile expertise-creation fixes, and merged.
-- **PR [#351](https://github.com/bounswe/bounswe2026group8/pull/351): Unit Tests for Web Tutorial Page**  
-  Reviewed the added unit tests for the web tutorial page.
-- **PR [#356](https://github.com/bounswe/bounswe2026group8/pull/356): doc:update the readme for populating**  
-  Reviewed documentation updates related to data population instructions, and merged.
-- **PR [#359](https://github.com/bounswe/bounswe2026group8/pull/359): Feature/apk brand**  
-  Reviewed the APK branding update, and merged.
-
-#### AI Transparency & Documentation
-
-##### Tool Summary
-
-1. **Antigravity**  
-   I used Antigravity as an AI-assisted development environment throughout the project. Through Antigravity, I used models such as **Claude** and **Gemini** during planning, implementation, debugging, and code review. I mainly used it to break larger tasks into smaller steps, inspect the existing project structure, generate implementation starting points, and evaluate possible fixes. I reviewed and adapted the generated suggestions before incorporating them into the project.
-
-2. **Codex**  
-   I also used Codex separately for code-generation support, debugging assistance, and exploring implementation alternatives during development. I used it especially when working on cross-platform feature integrations and reviewing possible fixes, while manually verifying and adjusting the final code.
-
-3. **Copilot in VS Code**  
-   I used GitHub Copilot in VS Code on a smaller scale, mainly for quick code suggestions, minor debugging support, and improving local implementation details.
-
-4. **Cursor**  
-   I used Cursor occasionally for code exploration, small implementation suggestions, and reviewing possible solutions while working on project tasks.
-
-##### Prompts
-
-- I really do not have a proper history of the exact prompts used, since I used the tools and sessions interactively throughout development.
-- In general, I used prompts to:
-  - explain the current feature goal and project constraints,
-  - request implementation plans before coding,
-  - ask for small, reviewable code changes instead of large uncontrolled edits,
-  - request debugging help for integration problems,
-  - ask for reviews of whether an implementation matched the existing backend/frontend/mobile structure.
-
-#### Individual Testing Efforts
-
-- Wrote unit tests for the help request take-on flow for experts (commit [4e4e8e4](https://github.com/bounswe/bounswe2026group8/commit/4e4e8e42c3544daef568761a584a2ccbeccbb88e))
-- Tested features locally
-
-#### Additional Information
-
-- This individual contribution section was prepared by primarily taking into consideration the work completed after the MVP.
-
----
-
-### 5.6 İrem Önen
+### 5.8 İrem Önen 
 
 #### Responsibilities
 
@@ -1465,63 +1530,6 @@ I have not contributed to testing process except the local tests I have conducte
 - [Additional notes, if any]
 
 ---
-
-### 5.7 Ekin Menken
-
-### **Responsibilities**
-
-* **User Profile Architecture & Implementation:** Architected and collaboratively developed a comprehensive user profile system, designing distinct features, data structures, and UI components tailored to differentiate between "Expert" and "Standard" user types.
-
-* **Platform Governance & Security Design:** Planned and co-implemented a multi-tier staff role system, defining the hierarchy and access control mechanisms required for secure application administration.
-
-### **Main Contributions**
-
-* **Defined Staff Role Specifications:** Strategized and finalized the precise permissions and operational scopes for three distinct administrative roles: Admin, Moderator, and Verification Coordinator.
-* **Engineered Role-Based Access Control (RBAC):** Implemented the core backend security logic to strictly enforce RBAC, ensuring users can only access endpoints and perform actions permitted by their assigned roles.
-* **Developed Admin Interfaces:** Built the cross-platform Admin Panel UI (Frontend Web and Mobile) to facilitate seamless user management, content moderation, and system-level administrative actions.
-* **Implemented Full-Stack Forum Filtering:** Engineered a cross-platform feature (Backend, Web UI, and Mobile) enabling users to filter forum content dynamically based on the creator’s role (e.g., viewing posts by "All," "Experts," or "Standard Users").
-
-### **Significant Issues**
-
-**Code-Related**
-
-* Issue [#240](https://github.com/bounswe/bounswe2026group8/issues/240): **Admin Panel UI**
-Developed the comprehensive interfaces across platforms required for staff to actively manage users, moderate platform content, and execute system actions.
-* Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/241): **RBAC Logic based on Defined Staff Roles**
-Constructed the backend security infrastructure to support the newly defined Admin, Moderator, and Verification Coordinator hierarchies.
-* Issue [#326](https://github.com/bounswe/bounswe2026group8/issues/326): **Forum Filtering**
-Implemented logic that allows users to filter the forum posts based on the user type of the author.
-
-**Non-Code-Related**
-
-* Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/236): **App's Staff Roles**
-Designed the foundational administration architecture, outlining the hierarchy levels, required roles, and the overall permission structure for the application.
-* Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): **Staff Roles Specifics Documentation**
-Drafted an in-depth wiki page explicitly defining the duties, technical limits, and specifications of the Admin, Moderator, and Verification Coordinator roles.
-
-### **Pull Requests (Created / Owned)**
-
-* PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): **feat: Forum Filtering** 
-  - Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
-* PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): **feat: Implement Staff Roles** 
-  - Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
-
-#### AI Transparency & Documentation
-
-##### Tool Summary
-
-1. **Cursor**
-
-- I used Cursor editor mainly for planning and debugging. I was unfamiliar with Kotlin, Cursor guided me in learning the libraries and packages.
-
-##### Prompts
-The prompt I used to plan the implementation process of staff roles:
-
-- I am going to implement admin and moderator roles for this project. I only want an implementation plan from you, clearly explain which role is going to have which permissions. 
-
-#### Individual Testing Efforts
-
-I have not taken part in the testing. I only tested my code with the written tests.
 
 ## 6. Final Software Release & Setup
 

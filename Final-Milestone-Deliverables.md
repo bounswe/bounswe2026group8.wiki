@@ -920,6 +920,8 @@ The whole testing process is handled by Ahmet Erdem Bulut, so I do not have any 
 
 - Added unit tests for the Tutorial web page to improve reliability and maintainability.
 
+- Designed candidate application logos/icons.
+
 #### Significant Issues (Top 3 per category)
 
 ##### Code-Related

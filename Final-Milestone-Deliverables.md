@@ -73,9 +73,9 @@
 | Ahmet Cem Çalık | Badge system, language support, offline information systems. | [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320), [PR #263](https://github.com/bounswe/bounswe2026group8/pull/263) |
 | Mete Damar | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
 | Asya Betül Keskin | Mobile language support, expert help request take-on flow, badge system, authentication | [PR #265](https://github.com/bounswe/bounswe2026group8/pull/265), [PR #320](https://github.com/bounswe/bounswe2026group8/pull/320) ; Issues [#237](https://github.com/bounswe/bounswe2026group8/issues/237), [#296](https://github.com/bounswe/bounswe2026group8/issues/296), [#319](https://github.com/bounswe/bounswe2026group8/issues/319) |
-| Ekin Menken | [Summary of contribution] | [PR/Issue link 1], [PR/Issue link 2] |
+| Ekin Menken | Co-implemented staff roles, designed admin panel UI for both web and mobile | [PR #306](https://github.com/bounswe/bounswe2026group8/pull/306), [Issue #240](https://github.com/bounswe/bounswe2026group8/issues/240),[Issue #241](https://github.com/bounswe/bounswe2026group8/issues/241) |
 | Barış Öksüz | Implemented the offline messaging and speech recognition | [#277](https://github.com/bounswe/bounswe2026group8/issues/277), [#312](https://github.com/bounswe/bounswe2026group8/issues/312) |
-| İrem Önen | RBAC logic based on defined staff roles, Admin Panel UI (Frontend Web and Mobile), Live API documentation | [PR #306](https://github.com/bounswe/bounswe2026group8/issues/306), [Issue #238](https://github.com/bounswe/bounswe2026group8/issues/238), [Issue #240](https://github.com/bounswe/bounswe2026group8/issues/240), [PR #354](https://github.com/bounswe/bounswe2026group8/issues/354) |
+| İrem Önen | RBAC logic based on defined staff roles, Admin Panel UI (Frontend Web and Mobile), Live API documentation | [PR #306](https://github.com/bounswe/bounswe2026group8/pull/306), [Issue #238](https://github.com/bounswe/bounswe2026group8/issues/238), [Issue #240](https://github.com/bounswe/bounswe2026group8/issues/240), [PR #354](https://github.com/bounswe/bounswe2026group8/pull/354) |
 
 ---
 
@@ -1465,6 +1465,63 @@ I have not contributed to testing process except the local tests I have conducte
 - [Additional notes, if any]
 
 ---
+
+### 5.7 Ekin Menken
+
+### **Responsibilities**
+
+* **User Profile Architecture & Implementation:** Architected and collaboratively developed a comprehensive user profile system, designing distinct features, data structures, and UI components tailored to differentiate between "Expert" and "Standard" user types.
+
+* **Platform Governance & Security Design:** Planned and co-implemented a multi-tier staff role system, defining the hierarchy and access control mechanisms required for secure application administration.
+
+### **Main Contributions**
+
+* **Defined Staff Role Specifications:** Strategized and finalized the precise permissions and operational scopes for three distinct administrative roles: Admin, Moderator, and Verification Coordinator.
+* **Engineered Role-Based Access Control (RBAC):** Implemented the core backend security logic to strictly enforce RBAC, ensuring users can only access endpoints and perform actions permitted by their assigned roles.
+* **Developed Admin Interfaces:** Built the cross-platform Admin Panel UI (Frontend Web and Mobile) to facilitate seamless user management, content moderation, and system-level administrative actions.
+* **Implemented Full-Stack Forum Filtering:** Engineered a cross-platform feature (Backend, Web UI, and Mobile) enabling users to filter forum content dynamically based on the creator’s role (e.g., viewing posts by "All," "Experts," or "Standard Users").
+
+### **Significant Issues**
+
+**Code-Related**
+
+* Issue [#240](https://github.com/bounswe/bounswe2026group8/issues/240): Admin Panel UI**
+Developed the comprehensive interfaces across platforms required for staff to actively manage users, moderate platform content, and execute system actions.
+* Issue [#241](https://github.com/bounswe/bounswe2026group8/issues/241): RBAC Logic based on Defined Staff Roles**
+Constructed the backend security infrastructure to support the newly defined Admin, Moderator, and Verification Coordinator hierarchies.
+* Issue [#326](https://github.com/bounswe/bounswe2026group8/issues/326): Forum Filtering**
+Implemented logic that allows users to filter the forum posts based on the user type of the author.
+
+**Non-Code-Related**
+
+* Issue [#236](https://github.com/bounswe/bounswe2026group8/issues/236): App's Staff Roles**
+Designed the foundational administration architecture, outlining the hierarchy levels, required roles, and the overall permission structure for the application.
+* Issue [#264](https://github.com/bounswe/bounswe2026group8/issues/264): Staff Roles Specifics Documentation**
+Drafted an in-depth wiki page explicitly defining the duties, technical limits, and specifications of the Admin, Moderator, and Verification Coordinator roles.
+
+### **Pull Requests (Created / Owned)**
+
+* PR [#327](https://github.com/bounswe/bounswe2026group8/issues/327): feat: Forum Filtering** 
+- Delivered a full-stack filtering system (Backend, Web, Mobile) allowing users to sort forum content by the author's designated user type (Expert vs. Standard).
+* PR [#306](https://github.com/bounswe/bounswe2026group8/issues/306): feat: Implement Staff Roles** 
+- Integrated the application-level staff roles to enforce RBAC, elevate platform governance, and facilitate expert verification processes.
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+1. **Cursor**
+
+- I used Cursor editor mainly for planning and debugging. I was unfamiliar with Kotlin, Cursor guided me in learning the libraries and packages.
+
+##### Prompts
+The prompt I used to plan the implementation process of staff roles:
+
+- I am going to implement admin and moderator roles for this project. I only want an implementation plan from you, clearly explain which role is going to have which permissions. 
+
+#### Individual Testing Efforts
+
+I have not taken part in the testing. I only tested my code with the written tests.
 
 ## 6. Final Software Release & Setup
 

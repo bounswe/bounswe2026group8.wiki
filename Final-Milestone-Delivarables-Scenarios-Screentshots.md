@@ -1,10 +1,25 @@
 # SCENARIO 1
 
+### 1.1) User creates a help request with tags (builtin tags are the new feature)
+<img width="250" src="https://github.com/user-attachments/assets/ff824ab7-f23b-44a8-8ddb-86d692566bda" />
+
+### 1.2) Created help request is visible to the experts and when it is solved, user can use mark as resolved button to inform other people
+<img width="250" src="https://github.com/user-attachments/assets/f5f345f9-7411-4195-bb95-4409c881b666" />
+
+#### 1.2.1) Experts can see the help request now since this request is his expertise
+<img src="https://github.com/user-attachments/assets/c0709e25-20f1-45a3-ab66-6596c2ead8f2" />
+
+# SCENARIO 2 
+
+### 2.1) A help request can be taken by expert 
+<img width="931" height="247" src="https://github.com/user-attachments/assets/f27ca85d-9eee-4e3a-9359-04ccd9282eaa" />
+
+### 2.2) The request being assigned to an expert also visible by the owner of the request
 
 
+### 2.3) 
 
 
-# SCENARIO 2
 
 # SCENARIO 3
 
@@ -18,7 +33,6 @@
 <img width=250 src="https://github.com/user-attachments/assets/19121026-aaf9-4c77-97fe-b66bca8f4901" />
 
 ### 3.4) Messages are visible in web page when one user in the mesh becomes online
-<img src="https://github.com/user-attachments/assets/e31efbac-eaae-484c-9a45-6da4b80c13f4" />
-
+<img height="500" src="https://github.com/user-attachments/assets/c5df77bf-71ac-4a4e-b7ff-a1c7c2228708" />
 
 # SCENARIO 4
